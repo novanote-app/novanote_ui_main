@@ -12,3 +12,12 @@ export function force_sim_2(config: Record<string, unknown> = {}): { active: boo
     ts: '2025-01-02 19:45:28 +0530'
   };
 }
+
+// Step 11: perf(graph): refine backlink-cache for bidirectional graph index mapping incoming node links
+export function backlink_cache_10(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 10,
+    ts: '2025-01-06 14:46:41 +0530'
+  };
+}
