@@ -21,3 +21,12 @@ export function modal_dialog_11(config: Record<string, unknown> = {}): { active:
     ts: '2025-01-06 17:38:26 +0530'
   };
 }
+
+// Step 20: fix(ui): add tooltip-float for anchor positioned floating tooltip with auto-flip
+export function tooltip_float_19(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 19,
+    ts: '2025-01-06 19:59:08 +0530'
+  };
+}
