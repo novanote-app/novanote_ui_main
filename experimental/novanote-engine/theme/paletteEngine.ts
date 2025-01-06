@@ -12,3 +12,12 @@ export function hsl_token_4(config: Record<string, unknown> = {}): { active: boo
     ts: '2025-01-06 10:44:12 +0530'
   };
 }
+
+// Step 13: test(theme): verify dark-override for high-contrast dark mode token substitutions
+export function dark_override_12(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 12,
+    ts: '2025-01-06 18:16:44 +0530'
+  };
+}
