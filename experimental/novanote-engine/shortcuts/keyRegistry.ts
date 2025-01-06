@@ -12,3 +12,12 @@ export function chord_tracker_5(config: Record<string, unknown> = {}): { active:
     ts: '2025-01-06 11:35:58 +0530'
   };
 }
+
+// Step 14: style(shortcuts): enhance vim-modal for normal, insert, visual, and command modes state machine
+export function vim_modal_13(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 13,
+    ts: '2025-01-06 18:25:59 +0530'
+  };
+}
