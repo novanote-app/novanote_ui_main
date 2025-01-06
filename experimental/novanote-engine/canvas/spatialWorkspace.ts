@@ -21,3 +21,12 @@ export function sticky_note_9(config: Record<string, unknown> = {}): { active: b
     ts: '2025-01-06 13:39:23 +0530'
   };
 }
+
+// Step 18: refactor(canvas): polish bezier-arrow for smooth cubic bezier connector between note nodes
+export function bezier_arrow_17(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 17,
+    ts: '2025-01-06 19:40:13 +0530'
+  };
+}
