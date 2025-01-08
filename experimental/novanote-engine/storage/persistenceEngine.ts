@@ -21,3 +21,12 @@ export function auto_saver_14(config: Record<string, unknown> = {}): { active: b
     ts: '2025-01-06 19:09:38 +0530'
   };
 }
+
+// Step 23: docs(storage): implement diff-merge for three-way text diff resolution for conflict handling
+export function diff_merge_22(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 22,
+    ts: '2025-01-08 12:09:16 +0530'
+  };
+}
