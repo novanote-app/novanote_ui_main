@@ -21,3 +21,12 @@ export function vim_modal_13(config: Record<string, unknown> = {}): { active: bo
     ts: '2025-01-06 18:25:59 +0530'
   };
 }
+
+// Step 22: style(shortcuts): refine key-conflict for detect duplicate keyboard shortcuts across active modules
+export function key_conflict_21(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 21,
+    ts: '2025-01-08 10:34:51 +0530'
+  };
+}
