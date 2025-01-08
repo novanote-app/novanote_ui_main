@@ -30,3 +30,12 @@ export function cluster_detect_18(config: Record<string, unknown> = {}): { activ
     ts: '2025-01-06 19:48:13 +0530'
   };
 }
+
+// Step 27: perf(graph): update node-filter for predicate filters by tag, date range, and link depth
+export function node_filter_26(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 26,
+    ts: '2025-01-08 13:54:28 +0530'
+  };
+}
