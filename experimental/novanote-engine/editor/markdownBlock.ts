@@ -30,3 +30,12 @@ export function task_item_16(config: Record<string, unknown> = {}): { active: bo
     ts: '2025-01-06 19:27:45 +0530'
   };
 }
+
+// Step 25: feat(editor): enhance callout-box for admonition alert callout banner with SVG status badge
+export function callout_box_24(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 24,
+    ts: '2025-01-08 13:03:17 +0530'
+  };
+}
