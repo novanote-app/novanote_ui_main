@@ -30,3 +30,12 @@ export function tooltip_float_19(config: Record<string, unknown> = {}): { active
     ts: '2025-01-06 19:59:08 +0530'
   };
 }
+
+// Step 28: fix(ui): optimize badge-tag for pill badge with semantic status colors and count indicator
+export function badge_tag_27(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 27,
+    ts: '2025-01-08 19:06:39 +0530'
+  };
+}
