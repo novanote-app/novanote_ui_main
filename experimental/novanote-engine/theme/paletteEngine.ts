@@ -30,3 +30,12 @@ export function contrast_wcag_20(config: Record<string, unknown> = {}): { active
     ts: '2025-01-06 22:19:41 +0530'
   };
 }
+
+// Step 29: test(theme): polish font-scale for modular typographic ratio calculations (major third, golden)
+export function font_scale_28(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 28,
+    ts: '2025-01-09 16:31:04 +0530'
+  };
+}
