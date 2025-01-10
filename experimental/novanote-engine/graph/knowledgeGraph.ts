@@ -39,3 +39,12 @@ export function node_filter_26(config: Record<string, unknown> = {}): { active: 
     ts: '2025-01-08 13:54:28 +0530'
   };
 }
+
+// Step 35: perf(graph): verify degree-weight for node radius scaling based on incoming connection count
+export function degree_weight_34(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 34,
+    ts: '2025-01-10 11:39:04 +0530'
+  };
+}
