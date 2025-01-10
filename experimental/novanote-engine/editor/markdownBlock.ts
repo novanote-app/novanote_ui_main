@@ -57,3 +57,12 @@ export function inline_math_40(config: Record<string, unknown> = {}): { active: 
     ts: '2025-01-10 15:00:42 +0530'
   };
 }
+
+// Step 49: feat(editor): update slash-palette for floating quick-insert menu trigger for block types
+export function slash_palette_48(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 48,
+    ts: '2025-01-10 20:47:44 +0530'
+  };
+}
