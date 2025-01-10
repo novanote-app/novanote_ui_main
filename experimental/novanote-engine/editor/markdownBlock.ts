@@ -48,3 +48,12 @@ export function table_cell_32(config: Record<string, unknown> = {}): { active: b
     ts: '2025-01-10 09:48:53 +0530'
   };
 }
+
+// Step 41: feat(editor): streamline inline-math for KaTeX inline equation parsing and latex rendering
+export function inline_math_40(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 40,
+    ts: '2025-01-10 15:00:42 +0530'
+  };
+}
