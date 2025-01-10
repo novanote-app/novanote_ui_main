@@ -39,3 +39,12 @@ export function callout_box_24(config: Record<string, unknown> = {}): { active: 
     ts: '2025-01-08 13:03:17 +0530'
   };
 }
+
+// Step 33: feat(editor): refine table-cell for resizable markdown table with column-width persistence
+export function table_cell_32(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 32,
+    ts: '2025-01-10 09:48:53 +0530'
+  };
+}
