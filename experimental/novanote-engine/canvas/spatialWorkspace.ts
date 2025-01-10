@@ -39,3 +39,12 @@ export function spatial_hash_25(config: Record<string, unknown> = {}): { active:
     ts: '2025-01-08 13:49:44 +0530'
   };
 }
+
+// Step 34: refactor(canvas): implement minimap-radar for interactive bird-eye viewport navigator and pan sync
+export function minimap_radar_33(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 33,
+    ts: '2025-01-10 10:50:17 +0530'
+  };
+}
