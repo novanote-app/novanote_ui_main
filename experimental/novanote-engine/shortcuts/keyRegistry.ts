@@ -39,3 +39,12 @@ export function command_palette_29(config: Record<string, unknown> = {}): { acti
     ts: '2025-01-09 17:11:06 +0530'
   };
 }
+
+// Step 38: style(shortcuts): update platform-map for transparently map Cmd on macOS to Ctrl on Linux/Windows
+export function platform_map_37(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 37,
+    ts: '2025-01-10 13:35:13 +0530'
+  };
+}
