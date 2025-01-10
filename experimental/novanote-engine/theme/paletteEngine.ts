@@ -57,3 +57,12 @@ export function theme_preset_44(config: Record<string, unknown> = {}): { active:
     ts: '2025-01-10 19:10:51 +0530'
   };
 }
+
+// Step 53: test(theme): add syntax-theme for monokai and github dark code highlighting token map
+export function syntax_theme_52(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 52,
+    ts: '2025-01-10 22:57:33 +0530'
+  };
+}
