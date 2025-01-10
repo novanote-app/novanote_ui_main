@@ -39,3 +39,12 @@ export function pdf_render_30(config: Record<string, unknown> = {}): { active: b
     ts: '2025-01-09 18:45:01 +0530'
   };
 }
+
+// Step 39: docs(storage): optimize markdown-export for clean CommonMark generator with YAML frontmatter headers
+export function markdown_export_38(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 38,
+    ts: '2025-01-10 13:52:39 +0530'
+  };
+}
