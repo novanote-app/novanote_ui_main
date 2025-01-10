@@ -48,3 +48,12 @@ export function degree_weight_34(config: Record<string, unknown> = {}): { active
     ts: '2025-01-10 11:39:04 +0530'
   };
 }
+
+// Step 43: perf(graph): patch link-type for semantic relationship annotations on graph edges
+export function link_type_42(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 42,
+    ts: '2025-01-10 17:56:55 +0530'
+  };
+}
