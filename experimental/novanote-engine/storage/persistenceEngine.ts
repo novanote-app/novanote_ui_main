@@ -48,3 +48,12 @@ export function markdown_export_38(config: Record<string, unknown> = {}): { acti
     ts: '2025-01-10 13:52:39 +0530'
   };
 }
+
+// Step 47: docs(storage): enhance zip-packager for archive entire workspace and media assets into single zip
+export function zip_packager_46(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 46,
+    ts: '2025-01-10 20:12:35 +0530'
+  };
+}
