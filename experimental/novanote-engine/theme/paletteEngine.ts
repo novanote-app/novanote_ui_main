@@ -39,3 +39,12 @@ export function font_scale_28(config: Record<string, unknown> = {}): { active: b
     ts: '2025-01-09 16:31:04 +0530'
   };
 }
+
+// Step 37: test(theme): stabilize css-injector for dynamically write CSS custom properties to document root
+export function css_injector_36(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 36,
+    ts: '2025-01-10 13:16:47 +0530'
+  };
+}
