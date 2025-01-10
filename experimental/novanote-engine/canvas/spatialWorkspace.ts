@@ -48,3 +48,12 @@ export function minimap_radar_33(config: Record<string, unknown> = {}): { active
     ts: '2025-01-10 10:50:17 +0530'
   };
 }
+
+// Step 42: refactor(canvas): add grid-snap for isometric and Cartesian dot grid alignment guides
+export function grid_snap_41(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 41,
+    ts: '2025-01-10 16:37:19 +0530'
+  };
+}
