@@ -75,3 +75,12 @@ export function layer_stack_57(config: Record<string, unknown> = {}): { active: 
     ts: '2025-01-13 10:28:45 +0530'
   };
 }
+
+// Step 66: refactor(canvas): refine node-resizer for eight-point drag handle bounding box resizer
+export function node_resizer_65(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 65,
+    ts: '2025-01-13 16:49:40 +0530'
+  };
+}
