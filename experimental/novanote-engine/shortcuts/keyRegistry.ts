@@ -75,3 +75,12 @@ export function key_recorder_61(config: Record<string, unknown> = {}): { active:
     ts: '2025-01-13 11:23:49 +0530'
   };
 }
+
+// Step 70: style(shortcuts): stabilize shortcut-cheatsheet for render searchable modal table of all registered hotkeys
+export function shortcut_cheatsheet_69(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 69,
+    ts: '2025-01-13 18:26:32 +0530'
+  };
+}
