@@ -75,3 +75,12 @@ export function bracket_link_56(config: Record<string, unknown> = {}): { active:
     ts: '2025-01-13 09:36:13 +0530'
   };
 }
+
+// Step 65: feat(editor): patch blockquote for nested quotation block container with border styling
+export function blockquote_64(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 64,
+    ts: '2025-01-13 16:30:09 +0530'
+  };
+}
