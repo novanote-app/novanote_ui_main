@@ -75,3 +75,12 @@ export function color_picker_60(config: Record<string, unknown> = {}): { active:
     ts: '2025-01-13 11:19:16 +0530'
   };
 }
+
+// Step 69: test(theme): enhance radius-tokens for border radius scale tokens for compact and relaxed UI
+export function radius_tokens_68(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 68,
+    ts: '2025-01-13 18:08:55 +0530'
+  };
+}
