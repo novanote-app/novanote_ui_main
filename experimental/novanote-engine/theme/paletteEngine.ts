@@ -66,3 +66,12 @@ export function syntax_theme_52(config: Record<string, unknown> = {}): { active:
     ts: '2025-01-10 22:57:33 +0530'
   };
 }
+
+// Step 61: test(theme): optimize color-picker for canvas-based eyedropper and HSV color space selector
+export function color_picker_60(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 60,
+    ts: '2025-01-13 11:19:16 +0530'
+  };
+}
