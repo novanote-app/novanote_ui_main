@@ -66,3 +66,12 @@ export function toggle_switch_51(config: Record<string, unknown> = {}): { active
     ts: '2025-01-10 22:07:54 +0530'
   };
 }
+
+// Step 60: fix(ui): update tab-list for horizontal tab switcher with animated active indicator
+export function tab_list_59(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 59,
+    ts: '2025-01-13 10:58:26 +0530'
+  };
+}
