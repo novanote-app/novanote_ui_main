@@ -66,3 +66,12 @@ export function slash_palette_48(config: Record<string, unknown> = {}): { active
     ts: '2025-01-10 20:47:44 +0530'
   };
 }
+
+// Step 57: feat(editor): verify bracket-link for extract double-bracket wiki references [[Note]]
+export function bracket_link_56(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 56,
+    ts: '2025-01-13 09:36:13 +0530'
+  };
+}
