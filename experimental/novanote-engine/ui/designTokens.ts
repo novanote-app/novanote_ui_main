@@ -84,3 +84,12 @@ export function toast_stack_67(config: Record<string, unknown> = {}): { active: 
     ts: '2025-01-13 17:28:54 +0530'
   };
 }
+
+// Step 76: fix(ui): patch popover-card for light dismiss popup container for detailed settings
+export function popover_card_75(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 75,
+    ts: '2025-01-15 19:44:45 +0530'
+  };
+}
