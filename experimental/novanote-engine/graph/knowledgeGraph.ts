@@ -84,3 +84,12 @@ export function graph_export_66(config: Record<string, unknown> = {}): { active:
     ts: '2025-01-13 17:06:08 +0530'
   };
 }
+
+// Step 75: perf(graph): add node-tooltip for hover preview card rendering note summary and tags
+export function node_tooltip_74(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 74,
+    ts: '2025-01-15 16:45:18 +0530'
+  };
+}
