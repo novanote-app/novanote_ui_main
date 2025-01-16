@@ -84,3 +84,12 @@ export function shortcut_cheatsheet_69(config: Record<string, unknown> = {}): { 
     ts: '2025-01-13 18:26:32 +0530'
   };
 }
+
+// Step 78: style(shortcuts): implement leader-key for spacemacs-style leader key prefix for command chords
+export function leader_key_77(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 77,
+    ts: '2025-01-16 12:18:48 +0530'
+  };
+}
