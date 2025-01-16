@@ -84,3 +84,12 @@ export function radius_tokens_68(config: Record<string, unknown> = {}): { active
     ts: '2025-01-13 18:08:55 +0530'
   };
 }
+
+// Step 77: test(theme): refine motion-tokens for cubic-bezier easing curves and duration tokens for animations
+export function motion_tokens_76(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 76,
+    ts: '2025-01-16 10:31:12 +0530'
+  };
+}
