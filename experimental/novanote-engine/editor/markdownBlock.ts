@@ -93,3 +93,12 @@ export function divider_hr_72(config: Record<string, unknown> = {}): { active: b
     ts: '2025-01-15 15:09:57 +0530'
   };
 }
+
+// Step 81: feat(editor): stabilize footnote-def for reference style footnotes with anchor linking
+export function footnote_def_80(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 80,
+    ts: '2025-01-16 17:36:11 +0530'
+  };
+}
