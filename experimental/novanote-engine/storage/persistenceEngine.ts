@@ -84,3 +84,12 @@ export function crypto_vault_70(config: Record<string, unknown> = {}): { active:
     ts: '2025-01-13 21:21:45 +0530'
   };
 }
+
+// Step 79: docs(storage): verify storage-quota for monitor browser storage usage and quota availability
+export function storage_quota_78(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 78,
+    ts: '2025-01-16 13:25:21 +0530'
+  };
+}
