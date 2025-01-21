@@ -93,3 +93,12 @@ export function popover_card_75(config: Record<string, unknown> = {}): { active:
     ts: '2025-01-15 19:44:45 +0530'
   };
 }
+
+// Step 84: fix(ui): polish avatar-stack for collaborator presence indicators with live border rings
+export function avatar_stack_83(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 83,
+    ts: '2025-01-21 15:07:12 +0530'
+  };
+}
