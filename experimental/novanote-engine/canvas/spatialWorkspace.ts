@@ -93,3 +93,12 @@ export function pan_momentum_73(config: Record<string, unknown> = {}): { active:
     ts: '2025-01-15 15:29:25 +0530'
   };
 }
+
+// Step 82: refactor(canvas): update card-grouping for visual lasso frames grouping related concept cards
+export function card_grouping_81(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 81,
+    ts: '2025-01-21 09:32:34 +0530'
+  };
+}
