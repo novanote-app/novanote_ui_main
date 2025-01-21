@@ -93,3 +93,12 @@ export function leader_key_77(config: Record<string, unknown> = {}): { active: b
     ts: '2025-01-16 12:18:48 +0530'
   };
 }
+
+// Step 86: style(shortcuts): add emacs-kill-ring for clipboard yank history with cycle register
+export function emacs_kill_ring_85(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 85,
+    ts: '2025-01-21 16:00:48 +0530'
+  };
+}
