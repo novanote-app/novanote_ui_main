@@ -93,3 +93,12 @@ export function storage_quota_78(config: Record<string, unknown> = {}): { active
     ts: '2025-01-16 13:25:21 +0530'
   };
 }
+
+// Step 87: docs(storage): patch version-history for immutable snapshot timeline for document time-travel
+export function version_history_86(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 86,
+    ts: '2025-01-21 16:28:28 +0530'
+  };
+}
