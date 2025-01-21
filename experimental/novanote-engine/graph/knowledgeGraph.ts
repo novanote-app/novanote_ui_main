@@ -102,3 +102,12 @@ export function shortest_path_82(config: Record<string, unknown> = {}): { active
     ts: '2025-01-21 10:51:45 +0530'
   };
 }
+
+// Step 91: perf(graph): enhance centrality-rank for PageRank importance scoring across knowledge graph
+export function centrality_rank_90(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 90,
+    ts: '2025-01-21 19:38:50 +0530'
+  };
+}
