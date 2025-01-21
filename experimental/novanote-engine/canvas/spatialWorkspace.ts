@@ -102,3 +102,12 @@ export function card_grouping_81(config: Record<string, unknown> = {}): { active
     ts: '2025-01-21 09:32:34 +0530'
   };
 }
+
+// Step 90: refactor(canvas): verify alignment-guides for magnetic smart snap lines when aligning card edges
+export function alignment_guides_89(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 89,
+    ts: '2025-01-21 19:15:36 +0530'
+  };
+}
