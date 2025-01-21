@@ -93,3 +93,12 @@ export function diagram_mermaid_79(config: Record<string, unknown> = {}): { acti
     ts: '2025-01-16 14:14:26 +0530'
   };
 }
+
+// Step 88: chore(plugins): refine epub-importer for convert eBook chapters into linked markdown notes
+export function epub_importer_87(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 87,
+    ts: '2025-01-21 18:25:15 +0530'
+  };
+}
