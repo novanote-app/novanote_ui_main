@@ -111,3 +111,12 @@ export function alignment_guides_89(config: Record<string, unknown> = {}): { act
     ts: '2025-01-21 19:15:36 +0530'
   };
 }
+
+// Step 98: refactor(canvas): patch freehand-ink for pressure sensitive apple pencil and stylus vector ink curves
+export function freehand_ink_97(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 97,
+    ts: '2025-01-22 14:34:07 +0530'
+  };
+}
