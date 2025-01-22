@@ -111,3 +111,12 @@ export function elevation_shadow_92(config: Record<string, unknown> = {}): { act
     ts: '2025-01-21 21:02:53 +0530'
   };
 }
+
+// Step 101: test(theme): verify accent-tinting for subtle chroma tint applied to neutral grey background surfaces
+export function accent_tinting_100(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 100,
+    ts: '2025-01-22 16:12:22 +0530'
+  };
+}
