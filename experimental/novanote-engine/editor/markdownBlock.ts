@@ -111,3 +111,12 @@ export function foldable_section_88(config: Record<string, unknown> = {}): { act
     ts: '2025-01-21 18:44:58 +0530'
   };
 }
+
+// Step 97: feat(editor): add rich-embed for oEmbed parser for figma, youtube, and codepen widgets
+export function rich_embed_96(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 96,
+    ts: '2025-01-22 14:26:03 +0530'
+  };
+}
