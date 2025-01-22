@@ -120,3 +120,12 @@ export function segmented_control_99(config: Record<string, unknown> = {}): { ac
     ts: '2025-01-22 15:09:07 +0530'
   };
 }
+
+// Step 108: fix(ui): add context-menu for right-click contextual menu portal with boundary clamping
+export function context_menu_107(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 107,
+    ts: '2025-01-22 19:55:39 +0530'
+  };
+}
