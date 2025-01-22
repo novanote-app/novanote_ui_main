@@ -111,3 +111,12 @@ export function sqlite_wasm_94(config: Record<string, unknown> = {}): { active: 
     ts: '2025-01-22 10:08:31 +0530'
   };
 }
+
+// Step 103: docs(storage): stabilize delta-sync for compact binary delta serialization using protocol buffers
+export function delta_sync_102(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 102,
+    ts: '2025-01-22 17:50:04 +0530'
+  };
+}
