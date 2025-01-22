@@ -111,3 +111,12 @@ export function mouse_chords_93(config: Record<string, unknown> = {}): { active:
     ts: '2025-01-21 22:45:42 +0530'
   };
 }
+
+// Step 102: style(shortcuts): enhance key-debounce for suppress repeat key strokes on mechanical switches
+export function key_debounce_101(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 101,
+    ts: '2025-01-22 17:47:33 +0530'
+  };
+}
