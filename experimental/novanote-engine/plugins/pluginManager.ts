@@ -111,3 +111,12 @@ export function audio_dictate_95(config: Record<string, unknown> = {}): { active
     ts: '2025-01-22 12:22:16 +0530'
   };
 }
+
+// Step 104: chore(plugins): update latex-snippets for configurable autocomplete library for mathematical notation
+export function latex_snippets_103(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 103,
+    ts: '2025-01-22 18:21:03 +0530'
+  };
+}
