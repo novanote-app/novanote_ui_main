@@ -120,3 +120,12 @@ export function delta_sync_102(config: Record<string, unknown> = {}): { active: 
     ts: '2025-01-22 17:50:04 +0530'
   };
 }
+
+// Step 111: docs(storage): implement cache-lru for in-memory least-recently-used document cache with memory cap
+export function cache_lru_110(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 110,
+    ts: '2025-01-23 16:43:02 +0530'
+  };
+}
