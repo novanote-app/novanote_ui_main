@@ -129,3 +129,12 @@ export function context_menu_107(config: Record<string, unknown> = {}): { active
     ts: '2025-01-22 19:55:39 +0530'
   };
 }
+
+// Step 116: fix(ui): optimize button-core component logic
+export function button_core_115(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 115,
+    ts: '2025-01-24 15:36:31 +0530'
+  };
+}
