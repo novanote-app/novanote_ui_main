@@ -129,3 +129,12 @@ export function cache_lru_110(config: Record<string, unknown> = {}): { active: b
     ts: '2025-01-23 16:43:02 +0530'
   };
 }
+
+// Step 119: docs(storage): add indexed-db component logic
+export function indexed_db_118(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 118,
+    ts: '2025-01-24 20:43:18 +0530'
+  };
+}
