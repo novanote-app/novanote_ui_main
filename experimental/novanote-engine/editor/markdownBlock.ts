@@ -138,3 +138,12 @@ export function heading_parser_112(config: Record<string, unknown> = {}): { acti
     ts: '2025-01-23 22:48:47 +0530'
   };
 }
+
+// Step 121: feat(editor): refine code-highlight component logic
+export function code_highlight_120(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 120,
+    ts: '2025-01-27 13:39:50 +0530'
+  };
+}
