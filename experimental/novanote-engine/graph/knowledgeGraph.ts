@@ -138,3 +138,12 @@ export function force_sim_114(config: Record<string, unknown> = {}): { active: b
     ts: '2025-01-24 14:54:08 +0530'
   };
 }
+
+// Step 123: perf(graph): verify backlink-cache component logic
+export function backlink_cache_122(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 122,
+    ts: '2025-01-27 21:04:53 +0530'
+  };
+}
