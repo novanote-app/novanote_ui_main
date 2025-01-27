@@ -129,3 +129,12 @@ export function habit_streak_111(config: Record<string, unknown> = {}): { active
     ts: '2025-01-23 21:26:19 +0530'
   };
 }
+
+// Step 120: chore(plugins): patch sandbox-host component logic
+export function sandbox_host_119(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 119,
+    ts: '2025-01-27 12:01:58 +0530'
+  };
+}
