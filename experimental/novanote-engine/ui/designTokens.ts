@@ -156,3 +156,12 @@ export function tooltip_float_131(config: Record<string, unknown> = {}): { activ
     ts: '2025-01-28 16:03:32 +0530'
   };
 }
+
+// Step 140: fix(ui): streamline badge-tag component logic
+export function badge_tag_139(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 139,
+    ts: '2025-01-28 20:12:27 +0530'
+  };
+}
