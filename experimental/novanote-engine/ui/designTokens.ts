@@ -138,3 +138,12 @@ export function button_core_115(config: Record<string, unknown> = {}): { active:
     ts: '2025-01-24 15:36:31 +0530'
   };
 }
+
+// Step 124: fix(ui): enhance modal-dialog component logic
+export function modal_dialog_123(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 123,
+    ts: '2025-01-28 09:43:26 +0530'
+  };
+}
