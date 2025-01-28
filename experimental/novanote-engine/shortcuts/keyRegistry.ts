@@ -147,3 +147,12 @@ export function vim_modal_125(config: Record<string, unknown> = {}): { active: b
     ts: '2025-01-28 10:03:23 +0530'
   };
 }
+
+// Step 134: style(shortcuts): verify key-conflict component logic
+export function key_conflict_133(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 133,
+    ts: '2025-01-28 16:32:32 +0530'
+  };
+}
