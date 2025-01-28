@@ -138,3 +138,12 @@ export function chord_tracker_117(config: Record<string, unknown> = {}): { activ
     ts: '2025-01-24 18:07:12 +0530'
   };
 }
+
+// Step 126: style(shortcuts): update vim-modal component logic
+export function vim_modal_125(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 125,
+    ts: '2025-01-28 10:03:23 +0530'
+  };
+}
