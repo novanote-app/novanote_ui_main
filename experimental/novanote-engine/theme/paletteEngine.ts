@@ -138,3 +138,12 @@ export function hsl_token_116(config: Record<string, unknown> = {}): { active: b
     ts: '2025-01-24 15:42:34 +0530'
   };
 }
+
+// Step 125: test(theme): stabilize dark-override component logic
+export function dark_override_124(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 124,
+    ts: '2025-01-28 09:58:20 +0530'
+  };
+}
