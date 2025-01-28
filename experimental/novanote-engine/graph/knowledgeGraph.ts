@@ -156,3 +156,12 @@ export function cluster_detect_130(config: Record<string, unknown> = {}): { acti
     ts: '2025-01-28 15:51:52 +0530'
   };
 }
+
+// Step 139: perf(graph): polish node-filter component logic
+export function node_filter_138(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 138,
+    ts: '2025-01-28 19:47:09 +0530'
+  };
+}
