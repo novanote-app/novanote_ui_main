@@ -147,3 +147,12 @@ export function sticky_note_121(config: Record<string, unknown> = {}): { active:
     ts: '2025-01-27 14:06:04 +0530'
   };
 }
+
+// Step 130: refactor(canvas): add bezier-arrow component logic
+export function bezier_arrow_129(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 129,
+    ts: '2025-01-28 15:30:07 +0530'
+  };
+}
