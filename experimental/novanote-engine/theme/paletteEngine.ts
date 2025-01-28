@@ -156,3 +156,12 @@ export function contrast_wcag_132(config: Record<string, unknown> = {}): { activ
     ts: '2025-01-28 16:10:01 +0530'
   };
 }
+
+// Step 141: test(theme): add font-scale component logic
+export function font_scale_140(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 140,
+    ts: '2025-01-28 20:22:57 +0530'
+  };
+}
