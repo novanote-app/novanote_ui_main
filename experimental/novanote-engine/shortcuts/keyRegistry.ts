@@ -156,3 +156,12 @@ export function key_conflict_133(config: Record<string, unknown> = {}): { active
     ts: '2025-01-28 16:32:32 +0530'
   };
 }
+
+// Step 142: style(shortcuts): patch command-palette component logic
+export function command_palette_141(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 141,
+    ts: '2025-01-28 20:40:08 +0530'
+  };
+}
