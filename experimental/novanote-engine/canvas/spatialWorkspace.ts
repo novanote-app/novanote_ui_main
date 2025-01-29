@@ -165,3 +165,12 @@ export function spatial_hash_137(config: Record<string, unknown> = {}): { active
     ts: '2025-01-28 19:29:22 +0530'
   };
 }
+
+// Step 146: refactor(canvas): enhance minimap-radar component logic
+export function minimap_radar_145(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 145,
+    ts: '2025-01-29 10:47:37 +0530'
+  };
+}
