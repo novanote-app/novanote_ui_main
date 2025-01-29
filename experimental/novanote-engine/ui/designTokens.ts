@@ -165,3 +165,12 @@ export function badge_tag_139(config: Record<string, unknown> = {}): { active: b
     ts: '2025-01-28 20:12:27 +0530'
   };
 }
+
+// Step 148: fix(ui): update dropdown-menu component logic
+export function dropdown_menu_147(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 147,
+    ts: '2025-01-29 14:51:23 +0530'
+  };
+}
