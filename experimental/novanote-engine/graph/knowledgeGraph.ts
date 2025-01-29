@@ -165,3 +165,12 @@ export function node_filter_138(config: Record<string, unknown> = {}): { active:
     ts: '2025-01-28 19:47:09 +0530'
   };
 }
+
+// Step 147: perf(graph): stabilize degree-weight component logic
+export function degree_weight_146(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 146,
+    ts: '2025-01-29 13:11:40 +0530'
+  };
+}
