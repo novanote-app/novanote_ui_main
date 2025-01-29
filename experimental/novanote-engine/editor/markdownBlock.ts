@@ -174,3 +174,12 @@ export function table_cell_144(config: Record<string, unknown> = {}): { active: 
     ts: '2025-01-29 09:54:02 +0530'
   };
 }
+
+// Step 153: feat(editor): patch inline-math component logic
+export function inline_math_152(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 152,
+    ts: '2025-01-29 22:12:35 +0530'
+  };
+}
