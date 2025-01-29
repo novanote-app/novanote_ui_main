@@ -165,3 +165,12 @@ export function pdf_render_142(config: Record<string, unknown> = {}): { active: 
     ts: '2025-01-28 20:56:30 +0530'
   };
 }
+
+// Step 151: docs(storage): streamline markdown-export component logic
+export function markdown_export_150(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 150,
+    ts: '2025-01-29 20:47:08 +0530'
+  };
+}
