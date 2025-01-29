@@ -165,3 +165,12 @@ export function callout_box_136(config: Record<string, unknown> = {}): { active:
     ts: '2025-01-28 18:54:27 +0530'
   };
 }
+
+// Step 145: feat(editor): verify table-cell component logic
+export function table_cell_144(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 144,
+    ts: '2025-01-29 09:54:02 +0530'
+  };
+}
