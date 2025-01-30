@@ -174,3 +174,12 @@ export function dropdown_menu_147(config: Record<string, unknown> = {}): { activ
     ts: '2025-01-29 14:51:23 +0530'
   };
 }
+
+// Step 156: fix(ui): verify slider-bar component logic
+export function slider_bar_155(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 155,
+    ts: '2025-01-30 12:30:30 +0530'
+  };
+}
