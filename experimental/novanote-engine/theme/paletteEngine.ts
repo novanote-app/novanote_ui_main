@@ -183,3 +183,12 @@ export function theme_preset_156(config: Record<string, unknown> = {}): { active
     ts: '2025-01-30 12:33:30 +0530'
   };
 }
+
+// Step 165: test(theme): refine syntax-theme component logic
+export function syntax_theme_164(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 164,
+    ts: '2025-01-30 21:32:41 +0530'
+  };
+}
