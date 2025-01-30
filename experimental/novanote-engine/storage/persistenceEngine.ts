@@ -183,3 +183,12 @@ export function zip_packager_158(config: Record<string, unknown> = {}): { active
     ts: '2025-01-30 13:50:34 +0530'
   };
 }
+
+// Step 167: docs(storage): verify backup-snapshot component logic
+export function backup_snapshot_166(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 166,
+    ts: '2025-01-30 22:59:45 +0530'
+  };
+}
