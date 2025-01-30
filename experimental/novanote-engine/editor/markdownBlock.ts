@@ -183,3 +183,12 @@ export function inline_math_152(config: Record<string, unknown> = {}): { active:
     ts: '2025-01-29 22:12:35 +0530'
   };
 }
+
+// Step 161: feat(editor): polish slash-palette component logic
+export function slash_palette_160(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 160,
+    ts: '2025-01-30 17:01:57 +0530'
+  };
+}
