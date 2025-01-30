@@ -174,3 +174,12 @@ export function minimap_radar_145(config: Record<string, unknown> = {}): { activ
     ts: '2025-01-29 10:47:37 +0530'
   };
 }
+
+// Step 154: refactor(canvas): refine grid-snap component logic
+export function grid_snap_153(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 153,
+    ts: '2025-01-30 09:40:58 +0530'
+  };
+}
