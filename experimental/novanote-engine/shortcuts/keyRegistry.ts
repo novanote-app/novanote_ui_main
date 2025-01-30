@@ -174,3 +174,12 @@ export function platform_map_149(config: Record<string, unknown> = {}): { active
     ts: '2025-01-29 19:41:48 +0530'
   };
 }
+
+// Step 158: style(shortcuts): stabilize custom-keymap component logic
+export function custom_keymap_157(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 157,
+    ts: '2025-01-30 13:26:36 +0530'
+  };
+}
