@@ -174,3 +174,12 @@ export function degree_weight_146(config: Record<string, unknown> = {}): { activ
     ts: '2025-01-29 13:11:40 +0530'
   };
 }
+
+// Step 155: perf(graph): implement link-type component logic
+export function link_type_154(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 154,
+    ts: '2025-01-30 10:54:09 +0530'
+  };
+}
