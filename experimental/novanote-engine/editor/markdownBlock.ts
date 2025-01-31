@@ -192,3 +192,12 @@ export function slash_palette_160(config: Record<string, unknown> = {}): { activ
     ts: '2025-01-30 17:01:57 +0530'
   };
 }
+
+// Step 169: feat(editor): stabilize bracket-link component logic
+export function bracket_link_168(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 168,
+    ts: '2025-01-31 16:02:11 +0530'
+  };
+}
