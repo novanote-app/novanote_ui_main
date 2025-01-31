@@ -192,3 +192,12 @@ export function lasso_select_161(config: Record<string, unknown> = {}): { active
     ts: '2025-01-30 18:22:56 +0530'
   };
 }
+
+// Step 170: refactor(canvas): update layer-stack component logic
+export function layer_stack_169(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 169,
+    ts: '2025-01-31 21:48:32 +0530'
+  };
+}
