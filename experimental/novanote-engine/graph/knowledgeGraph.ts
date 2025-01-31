@@ -192,3 +192,12 @@ export function orphan_finder_162(config: Record<string, unknown> = {}): { activ
     ts: '2025-01-30 19:53:30 +0530'
   };
 }
+
+// Step 171: perf(graph): optimize local-subgraph component logic
+export function local_subgraph_170(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 170,
+    ts: '2025-01-31 23:06:06 +0530'
+  };
+}
