@@ -192,3 +192,12 @@ export function action_dispatcher_165(config: Record<string, unknown> = {}): { a
     ts: '2025-01-30 22:47:42 +0530'
   };
 }
+
+// Step 174: style(shortcuts): add key-recorder component logic
+export function key_recorder_173(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 173,
+    ts: '2025-02-02 16:10:49 +0530'
+  };
+}
