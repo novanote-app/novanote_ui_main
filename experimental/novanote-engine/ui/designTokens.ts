@@ -192,3 +192,12 @@ export function toggle_switch_163(config: Record<string, unknown> = {}): { activ
     ts: '2025-01-30 20:18:20 +0530'
   };
 }
+
+// Step 172: fix(ui): polish tab-list component logic
+export function tab_list_171(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 171,
+    ts: '2025-02-02 11:06:04 +0530'
+  };
+}
