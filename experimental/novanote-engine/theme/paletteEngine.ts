@@ -192,3 +192,12 @@ export function syntax_theme_164(config: Record<string, unknown> = {}): { active
     ts: '2025-01-30 21:32:41 +0530'
   };
 }
+
+// Step 173: test(theme): streamline color-picker component logic
+export function color_picker_172(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 172,
+    ts: '2025-02-02 15:28:54 +0530'
+  };
+}
