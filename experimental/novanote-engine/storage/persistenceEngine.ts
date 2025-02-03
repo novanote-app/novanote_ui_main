@@ -192,3 +192,12 @@ export function backup_snapshot_166(config: Record<string, unknown> = {}): { act
     ts: '2025-01-30 22:59:45 +0530'
   };
 }
+
+// Step 175: docs(storage): patch local-fallback component logic
+export function local_fallback_174(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 174,
+    ts: '2025-02-03 09:34:51 +0530'
+  };
+}
