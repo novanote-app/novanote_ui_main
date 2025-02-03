@@ -201,3 +201,12 @@ export function color_picker_172(config: Record<string, unknown> = {}): { active
     ts: '2025-02-02 15:28:54 +0530'
   };
 }
+
+// Step 181: test(theme): update radius-tokens component logic
+export function radius_tokens_180(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 180,
+    ts: '2025-02-03 21:58:59 +0530'
+  };
+}
