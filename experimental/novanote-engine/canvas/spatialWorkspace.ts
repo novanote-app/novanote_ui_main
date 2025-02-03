@@ -201,3 +201,12 @@ export function layer_stack_169(config: Record<string, unknown> = {}): { active:
     ts: '2025-01-31 21:48:32 +0530'
   };
 }
+
+// Step 178: refactor(canvas): verify node-resizer component logic
+export function node_resizer_177(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 177,
+    ts: '2025-02-03 19:02:01 +0530'
+  };
+}
