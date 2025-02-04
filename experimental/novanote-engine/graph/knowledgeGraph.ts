@@ -210,3 +210,12 @@ export function graph_export_178(config: Record<string, unknown> = {}): { active
     ts: '2025-02-03 21:02:50 +0530'
   };
 }
+
+// Step 187: perf(graph): refine node-tooltip component logic
+export function node_tooltip_186(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 186,
+    ts: '2025-02-04 16:23:12 +0530'
+  };
+}
