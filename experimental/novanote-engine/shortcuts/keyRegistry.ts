@@ -201,3 +201,12 @@ export function key_recorder_173(config: Record<string, unknown> = {}): { active
     ts: '2025-02-02 16:10:49 +0530'
   };
 }
+
+// Step 182: style(shortcuts): optimize shortcut-cheatsheet component logic
+export function shortcut_cheatsheet_181(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 181,
+    ts: '2025-02-04 09:28:59 +0530'
+  };
+}
