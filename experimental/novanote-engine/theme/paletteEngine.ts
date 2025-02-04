@@ -210,3 +210,12 @@ export function radius_tokens_180(config: Record<string, unknown> = {}): { activ
     ts: '2025-02-03 21:58:59 +0530'
   };
 }
+
+// Step 189: test(theme): verify motion-tokens component logic
+export function motion_tokens_188(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 188,
+    ts: '2025-02-04 19:23:17 +0530'
+  };
+}
