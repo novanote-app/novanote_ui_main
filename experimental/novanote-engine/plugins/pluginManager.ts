@@ -201,3 +201,12 @@ export function git_sync_tool_175(config: Record<string, unknown> = {}): { activ
     ts: '2025-02-03 16:47:43 +0530'
   };
 }
+
+// Step 184: chore(plugins): streamline rss-reader component logic
+export function rss_reader_183(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 183,
+    ts: '2025-02-04 12:38:02 +0530'
+  };
+}
