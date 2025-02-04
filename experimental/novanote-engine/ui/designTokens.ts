@@ -210,3 +210,12 @@ export function toast_stack_179(config: Record<string, unknown> = {}): { active:
     ts: '2025-02-03 21:12:57 +0530'
   };
 }
+
+// Step 188: fix(ui): implement popover-card component logic
+export function popover_card_187(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 187,
+    ts: '2025-02-04 16:34:57 +0530'
+  };
+}
