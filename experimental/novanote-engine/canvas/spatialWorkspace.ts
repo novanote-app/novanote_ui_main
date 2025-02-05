@@ -219,3 +219,12 @@ export function pan_momentum_185(config: Record<string, unknown> = {}): { active
     ts: '2025-02-04 15:18:13 +0530'
   };
 }
+
+// Step 194: refactor(canvas): polish card-grouping component logic
+export function card_grouping_193(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 193,
+    ts: '2025-02-05 15:36:12 +0530'
+  };
+}
