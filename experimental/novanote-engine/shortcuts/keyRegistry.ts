@@ -210,3 +210,12 @@ export function shortcut_cheatsheet_181(config: Record<string, unknown> = {}): {
     ts: '2025-02-04 09:28:59 +0530'
   };
 }
+
+// Step 190: style(shortcuts): enhance leader-key component logic
+export function leader_key_189(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 189,
+    ts: '2025-02-05 09:19:50 +0530'
+  };
+}
