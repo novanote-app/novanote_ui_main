@@ -210,3 +210,12 @@ export function crypto_vault_182(config: Record<string, unknown> = {}): { active
     ts: '2025-02-04 10:35:15 +0530'
   };
 }
+
+// Step 191: docs(storage): stabilize storage-quota component logic
+export function storage_quota_190(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 190,
+    ts: '2025-02-05 11:24:12 +0530'
+  };
+}
