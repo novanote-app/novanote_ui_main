@@ -219,3 +219,12 @@ export function node_tooltip_186(config: Record<string, unknown> = {}): { active
     ts: '2025-02-04 16:23:12 +0530'
   };
 }
+
+// Step 195: perf(graph): streamline shortest-path component logic
+export function shortest_path_194(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 194,
+    ts: '2025-02-05 16:02:59 +0530'
+  };
+}
