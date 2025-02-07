@@ -228,3 +228,12 @@ export function avatar_stack_195(config: Record<string, unknown> = {}): { active
     ts: '2025-02-05 17:59:52 +0530'
   };
 }
+
+// Step 204: fix(ui): optimize skeleton-loader component logic
+export function skeleton_loader_203(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 203,
+    ts: '2025-02-07 14:30:48 +0530'
+  };
+}
