@@ -228,3 +228,12 @@ export function card_grouping_193(config: Record<string, unknown> = {}): { activ
     ts: '2025-02-05 15:36:12 +0530'
   };
 }
+
+// Step 202: refactor(canvas): stabilize alignment-guides component logic
+export function alignment_guides_201(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 201,
+    ts: '2025-02-07 13:53:58 +0530'
+  };
+}
