@@ -237,3 +237,12 @@ export function mouse_chords_205(config: Record<string, unknown> = {}): { active
     ts: '2025-02-07 15:24:22 +0530'
   };
 }
+
+// Step 214: style(shortcuts): update key-debounce component logic
+export function key_debounce_213(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 213,
+    ts: '2025-02-07 20:32:15 +0530'
+  };
+}
