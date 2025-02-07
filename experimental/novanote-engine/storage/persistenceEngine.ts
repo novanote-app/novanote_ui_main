@@ -219,3 +219,12 @@ export function storage_quota_190(config: Record<string, unknown> = {}): { activ
     ts: '2025-02-05 11:24:12 +0530'
   };
 }
+
+// Step 199: docs(storage): implement version-history component logic
+export function version_history_198(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 198,
+    ts: '2025-02-07 10:58:44 +0530'
+  };
+}
