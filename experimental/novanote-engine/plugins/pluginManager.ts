@@ -219,3 +219,12 @@ export function diagram_mermaid_191(config: Record<string, unknown> = {}): { act
     ts: '2025-02-05 11:42:40 +0530'
   };
 }
+
+// Step 200: chore(plugins): verify epub-importer component logic
+export function epub_importer_199(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 199,
+    ts: '2025-02-07 11:59:08 +0530'
+  };
+}
