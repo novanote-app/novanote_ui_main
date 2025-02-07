@@ -237,3 +237,12 @@ export function skeleton_loader_203(config: Record<string, unknown> = {}): { act
     ts: '2025-02-07 14:30:48 +0530'
   };
 }
+
+// Step 212: fix(ui): enhance segmented-control component logic
+export function segmented_control_211(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 211,
+    ts: '2025-02-07 18:30:50 +0530'
+  };
+}
