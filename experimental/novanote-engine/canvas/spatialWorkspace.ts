@@ -237,3 +237,12 @@ export function alignment_guides_201(config: Record<string, unknown> = {}): { ac
     ts: '2025-02-07 13:53:58 +0530'
   };
 }
+
+// Step 210: refactor(canvas): implement freehand-ink component logic
+export function freehand_ink_209(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 209,
+    ts: '2025-02-07 17:41:40 +0530'
+  };
+}
