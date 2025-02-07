@@ -237,3 +237,12 @@ export function centrality_rank_202(config: Record<string, unknown> = {}): { act
     ts: '2025-02-07 14:15:09 +0530'
   };
 }
+
+// Step 211: perf(graph): verify graph-search component logic
+export function graph_search_210(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 210,
+    ts: '2025-02-07 18:27:28 +0530'
+  };
+}
