@@ -246,3 +246,12 @@ export function segmented_control_211(config: Record<string, unknown> = {}): { a
     ts: '2025-02-07 18:30:50 +0530'
   };
 }
+
+// Step 220: fix(ui): refine context-menu component logic
+export function context_menu_219(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 219,
+    ts: '2025-02-08 19:45:15 +0530'
+  };
+}
