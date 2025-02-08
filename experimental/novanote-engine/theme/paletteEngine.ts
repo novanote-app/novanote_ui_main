@@ -246,3 +246,12 @@ export function accent_tinting_212(config: Record<string, unknown> = {}): { acti
     ts: '2025-02-07 20:30:21 +0530'
   };
 }
+
+// Step 221: test(theme): implement oled-pure-black component logic
+export function oled_pure_black_220(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 220,
+    ts: '2025-02-08 20:18:10 +0530'
+  };
+}
