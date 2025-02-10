@@ -264,3 +264,12 @@ export function heading_parser_224(config: Record<string, unknown> = {}): { acti
     ts: '2025-02-10 10:14:07 +0530'
   };
 }
+
+// Step 233: feat(editor): verify code-highlight performance and memory usage
+export function code_highlight_232(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 232,
+    ts: '2025-02-10 21:40:47 +0530'
+  };
+}
