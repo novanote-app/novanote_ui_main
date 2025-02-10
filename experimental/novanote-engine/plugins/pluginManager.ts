@@ -255,3 +255,12 @@ export function habit_streak_223(config: Record<string, unknown> = {}): { active
     ts: '2025-02-10 10:05:05 +0530'
   };
 }
+
+// Step 232: chore(plugins): implement sandbox-host performance and memory usage
+export function sandbox_host_231(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 231,
+    ts: '2025-02-10 21:01:03 +0530'
+  };
+}
