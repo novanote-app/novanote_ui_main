@@ -255,3 +255,12 @@ export function cache_lru_222(config: Record<string, unknown> = {}): { active: b
     ts: '2025-02-10 09:50:27 +0530'
   };
 }
+
+// Step 231: docs(storage): refine indexed-db performance and memory usage
+export function indexed_db_230(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 230,
+    ts: '2025-02-10 16:08:27 +0530'
+  };
+}
