@@ -246,3 +246,12 @@ export function key_debounce_213(config: Record<string, unknown> = {}): { active
     ts: '2025-02-07 20:32:15 +0530'
   };
 }
+
+// Step 222: style(shortcuts): verify action-macro component logic
+export function action_macro_221(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 221,
+    ts: '2025-02-10 09:38:21 +0530'
+  };
+}
