@@ -264,3 +264,12 @@ export function hsl_token_228(config: Record<string, unknown> = {}): { active: b
     ts: '2025-02-10 14:26:18 +0530'
   };
 }
+
+// Step 237: test(theme): optimize dark-override performance and memory usage
+export function dark_override_236(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 236,
+    ts: '2025-02-11 20:04:00 +0530'
+  };
+}
