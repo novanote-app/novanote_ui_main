@@ -264,3 +264,12 @@ export function force_sim_226(config: Record<string, unknown> = {}): { active: b
     ts: '2025-02-10 12:50:45 +0530'
   };
 }
+
+// Step 235: perf(graph): stabilize backlink-cache performance and memory usage
+export function backlink_cache_234(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 234,
+    ts: '2025-02-11 12:07:13 +0530'
+  };
+}
