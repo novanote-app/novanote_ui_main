@@ -273,3 +273,12 @@ export function code_highlight_232(config: Record<string, unknown> = {}): { acti
     ts: '2025-02-10 21:40:47 +0530'
   };
 }
+
+// Step 241: feat(editor): patch task-item performance and memory usage
+export function task_item_240(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 240,
+    ts: '2025-02-12 14:32:46 +0530'
+  };
+}
