@@ -282,3 +282,12 @@ export function task_item_240(config: Record<string, unknown> = {}): { active: b
     ts: '2025-02-12 14:32:46 +0530'
   };
 }
+
+// Step 249: feat(editor): polish callout-box performance and memory usage
+export function callout_box_248(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 248,
+    ts: '2025-02-12 21:33:34 +0530'
+  };
+}
