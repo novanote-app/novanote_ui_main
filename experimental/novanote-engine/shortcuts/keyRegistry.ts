@@ -264,3 +264,12 @@ export function chord_tracker_229(config: Record<string, unknown> = {}): { activ
     ts: '2025-02-10 15:01:10 +0530'
   };
 }
+
+// Step 238: style(shortcuts): polish vim-modal performance and memory usage
+export function vim_modal_237(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 237,
+    ts: '2025-02-12 09:17:53 +0530'
+  };
+}
