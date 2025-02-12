@@ -273,3 +273,12 @@ export function modal_dialog_235(config: Record<string, unknown> = {}): { active
     ts: '2025-02-11 16:58:08 +0530'
   };
 }
+
+// Step 244: fix(ui): verify tooltip-float performance and memory usage
+export function tooltip_float_243(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 243,
+    ts: '2025-02-12 16:19:17 +0530'
+  };
+}
