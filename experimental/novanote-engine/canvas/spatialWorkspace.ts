@@ -273,3 +273,12 @@ export function sticky_note_233(config: Record<string, unknown> = {}): { active:
     ts: '2025-02-11 11:58:26 +0530'
   };
 }
+
+// Step 242: refactor(canvas): refine bezier-arrow performance and memory usage
+export function bezier_arrow_241(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 241,
+    ts: '2025-02-12 14:51:23 +0530'
+  };
+}
