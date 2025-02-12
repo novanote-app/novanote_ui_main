@@ -273,3 +273,12 @@ export function vim_modal_237(config: Record<string, unknown> = {}): { active: b
     ts: '2025-02-12 09:17:53 +0530'
   };
 }
+
+// Step 246: style(shortcuts): stabilize key-conflict performance and memory usage
+export function key_conflict_245(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 245,
+    ts: '2025-02-12 17:16:26 +0530'
+  };
+}
