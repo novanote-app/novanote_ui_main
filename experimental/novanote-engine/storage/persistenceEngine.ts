@@ -282,3 +282,12 @@ export function diff_merge_246(config: Record<string, unknown> = {}): { active: 
     ts: '2025-02-12 20:15:28 +0530'
   };
 }
+
+// Step 255: docs(storage): verify pdf-render performance and memory usage
+export function pdf_render_254(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 254,
+    ts: '2025-02-14 21:04:19 +0530'
+  };
+}
