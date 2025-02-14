@@ -282,3 +282,12 @@ export function contrast_wcag_244(config: Record<string, unknown> = {}): { activ
     ts: '2025-02-12 16:30:05 +0530'
   };
 }
+
+// Step 253: test(theme): refine font-scale performance and memory usage
+export function font_scale_252(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 252,
+    ts: '2025-02-14 17:43:42 +0530'
+  };
+}
