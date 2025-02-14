@@ -282,3 +282,12 @@ export function tooltip_float_243(config: Record<string, unknown> = {}): { activ
     ts: '2025-02-12 16:19:17 +0530'
   };
 }
+
+// Step 252: fix(ui): patch badge-tag performance and memory usage
+export function badge_tag_251(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 251,
+    ts: '2025-02-14 15:47:20 +0530'
+  };
+}
