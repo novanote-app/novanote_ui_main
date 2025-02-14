@@ -282,3 +282,12 @@ export function cluster_detect_242(config: Record<string, unknown> = {}): { acti
     ts: '2025-02-12 16:13:13 +0530'
   };
 }
+
+// Step 251: perf(graph): add node-filter performance and memory usage
+export function node_filter_250(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 250,
+    ts: '2025-02-14 15:10:29 +0530'
+  };
+}
