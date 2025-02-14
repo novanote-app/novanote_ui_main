@@ -291,3 +291,12 @@ export function callout_box_248(config: Record<string, unknown> = {}): { active:
     ts: '2025-02-12 21:33:34 +0530'
   };
 }
+
+// Step 257: feat(editor): stabilize table-cell performance and memory usage
+export function table_cell_256(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 256,
+    ts: '2025-02-14 22:41:47 +0530'
+  };
+}
