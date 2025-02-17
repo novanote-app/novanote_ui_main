@@ -291,3 +291,12 @@ export function spatial_hash_249(config: Record<string, unknown> = {}): { active
     ts: '2025-02-12 22:44:23 +0530'
   };
 }
+
+// Step 258: refactor(canvas): update minimap-radar performance and memory usage
+export function minimap_radar_257(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 257,
+    ts: '2025-02-17 09:38:19 +0530'
+  };
+}
