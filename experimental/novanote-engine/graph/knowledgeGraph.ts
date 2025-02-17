@@ -291,3 +291,12 @@ export function node_filter_250(config: Record<string, unknown> = {}): { active:
     ts: '2025-02-14 15:10:29 +0530'
   };
 }
+
+// Step 259: perf(graph): optimize degree-weight performance and memory usage
+export function degree_weight_258(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 258,
+    ts: '2025-02-17 10:59:23 +0530'
+  };
+}
