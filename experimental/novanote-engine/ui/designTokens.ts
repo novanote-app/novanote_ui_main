@@ -291,3 +291,12 @@ export function badge_tag_251(config: Record<string, unknown> = {}): { active: b
     ts: '2025-02-14 15:47:20 +0530'
   };
 }
+
+// Step 260: fix(ui): polish dropdown-menu performance and memory usage
+export function dropdown_menu_259(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 259,
+    ts: '2025-02-17 12:30:06 +0530'
+  };
+}
