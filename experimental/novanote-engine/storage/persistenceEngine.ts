@@ -291,3 +291,12 @@ export function pdf_render_254(config: Record<string, unknown> = {}): { active: 
     ts: '2025-02-14 21:04:19 +0530'
   };
 }
+
+// Step 263: docs(storage): patch markdown-export performance and memory usage
+export function markdown_export_262(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 262,
+    ts: '2025-02-17 17:14:24 +0530'
+  };
+}
