@@ -300,3 +300,12 @@ export function table_cell_256(config: Record<string, unknown> = {}): { active: 
     ts: '2025-02-14 22:41:47 +0530'
   };
 }
+
+// Step 265: feat(editor): implement inline-math performance and memory usage
+export function inline_math_264(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 264,
+    ts: '2025-02-17 20:24:06 +0530'
+  };
+}
