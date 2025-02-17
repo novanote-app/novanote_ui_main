@@ -300,3 +300,12 @@ export function minimap_radar_257(config: Record<string, unknown> = {}): { activ
     ts: '2025-02-17 09:38:19 +0530'
   };
 }
+
+// Step 266: refactor(canvas): verify grid-snap performance and memory usage
+export function grid_snap_265(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 265,
+    ts: '2025-02-17 21:28:50 +0530'
+  };
+}
