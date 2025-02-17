@@ -291,3 +291,12 @@ export function command_palette_253(config: Record<string, unknown> = {}): { act
     ts: '2025-02-14 20:35:05 +0530'
   };
 }
+
+// Step 262: style(shortcuts): add platform-map performance and memory usage
+export function platform_map_261(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 261,
+    ts: '2025-02-17 14:37:35 +0530'
+  };
+}
