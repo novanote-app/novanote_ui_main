@@ -309,3 +309,12 @@ export function link_type_266(config: Record<string, unknown> = {}): { active: b
     ts: '2025-02-18 09:24:44 +0530'
   };
 }
+
+// Step 275: perf(graph): refine orphan-finder performance and memory usage
+export function orphan_finder_274(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 274,
+    ts: '2025-02-18 17:33:37 +0530'
+  };
+}
