@@ -309,3 +309,12 @@ export function theme_preset_268(config: Record<string, unknown> = {}): { active
     ts: '2025-02-18 10:52:17 +0530'
   };
 }
+
+// Step 277: test(theme): verify syntax-theme performance and memory usage
+export function syntax_theme_276(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 276,
+    ts: '2025-02-18 21:10:30 +0530'
+  };
+}
