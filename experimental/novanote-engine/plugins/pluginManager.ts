@@ -300,3 +300,12 @@ export function pomodoro_timer_263(config: Record<string, unknown> = {}): { acti
     ts: '2025-02-17 20:09:30 +0530'
   };
 }
+
+// Step 272: chore(plugins): streamline word-counter performance and memory usage
+export function word_counter_271(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 271,
+    ts: '2025-02-18 12:25:25 +0530'
+  };
+}
