@@ -309,3 +309,12 @@ export function grid_snap_265(config: Record<string, unknown> = {}): { active: b
     ts: '2025-02-17 21:28:50 +0530'
   };
 }
+
+// Step 274: refactor(canvas): patch lasso-select performance and memory usage
+export function lasso_select_273(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 273,
+    ts: '2025-02-18 16:20:43 +0530'
+  };
+}
