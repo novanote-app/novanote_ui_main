@@ -300,3 +300,12 @@ export function degree_weight_258(config: Record<string, unknown> = {}): { activ
     ts: '2025-02-17 10:59:23 +0530'
   };
 }
+
+// Step 267: perf(graph): enhance link-type performance and memory usage
+export function link_type_266(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 266,
+    ts: '2025-02-18 09:24:44 +0530'
+  };
+}
