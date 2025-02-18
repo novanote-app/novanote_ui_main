@@ -300,3 +300,12 @@ export function markdown_export_262(config: Record<string, unknown> = {}): { act
     ts: '2025-02-17 17:14:24 +0530'
   };
 }
+
+// Step 271: docs(storage): polish zip-packager performance and memory usage
+export function zip_packager_270(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 270,
+    ts: '2025-02-18 12:11:57 +0530'
+  };
+}
