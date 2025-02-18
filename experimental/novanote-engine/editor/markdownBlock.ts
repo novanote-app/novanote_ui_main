@@ -309,3 +309,12 @@ export function inline_math_264(config: Record<string, unknown> = {}): { active:
     ts: '2025-02-17 20:24:06 +0530'
   };
 }
+
+// Step 273: feat(editor): add slash-palette performance and memory usage
+export function slash_palette_272(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 272,
+    ts: '2025-02-18 13:17:33 +0530'
+  };
+}
