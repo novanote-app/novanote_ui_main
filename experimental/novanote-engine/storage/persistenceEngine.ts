@@ -318,3 +318,12 @@ export function backup_snapshot_278(config: Record<string, unknown> = {}): { act
     ts: '2025-02-18 22:02:13 +0530'
   };
 }
+
+// Step 287: docs(storage): implement local-fallback performance and memory usage
+export function local_fallback_286(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 286,
+    ts: '2025-02-19 19:41:58 +0530'
+  };
+}
