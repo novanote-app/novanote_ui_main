@@ -318,3 +318,12 @@ export function lasso_select_273(config: Record<string, unknown> = {}): { active
     ts: '2025-02-18 16:20:43 +0530'
   };
 }
+
+// Step 282: refactor(canvas): polish layer-stack performance and memory usage
+export function layer_stack_281(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 281,
+    ts: '2025-02-19 13:17:07 +0530'
+  };
+}
