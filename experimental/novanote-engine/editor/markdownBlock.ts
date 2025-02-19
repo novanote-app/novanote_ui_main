@@ -318,3 +318,12 @@ export function slash_palette_272(config: Record<string, unknown> = {}): { activ
     ts: '2025-02-18 13:17:33 +0530'
   };
 }
+
+// Step 281: feat(editor): optimize bracket-link performance and memory usage
+export function bracket_link_280(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 280,
+    ts: '2025-02-19 09:19:09 +0530'
+  };
+}
