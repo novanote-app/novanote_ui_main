@@ -327,3 +327,12 @@ export function layer_stack_281(config: Record<string, unknown> = {}): { active:
     ts: '2025-02-19 13:17:07 +0530'
   };
 }
+
+// Step 290: refactor(canvas): stabilize node-resizer performance and memory usage
+export function node_resizer_289(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 289,
+    ts: '2025-02-20 15:10:21 +0530'
+  };
+}
