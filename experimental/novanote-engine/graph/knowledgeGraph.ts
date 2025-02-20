@@ -327,3 +327,12 @@ export function local_subgraph_282(config: Record<string, unknown> = {}): { acti
     ts: '2025-02-19 13:28:00 +0530'
   };
 }
+
+// Step 291: perf(graph): update graph-export performance and memory usage
+export function graph_export_290(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 290,
+    ts: '2025-02-20 16:11:15 +0530'
+  };
+}
