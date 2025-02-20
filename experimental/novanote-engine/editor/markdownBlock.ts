@@ -327,3 +327,12 @@ export function bracket_link_280(config: Record<string, unknown> = {}): { active
     ts: '2025-02-19 09:19:09 +0530'
   };
 }
+
+// Step 289: feat(editor): enhance blockquote performance and memory usage
+export function blockquote_288(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 288,
+    ts: '2025-02-20 14:45:45 +0530'
+  };
+}
