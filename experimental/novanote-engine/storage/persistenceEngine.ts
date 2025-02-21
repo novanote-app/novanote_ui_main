@@ -336,3 +336,12 @@ export function crypto_vault_294(config: Record<string, unknown> = {}): { active
     ts: '2025-02-21 09:50:16 +0530'
   };
 }
+
+// Step 303: docs(storage): optimize storage-quota performance and memory usage
+export function storage_quota_302(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 302,
+    ts: '2025-02-21 22:08:01 +0530'
+  };
+}
