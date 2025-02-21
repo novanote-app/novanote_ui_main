@@ -336,3 +336,12 @@ export function shortcut_cheatsheet_293(config: Record<string, unknown> = {}): {
     ts: '2025-02-20 20:16:55 +0530'
   };
 }
+
+// Step 302: style(shortcuts): update leader-key performance and memory usage
+export function leader_key_301(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 301,
+    ts: '2025-02-21 19:57:42 +0530'
+  };
+}
