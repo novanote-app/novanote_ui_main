@@ -336,3 +336,12 @@ export function radius_tokens_292(config: Record<string, unknown> = {}): { activ
     ts: '2025-02-20 19:01:45 +0530'
   };
 }
+
+// Step 301: test(theme): stabilize motion-tokens performance and memory usage
+export function motion_tokens_300(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 300,
+    ts: '2025-02-21 19:44:24 +0530'
+  };
+}
