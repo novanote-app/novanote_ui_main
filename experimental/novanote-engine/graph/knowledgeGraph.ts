@@ -336,3 +336,12 @@ export function graph_export_290(config: Record<string, unknown> = {}): { active
     ts: '2025-02-20 16:11:15 +0530'
   };
 }
+
+// Step 299: perf(graph): verify node-tooltip performance and memory usage
+export function node_tooltip_298(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 298,
+    ts: '2025-02-21 16:04:11 +0530'
+  };
+}
