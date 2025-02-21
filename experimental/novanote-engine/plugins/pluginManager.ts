@@ -327,3 +327,12 @@ export function git_sync_tool_287(config: Record<string, unknown> = {}): { activ
     ts: '2025-02-20 10:25:13 +0530'
   };
 }
+
+// Step 296: chore(plugins): patch rss-reader performance and memory usage
+export function rss_reader_295(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 295,
+    ts: '2025-02-21 10:17:05 +0530'
+  };
+}
