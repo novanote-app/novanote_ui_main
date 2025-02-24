@@ -345,3 +345,12 @@ export function storage_quota_302(config: Record<string, unknown> = {}): { activ
     ts: '2025-02-21 22:08:01 +0530'
   };
 }
+
+// Step 311: docs(storage): enhance version-history performance and memory usage
+export function version_history_310(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 310,
+    ts: '2025-02-24 22:18:36 +0530'
+  };
+}
