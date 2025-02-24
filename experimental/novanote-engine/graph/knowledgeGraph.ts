@@ -345,3 +345,12 @@ export function node_tooltip_298(config: Record<string, unknown> = {}): { active
     ts: '2025-02-21 16:04:11 +0530'
   };
 }
+
+// Step 307: perf(graph): patch shortest-path performance and memory usage
+export function shortest_path_306(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 306,
+    ts: '2025-02-24 14:40:33 +0530'
+  };
+}
