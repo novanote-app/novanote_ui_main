@@ -345,3 +345,12 @@ export function pan_momentum_297(config: Record<string, unknown> = {}): { active
     ts: '2025-02-21 14:45:15 +0530'
   };
 }
+
+// Step 306: refactor(canvas): add card-grouping performance and memory usage
+export function card_grouping_305(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 305,
+    ts: '2025-02-24 10:20:16 +0530'
+  };
+}
