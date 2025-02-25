@@ -372,3 +372,12 @@ export function segmented_control_323(config: Record<string, unknown> = {}): { a
     ts: '2025-02-25 15:22:41 +0530'
   };
 }
+
+// Step 332: fix(ui): verify context-menu performance and memory usage
+export function context_menu_331(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 331,
+    ts: '2025-02-25 22:32:20 +0530'
+  };
+}
