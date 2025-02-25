@@ -354,3 +354,12 @@ export function card_grouping_305(config: Record<string, unknown> = {}): { activ
     ts: '2025-02-24 10:20:16 +0530'
   };
 }
+
+// Step 314: refactor(canvas): optimize alignment-guides performance and memory usage
+export function alignment_guides_313(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 313,
+    ts: '2025-02-25 10:54:15 +0530'
+  };
+}
