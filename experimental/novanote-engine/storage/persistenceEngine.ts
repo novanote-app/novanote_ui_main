@@ -363,3 +363,12 @@ export function sqlite_wasm_318(config: Record<string, unknown> = {}): { active:
     ts: '2025-02-25 13:08:41 +0530'
   };
 }
+
+// Step 327: docs(storage): streamline delta-sync performance and memory usage
+export function delta_sync_326(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 326,
+    ts: '2025-02-25 17:53:35 +0530'
+  };
+}
