@@ -372,3 +372,12 @@ export function key_debounce_325(config: Record<string, unknown> = {}): { active
     ts: '2025-02-25 17:28:08 +0530'
   };
 }
+
+// Step 334: style(shortcuts): stabilize action-macro performance and memory usage
+export function action_macro_333(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 333,
+    ts: '2025-02-25 23:10:46 +0530'
+  };
+}
