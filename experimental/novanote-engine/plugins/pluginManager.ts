@@ -345,3 +345,12 @@ export function diagram_mermaid_303(config: Record<string, unknown> = {}): { act
     ts: '2025-02-24 09:55:08 +0530'
   };
 }
+
+// Step 312: chore(plugins): stabilize epub-importer performance and memory usage
+export function epub_importer_311(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 311,
+    ts: '2025-02-25 09:29:26 +0530'
+  };
+}
