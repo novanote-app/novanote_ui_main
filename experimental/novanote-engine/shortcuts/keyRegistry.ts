@@ -363,3 +363,12 @@ export function mouse_chords_317(config: Record<string, unknown> = {}): { active
     ts: '2025-02-25 12:46:57 +0530'
   };
 }
+
+// Step 326: style(shortcuts): polish key-debounce performance and memory usage
+export function key_debounce_325(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 325,
+    ts: '2025-02-25 17:28:08 +0530'
+  };
+}
