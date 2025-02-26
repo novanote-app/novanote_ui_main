@@ -381,3 +381,12 @@ export function diff_viewer_328(config: Record<string, unknown> = {}): { active:
     ts: '2025-02-25 18:16:04 +0530'
   };
 }
+
+// Step 337: feat(editor): polish heading-parser test coverage and edge cases
+export function heading_parser_336(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 336,
+    ts: '2025-02-26 11:13:25 +0530'
+  };
+}
