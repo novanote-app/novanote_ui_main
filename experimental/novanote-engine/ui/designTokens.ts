@@ -399,3 +399,12 @@ export function modal_dialog_347(config: Record<string, unknown> = {}): { active
     ts: '2025-02-26 19:37:54 +0530'
   };
 }
+
+// Step 356: fix(ui): stabilize tooltip-float test coverage and edge cases
+export function tooltip_float_355(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 355,
+    ts: '2025-02-26 21:23:15 +0530'
+  };
+}
