@@ -399,3 +399,12 @@ export function sticky_note_345(config: Record<string, unknown> = {}): { active:
     ts: '2025-02-26 17:22:09 +0530'
   };
 }
+
+// Step 354: refactor(canvas): verify bezier-arrow test coverage and edge cases
+export function bezier_arrow_353(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 353,
+    ts: '2025-02-26 20:41:33 +0530'
+  };
+}
