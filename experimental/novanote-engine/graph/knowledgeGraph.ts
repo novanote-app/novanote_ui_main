@@ -390,3 +390,12 @@ export function force_sim_338(config: Record<string, unknown> = {}): { active: b
     ts: '2025-02-26 12:25:16 +0530'
   };
 }
+
+// Step 347: perf(graph): optimize backlink-cache test coverage and edge cases
+export function backlink_cache_346(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 346,
+    ts: '2025-02-26 17:23:10 +0530'
+  };
+}
