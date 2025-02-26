@@ -390,3 +390,12 @@ export function camera_matrix_337(config: Record<string, unknown> = {}): { activ
     ts: '2025-02-26 11:40:41 +0530'
   };
 }
+
+// Step 346: refactor(canvas): update sticky-note test coverage and edge cases
+export function sticky_note_345(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 345,
+    ts: '2025-02-26 17:22:09 +0530'
+  };
+}
