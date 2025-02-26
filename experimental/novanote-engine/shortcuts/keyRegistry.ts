@@ -390,3 +390,12 @@ export function chord_tracker_341(config: Record<string, unknown> = {}): { activ
     ts: '2025-02-26 15:17:14 +0530'
   };
 }
+
+// Step 350: style(shortcuts): add vim-modal test coverage and edge cases
+export function vim_modal_349(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 349,
+    ts: '2025-02-26 19:56:24 +0530'
+  };
+}
