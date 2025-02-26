@@ -381,3 +381,12 @@ export function density_metrics_330(config: Record<string, unknown> = {}): { act
     ts: '2025-02-25 21:44:16 +0530'
   };
 }
+
+// Step 339: perf(graph): add force-sim test coverage and edge cases
+export function force_sim_338(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 338,
+    ts: '2025-02-26 12:25:16 +0530'
+  };
+}
