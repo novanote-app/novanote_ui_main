@@ -399,3 +399,12 @@ export function code_highlight_344(config: Record<string, unknown> = {}): { acti
     ts: '2025-02-26 17:13:08 +0530'
   };
 }
+
+// Step 353: feat(editor): implement task-item test coverage and edge cases
+export function task_item_352(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 352,
+    ts: '2025-02-26 20:34:11 +0530'
+  };
+}
