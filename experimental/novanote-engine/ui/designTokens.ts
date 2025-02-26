@@ -390,3 +390,12 @@ export function button_core_339(config: Record<string, unknown> = {}): { active:
     ts: '2025-02-26 13:03:01 +0530'
   };
 }
+
+// Step 348: fix(ui): polish modal-dialog test coverage and edge cases
+export function modal_dialog_347(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 347,
+    ts: '2025-02-26 19:37:54 +0530'
+  };
+}
