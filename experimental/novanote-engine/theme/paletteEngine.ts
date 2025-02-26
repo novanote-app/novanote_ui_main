@@ -381,3 +381,12 @@ export function oled_pure_black_332(config: Record<string, unknown> = {}): { act
     ts: '2025-02-25 22:52:08 +0530'
   };
 }
+
+// Step 341: test(theme): refine hsl-token test coverage and edge cases
+export function hsl_token_340(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 340,
+    ts: '2025-02-26 13:32:53 +0530'
+  };
+}
