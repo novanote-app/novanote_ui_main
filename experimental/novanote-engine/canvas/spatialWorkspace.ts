@@ -381,3 +381,12 @@ export function viewport_culling_329(config: Record<string, unknown> = {}): { ac
     ts: '2025-02-25 19:48:59 +0530'
   };
 }
+
+// Step 338: refactor(canvas): streamline camera-matrix test coverage and edge cases
+export function camera_matrix_337(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 337,
+    ts: '2025-02-26 11:40:41 +0530'
+  };
+}
