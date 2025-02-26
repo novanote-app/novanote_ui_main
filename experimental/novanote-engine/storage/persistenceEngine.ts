@@ -390,3 +390,12 @@ export function indexed_db_342(config: Record<string, unknown> = {}): { active: 
     ts: '2025-02-26 15:31:07 +0530'
   };
 }
+
+// Step 351: docs(storage): patch auto-saver test coverage and edge cases
+export function auto_saver_350(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 350,
+    ts: '2025-02-26 20:15:33 +0530'
+  };
+}
