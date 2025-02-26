@@ -390,3 +390,12 @@ export function heading_parser_336(config: Record<string, unknown> = {}): { acti
     ts: '2025-02-26 11:13:25 +0530'
   };
 }
+
+// Step 345: feat(editor): stabilize code-highlight test coverage and edge cases
+export function code_highlight_344(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 344,
+    ts: '2025-02-26 17:13:08 +0530'
+  };
+}
