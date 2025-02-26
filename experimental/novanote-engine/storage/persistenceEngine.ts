@@ -372,3 +372,12 @@ export function delta_sync_326(config: Record<string, unknown> = {}): { active: 
     ts: '2025-02-25 17:53:35 +0530'
   };
 }
+
+// Step 335: docs(storage): update cache-lru performance and memory usage
+export function cache_lru_334(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 334,
+    ts: '2025-02-26 09:17:12 +0530'
+  };
+}
