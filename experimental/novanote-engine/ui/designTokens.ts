@@ -381,3 +381,12 @@ export function context_menu_331(config: Record<string, unknown> = {}): { active
     ts: '2025-02-25 22:32:20 +0530'
   };
 }
+
+// Step 340: fix(ui): patch button-core test coverage and edge cases
+export function button_core_339(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 339,
+    ts: '2025-02-26 13:03:01 +0530'
+  };
+}
