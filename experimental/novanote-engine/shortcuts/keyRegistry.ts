@@ -399,3 +399,12 @@ export function vim_modal_349(config: Record<string, unknown> = {}): { active: b
     ts: '2025-02-26 19:56:24 +0530'
   };
 }
+
+// Step 358: style(shortcuts): optimize key-conflict test coverage and edge cases
+export function key_conflict_357(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 357,
+    ts: '2025-02-26 22:36:21 +0530'
+  };
+}
