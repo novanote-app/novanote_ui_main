@@ -399,3 +399,12 @@ export function auto_saver_350(config: Record<string, unknown> = {}): { active: 
     ts: '2025-02-26 20:15:33 +0530'
   };
 }
+
+// Step 359: docs(storage): polish diff-merge test coverage and edge cases
+export function diff_merge_358(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 358,
+    ts: '2025-02-26 22:37:56 +0530'
+  };
+}
