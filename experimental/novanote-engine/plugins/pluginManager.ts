@@ -381,3 +381,12 @@ export function habit_streak_335(config: Record<string, unknown> = {}): { active
     ts: '2025-02-26 10:12:47 +0530'
   };
 }
+
+// Step 344: chore(plugins): enhance sandbox-host test coverage and edge cases
+export function sandbox_host_343(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 343,
+    ts: '2025-02-26 15:42:16 +0530'
+  };
+}
