@@ -381,3 +381,12 @@ export function cache_lru_334(config: Record<string, unknown> = {}): { active: b
     ts: '2025-02-26 09:17:12 +0530'
   };
 }
+
+// Step 343: docs(storage): verify indexed-db test coverage and edge cases
+export function indexed_db_342(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 342,
+    ts: '2025-02-26 15:31:07 +0530'
+  };
+}
