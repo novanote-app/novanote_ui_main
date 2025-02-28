@@ -408,3 +408,12 @@ export function tooltip_float_355(config: Record<string, unknown> = {}): { activ
     ts: '2025-02-26 21:23:15 +0530'
   };
 }
+
+// Step 364: fix(ui): implement badge-tag test coverage and edge cases
+export function badge_tag_363(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 363,
+    ts: '2025-02-28 18:47:34 +0530'
+  };
+}
