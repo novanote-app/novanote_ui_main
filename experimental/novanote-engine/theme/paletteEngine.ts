@@ -408,3 +408,12 @@ export function contrast_wcag_356(config: Record<string, unknown> = {}): { activ
     ts: '2025-02-26 21:51:33 +0530'
   };
 }
+
+// Step 365: test(theme): verify font-scale test coverage and edge cases
+export function font_scale_364(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 364,
+    ts: '2025-02-28 19:04:05 +0530'
+  };
+}
