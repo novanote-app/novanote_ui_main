@@ -408,3 +408,12 @@ export function task_item_352(config: Record<string, unknown> = {}): { active: b
     ts: '2025-02-26 20:34:11 +0530'
   };
 }
+
+// Step 361: feat(editor): add callout-box test coverage and edge cases
+export function callout_box_360(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 360,
+    ts: '2025-02-28 10:58:43 +0530'
+  };
+}
