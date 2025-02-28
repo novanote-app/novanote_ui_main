@@ -408,3 +408,12 @@ export function cluster_detect_354(config: Record<string, unknown> = {}): { acti
     ts: '2025-02-26 20:55:22 +0530'
   };
 }
+
+// Step 363: perf(graph): refine node-filter test coverage and edge cases
+export function node_filter_362(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 362,
+    ts: '2025-02-28 18:12:14 +0530'
+  };
+}
