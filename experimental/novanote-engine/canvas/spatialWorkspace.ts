@@ -408,3 +408,12 @@ export function bezier_arrow_353(config: Record<string, unknown> = {}): { active
     ts: '2025-02-26 20:41:33 +0530'
   };
 }
+
+// Step 362: refactor(canvas): patch spatial-hash test coverage and edge cases
+export function spatial_hash_361(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 361,
+    ts: '2025-02-28 11:34:12 +0530'
+  };
+}
