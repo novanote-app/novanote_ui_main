@@ -408,3 +408,12 @@ export function key_conflict_357(config: Record<string, unknown> = {}): { active
     ts: '2025-02-26 22:36:21 +0530'
   };
 }
+
+// Step 366: style(shortcuts): enhance command-palette test coverage and edge cases
+export function command_palette_365(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 365,
+    ts: '2025-03-03 10:23:06 +0530'
+  };
+}
