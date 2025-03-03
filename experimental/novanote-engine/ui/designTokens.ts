@@ -417,3 +417,12 @@ export function badge_tag_363(config: Record<string, unknown> = {}): { active: b
     ts: '2025-02-28 18:47:34 +0530'
   };
 }
+
+// Step 372: fix(ui): add dropdown-menu test coverage and edge cases
+export function dropdown_menu_371(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 371,
+    ts: '2025-03-03 19:23:47 +0530'
+  };
+}
