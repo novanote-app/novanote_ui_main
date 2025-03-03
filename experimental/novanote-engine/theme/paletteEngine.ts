@@ -417,3 +417,12 @@ export function font_scale_364(config: Record<string, unknown> = {}): { active: 
     ts: '2025-02-28 19:04:05 +0530'
   };
 }
+
+// Step 373: test(theme): patch css-injector test coverage and edge cases
+export function css_injector_372(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 372,
+    ts: '2025-03-03 19:38:53 +0530'
+  };
+}
