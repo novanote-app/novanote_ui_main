@@ -417,3 +417,12 @@ export function callout_box_360(config: Record<string, unknown> = {}): { active:
     ts: '2025-02-28 10:58:43 +0530'
   };
 }
+
+// Step 369: feat(editor): optimize table-cell test coverage and edge cases
+export function table_cell_368(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 368,
+    ts: '2025-03-03 17:24:41 +0530'
+  };
+}
