@@ -417,3 +417,12 @@ export function command_palette_365(config: Record<string, unknown> = {}): { act
     ts: '2025-03-03 10:23:06 +0530'
   };
 }
+
+// Step 374: style(shortcuts): refine platform-map test coverage and edge cases
+export function platform_map_373(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 373,
+    ts: '2025-03-03 23:06:00 +0530'
+  };
+}
