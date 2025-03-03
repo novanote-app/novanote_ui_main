@@ -417,3 +417,12 @@ export function node_filter_362(config: Record<string, unknown> = {}): { active:
     ts: '2025-02-28 18:12:14 +0530'
   };
 }
+
+// Step 371: perf(graph): streamline degree-weight test coverage and edge cases
+export function degree_weight_370(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 370,
+    ts: '2025-03-03 18:22:10 +0530'
+  };
+}
