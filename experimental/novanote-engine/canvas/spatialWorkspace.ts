@@ -417,3 +417,12 @@ export function spatial_hash_361(config: Record<string, unknown> = {}): { active
     ts: '2025-02-28 11:34:12 +0530'
   };
 }
+
+// Step 370: refactor(canvas): polish minimap-radar test coverage and edge cases
+export function minimap_radar_369(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 369,
+    ts: '2025-03-03 18:13:08 +0530'
+  };
+}
