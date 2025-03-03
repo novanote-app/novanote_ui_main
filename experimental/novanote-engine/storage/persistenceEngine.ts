@@ -408,3 +408,12 @@ export function diff_merge_358(config: Record<string, unknown> = {}): { active: 
     ts: '2025-02-26 22:37:56 +0530'
   };
 }
+
+// Step 367: docs(storage): stabilize pdf-render test coverage and edge cases
+export function pdf_render_366(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 366,
+    ts: '2025-03-03 16:05:39 +0530'
+  };
+}
