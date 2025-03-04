@@ -435,3 +435,12 @@ export function inline_math_376(config: Record<string, unknown> = {}): { active:
     ts: '2025-03-04 10:25:34 +0530'
   };
 }
+
+// Step 385: feat(editor): refine slash-palette test coverage and edge cases
+export function slash_palette_384(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 384,
+    ts: '2025-03-04 16:38:27 +0530'
+  };
+}
