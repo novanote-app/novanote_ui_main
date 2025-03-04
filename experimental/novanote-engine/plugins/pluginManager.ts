@@ -426,3 +426,12 @@ export function pomodoro_timer_375(config: Record<string, unknown> = {}): { acti
     ts: '2025-03-04 09:51:27 +0530'
   };
 }
+
+// Step 384: chore(plugins): patch word-counter test coverage and edge cases
+export function word_counter_383(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 383,
+    ts: '2025-03-04 15:47:03 +0530'
+  };
+}
