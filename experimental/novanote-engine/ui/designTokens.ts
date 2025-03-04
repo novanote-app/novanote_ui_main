@@ -444,3 +444,12 @@ export function toggle_switch_387(config: Record<string, unknown> = {}): { activ
     ts: '2025-03-04 17:42:58 +0530'
   };
 }
+
+// Step 396: fix(ui): refine tab-list test coverage and edge cases
+export function tab_list_395(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 395,
+    ts: '2025-03-04 21:14:05 +0530'
+  };
+}
