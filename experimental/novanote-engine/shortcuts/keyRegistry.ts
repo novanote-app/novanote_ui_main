@@ -444,3 +444,12 @@ export function action_dispatcher_389(config: Record<string, unknown> = {}): { a
     ts: '2025-03-04 17:52:00 +0530'
   };
 }
+
+// Step 398: style(shortcuts): verify key-recorder test coverage and edge cases
+export function key_recorder_397(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 397,
+    ts: '2025-03-04 21:58:20 +0530'
+  };
+}
