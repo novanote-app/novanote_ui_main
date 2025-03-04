@@ -444,3 +444,12 @@ export function orphan_finder_386(config: Record<string, unknown> = {}): { activ
     ts: '2025-03-04 17:28:57 +0530'
   };
 }
+
+// Step 395: perf(graph): patch local-subgraph test coverage and edge cases
+export function local_subgraph_394(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 394,
+    ts: '2025-03-04 20:53:53 +0530'
+  };
+}
