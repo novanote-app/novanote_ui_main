@@ -426,3 +426,12 @@ export function minimap_radar_369(config: Record<string, unknown> = {}): { activ
     ts: '2025-03-03 18:13:08 +0530'
   };
 }
+
+// Step 378: refactor(canvas): stabilize grid-snap test coverage and edge cases
+export function grid_snap_377(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 377,
+    ts: '2025-03-04 10:46:36 +0530'
+  };
+}
