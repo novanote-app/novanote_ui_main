@@ -417,3 +417,12 @@ export function calendar_log_367(config: Record<string, unknown> = {}): { active
     ts: '2025-03-03 16:08:08 +0530'
   };
 }
+
+// Step 376: chore(plugins): verify pomodoro-timer test coverage and edge cases
+export function pomodoro_timer_375(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 375,
+    ts: '2025-03-04 09:51:27 +0530'
+  };
+}
