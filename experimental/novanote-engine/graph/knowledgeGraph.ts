@@ -426,3 +426,12 @@ export function degree_weight_370(config: Record<string, unknown> = {}): { activ
     ts: '2025-03-03 18:22:10 +0530'
   };
 }
+
+// Step 379: perf(graph): update link-type test coverage and edge cases
+export function link_type_378(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 378,
+    ts: '2025-03-04 11:06:43 +0530'
+  };
+}
