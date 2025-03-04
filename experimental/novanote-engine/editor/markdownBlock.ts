@@ -444,3 +444,12 @@ export function slash_palette_384(config: Record<string, unknown> = {}): { activ
     ts: '2025-03-04 16:38:27 +0530'
   };
 }
+
+// Step 393: feat(editor): streamline bracket-link test coverage and edge cases
+export function bracket_link_392(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 392,
+    ts: '2025-03-04 20:25:34 +0530'
+  };
+}
