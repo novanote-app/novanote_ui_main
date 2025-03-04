@@ -426,3 +426,12 @@ export function platform_map_373(config: Record<string, unknown> = {}): { active
     ts: '2025-03-03 23:06:00 +0530'
   };
 }
+
+// Step 382: style(shortcuts): streamline custom-keymap test coverage and edge cases
+export function custom_keymap_381(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 381,
+    ts: '2025-03-04 13:31:52 +0530'
+  };
+}
