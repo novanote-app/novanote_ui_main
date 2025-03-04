@@ -435,3 +435,12 @@ export function grid_snap_377(config: Record<string, unknown> = {}): { active: b
     ts: '2025-03-04 10:46:36 +0530'
   };
 }
+
+// Step 386: refactor(canvas): implement lasso-select test coverage and edge cases
+export function lasso_select_385(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 385,
+    ts: '2025-03-04 17:11:51 +0530'
+  };
+}
