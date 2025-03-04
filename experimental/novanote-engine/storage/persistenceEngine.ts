@@ -426,3 +426,12 @@ export function markdown_export_374(config: Record<string, unknown> = {}): { act
     ts: '2025-03-04 09:46:39 +0530'
   };
 }
+
+// Step 383: docs(storage): add zip-packager test coverage and edge cases
+export function zip_packager_382(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 382,
+    ts: '2025-03-04 14:25:52 +0530'
+  };
+}
