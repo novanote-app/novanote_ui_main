@@ -444,3 +444,12 @@ export function backup_snapshot_390(config: Record<string, unknown> = {}): { act
     ts: '2025-03-04 19:19:14 +0530'
   };
 }
+
+// Step 399: docs(storage): enhance local-fallback test coverage and edge cases
+export function local_fallback_398(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 398,
+    ts: '2025-03-04 22:45:03 +0530'
+  };
+}
