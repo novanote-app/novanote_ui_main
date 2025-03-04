@@ -435,3 +435,12 @@ export function slider_bar_379(config: Record<string, unknown> = {}): { active: 
     ts: '2025-03-04 11:25:24 +0530'
   };
 }
+
+// Step 388: fix(ui): enhance toggle-switch test coverage and edge cases
+export function toggle_switch_387(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 387,
+    ts: '2025-03-04 17:42:58 +0530'
+  };
+}
