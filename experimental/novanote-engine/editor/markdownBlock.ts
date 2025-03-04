@@ -426,3 +426,12 @@ export function table_cell_368(config: Record<string, unknown> = {}): { active: 
     ts: '2025-03-03 17:24:41 +0530'
   };
 }
+
+// Step 377: feat(editor): enhance inline-math test coverage and edge cases
+export function inline_math_376(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 376,
+    ts: '2025-03-04 10:25:34 +0530'
+  };
+}
