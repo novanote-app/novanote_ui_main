@@ -426,3 +426,12 @@ export function dropdown_menu_371(config: Record<string, unknown> = {}): { activ
     ts: '2025-03-03 19:23:47 +0530'
   };
 }
+
+// Step 380: fix(ui): optimize slider-bar test coverage and edge cases
+export function slider_bar_379(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 379,
+    ts: '2025-03-04 11:25:24 +0530'
+  };
+}
