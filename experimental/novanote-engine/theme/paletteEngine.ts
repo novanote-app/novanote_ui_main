@@ -435,3 +435,12 @@ export function theme_preset_380(config: Record<string, unknown> = {}): { active
     ts: '2025-03-04 11:55:42 +0530'
   };
 }
+
+// Step 389: test(theme): stabilize syntax-theme test coverage and edge cases
+export function syntax_theme_388(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 388,
+    ts: '2025-03-04 17:46:19 +0530'
+  };
+}
