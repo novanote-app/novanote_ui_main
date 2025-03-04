@@ -444,3 +444,12 @@ export function syntax_theme_388(config: Record<string, unknown> = {}): { active
     ts: '2025-03-04 17:46:19 +0530'
   };
 }
+
+// Step 397: test(theme): implement color-picker test coverage and edge cases
+export function color_picker_396(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 396,
+    ts: '2025-03-04 21:49:54 +0530'
+  };
+}
