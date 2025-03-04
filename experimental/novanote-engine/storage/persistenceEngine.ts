@@ -435,3 +435,12 @@ export function zip_packager_382(config: Record<string, unknown> = {}): { active
     ts: '2025-03-04 14:25:52 +0530'
   };
 }
+
+// Step 391: docs(storage): optimize backup-snapshot test coverage and edge cases
+export function backup_snapshot_390(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 390,
+    ts: '2025-03-04 19:19:14 +0530'
+  };
+}
