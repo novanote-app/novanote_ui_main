@@ -435,3 +435,12 @@ export function link_type_378(config: Record<string, unknown> = {}): { active: b
     ts: '2025-03-04 11:06:43 +0530'
   };
 }
+
+// Step 387: perf(graph): verify orphan-finder test coverage and edge cases
+export function orphan_finder_386(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 386,
+    ts: '2025-03-04 17:28:57 +0530'
+  };
+}
