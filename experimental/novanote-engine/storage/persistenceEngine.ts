@@ -417,3 +417,12 @@ export function pdf_render_366(config: Record<string, unknown> = {}): { active: 
     ts: '2025-03-03 16:05:39 +0530'
   };
 }
+
+// Step 375: docs(storage): implement markdown-export test coverage and edge cases
+export function markdown_export_374(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 374,
+    ts: '2025-03-04 09:46:39 +0530'
+  };
+}
