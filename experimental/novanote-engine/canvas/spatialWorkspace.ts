@@ -444,3 +444,12 @@ export function lasso_select_385(config: Record<string, unknown> = {}): { active
     ts: '2025-03-04 17:11:51 +0530'
   };
 }
+
+// Step 394: refactor(canvas): add layer-stack test coverage and edge cases
+export function layer_stack_393(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 393,
+    ts: '2025-03-04 20:37:16 +0530'
+  };
+}
