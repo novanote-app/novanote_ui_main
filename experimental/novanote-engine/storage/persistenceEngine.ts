@@ -462,3 +462,12 @@ export function crypto_vault_406(config: Record<string, unknown> = {}): { active
     ts: '2025-03-05 11:39:02 +0530'
   };
 }
+
+// Step 415: docs(storage): streamline storage-quota test coverage and edge cases
+export function storage_quota_414(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 414,
+    ts: '2025-03-05 19:37:33 +0530'
+  };
+}
