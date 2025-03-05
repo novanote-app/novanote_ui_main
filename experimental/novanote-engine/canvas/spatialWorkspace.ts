@@ -471,3 +471,12 @@ export function pan_momentum_409(config: Record<string, unknown> = {}): { active
     ts: '2025-03-05 13:49:06 +0530'
   };
 }
+
+// Step 418: refactor(canvas): refine card-grouping test coverage and edge cases
+export function card_grouping_417(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 417,
+    ts: '2025-03-05 21:40:58 +0530'
+  };
+}
