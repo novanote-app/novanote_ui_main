@@ -453,3 +453,12 @@ export function bracket_link_392(config: Record<string, unknown> = {}): { active
     ts: '2025-03-04 20:25:34 +0530'
   };
 }
+
+// Step 401: feat(editor): update blockquote test coverage and edge cases
+export function blockquote_400(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 400,
+    ts: '2025-03-05 09:38:13 +0530'
+  };
+}
