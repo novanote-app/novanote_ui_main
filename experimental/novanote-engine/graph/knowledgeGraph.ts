@@ -471,3 +471,12 @@ export function node_tooltip_410(config: Record<string, unknown> = {}): { active
     ts: '2025-03-05 14:45:44 +0530'
   };
 }
+
+// Step 419: perf(graph): implement shortest-path test coverage and edge cases
+export function shortest_path_418(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 418,
+    ts: '2025-03-05 22:34:11 +0530'
+  };
+}
