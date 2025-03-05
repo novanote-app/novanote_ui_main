@@ -462,3 +462,12 @@ export function graph_export_402(config: Record<string, unknown> = {}): { active
     ts: '2025-03-05 10:33:12 +0530'
   };
 }
+
+// Step 411: perf(graph): stabilize node-tooltip test coverage and edge cases
+export function node_tooltip_410(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 410,
+    ts: '2025-03-05 14:45:44 +0530'
+  };
+}
