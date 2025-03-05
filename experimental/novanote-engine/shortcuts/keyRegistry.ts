@@ -462,3 +462,12 @@ export function shortcut_cheatsheet_405(config: Record<string, unknown> = {}): {
     ts: '2025-03-05 11:23:08 +0530'
   };
 }
+
+// Step 414: style(shortcuts): polish leader-key test coverage and edge cases
+export function leader_key_413(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 413,
+    ts: '2025-03-05 17:27:05 +0530'
+  };
+}
