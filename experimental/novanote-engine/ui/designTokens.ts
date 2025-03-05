@@ -462,3 +462,12 @@ export function toast_stack_403(config: Record<string, unknown> = {}): { active:
     ts: '2025-03-05 11:00:07 +0530'
   };
 }
+
+// Step 412: fix(ui): update popover-card test coverage and edge cases
+export function popover_card_411(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 411,
+    ts: '2025-03-05 15:26:21 +0530'
+  };
+}
