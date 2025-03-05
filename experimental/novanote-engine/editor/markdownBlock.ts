@@ -471,3 +471,12 @@ export function divider_hr_408(config: Record<string, unknown> = {}): { active: 
     ts: '2025-03-05 12:27:59 +0530'
   };
 }
+
+// Step 417: feat(editor): patch footnote-def test coverage and edge cases
+export function footnote_def_416(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 416,
+    ts: '2025-03-05 20:24:56 +0530'
+  };
+}
