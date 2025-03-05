@@ -462,3 +462,12 @@ export function blockquote_400(config: Record<string, unknown> = {}): { active: 
     ts: '2025-03-05 09:38:13 +0530'
   };
 }
+
+// Step 409: feat(editor): verify divider-hr test coverage and edge cases
+export function divider_hr_408(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 408,
+    ts: '2025-03-05 12:27:59 +0530'
+  };
+}
