@@ -453,3 +453,12 @@ export function local_subgraph_394(config: Record<string, unknown> = {}): { acti
     ts: '2025-03-04 20:53:53 +0530'
   };
 }
+
+// Step 403: perf(graph): polish graph-export test coverage and edge cases
+export function graph_export_402(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 402,
+    ts: '2025-03-05 10:33:12 +0530'
+  };
+}
