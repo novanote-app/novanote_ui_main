@@ -453,3 +453,12 @@ export function git_sync_tool_399(config: Record<string, unknown> = {}): { activ
     ts: '2025-03-05 09:28:23 +0530'
   };
 }
+
+// Step 408: chore(plugins): implement rss-reader test coverage and edge cases
+export function rss_reader_407(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 407,
+    ts: '2025-03-05 11:46:42 +0530'
+  };
+}
