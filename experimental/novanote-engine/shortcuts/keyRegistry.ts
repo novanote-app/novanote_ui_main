@@ -453,3 +453,12 @@ export function key_recorder_397(config: Record<string, unknown> = {}): { active
     ts: '2025-03-04 21:58:20 +0530'
   };
 }
+
+// Step 406: style(shortcuts): patch shortcut-cheatsheet test coverage and edge cases
+export function shortcut_cheatsheet_405(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 405,
+    ts: '2025-03-05 11:23:08 +0530'
+  };
+}
