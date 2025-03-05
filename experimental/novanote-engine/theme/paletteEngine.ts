@@ -453,3 +453,12 @@ export function color_picker_396(config: Record<string, unknown> = {}): { active
     ts: '2025-03-04 21:49:54 +0530'
   };
 }
+
+// Step 405: test(theme): add radius-tokens test coverage and edge cases
+export function radius_tokens_404(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 404,
+    ts: '2025-03-05 11:10:08 +0530'
+  };
+}
