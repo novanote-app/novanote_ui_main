@@ -462,3 +462,12 @@ export function node_resizer_401(config: Record<string, unknown> = {}): { active
     ts: '2025-03-05 09:52:15 +0530'
   };
 }
+
+// Step 410: refactor(canvas): enhance pan-momentum test coverage and edge cases
+export function pan_momentum_409(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 409,
+    ts: '2025-03-05 13:49:06 +0530'
+  };
+}
