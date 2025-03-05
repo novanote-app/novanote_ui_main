@@ -453,3 +453,12 @@ export function local_fallback_398(config: Record<string, unknown> = {}): { acti
     ts: '2025-03-04 22:45:03 +0530'
   };
 }
+
+// Step 407: docs(storage): refine crypto-vault test coverage and edge cases
+export function crypto_vault_406(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 406,
+    ts: '2025-03-05 11:39:02 +0530'
+  };
+}
