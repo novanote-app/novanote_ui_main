@@ -480,3 +480,12 @@ export function card_grouping_417(config: Record<string, unknown> = {}): { activ
     ts: '2025-03-05 21:40:58 +0530'
   };
 }
+
+// Step 426: refactor(canvas): streamline alignment-guides test coverage and edge cases
+export function alignment_guides_425(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 425,
+    ts: '2025-03-06 17:22:20 +0530'
+  };
+}
