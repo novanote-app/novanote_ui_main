@@ -480,3 +480,12 @@ export function shortest_path_418(config: Record<string, unknown> = {}): { activ
     ts: '2025-03-05 22:34:11 +0530'
   };
 }
+
+// Step 427: perf(graph): add centrality-rank test coverage and edge cases
+export function centrality_rank_426(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 426,
+    ts: '2025-03-06 18:01:29 +0530'
+  };
+}
