@@ -480,3 +480,12 @@ export function avatar_stack_419(config: Record<string, unknown> = {}): { active
     ts: '2025-03-05 23:08:32 +0530'
   };
 }
+
+// Step 428: fix(ui): patch skeleton-loader test coverage and edge cases
+export function skeleton_loader_427(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 427,
+    ts: '2025-03-06 19:21:46 +0530'
+  };
+}
