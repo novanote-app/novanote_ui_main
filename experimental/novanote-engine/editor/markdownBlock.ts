@@ -480,3 +480,12 @@ export function footnote_def_416(config: Record<string, unknown> = {}): { active
     ts: '2025-03-05 20:24:56 +0530'
   };
 }
+
+// Step 425: feat(editor): polish foldable-section test coverage and edge cases
+export function foldable_section_424(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 424,
+    ts: '2025-03-06 17:18:00 +0530'
+  };
+}
