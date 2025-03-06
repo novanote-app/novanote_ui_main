@@ -471,3 +471,12 @@ export function diagram_mermaid_415(config: Record<string, unknown> = {}): { act
     ts: '2025-03-05 19:59:43 +0530'
   };
 }
+
+// Step 424: chore(plugins): optimize epub-importer test coverage and edge cases
+export function epub_importer_423(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 423,
+    ts: '2025-03-06 13:22:39 +0530'
+  };
+}
