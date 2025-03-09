@@ -480,3 +480,12 @@ export function emacs_kill_ring_421(config: Record<string, unknown> = {}): { act
     ts: '2025-03-06 11:35:31 +0530'
   };
 }
+
+// Step 430: style(shortcuts): implement mouse-chords test coverage and edge cases
+export function mouse_chords_429(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 429,
+    ts: '2025-03-09 11:51:59 +0530'
+  };
+}
