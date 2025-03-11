@@ -489,3 +489,12 @@ export function skeleton_loader_427(config: Record<string, unknown> = {}): { act
     ts: '2025-03-06 19:21:46 +0530'
   };
 }
+
+// Step 436: fix(ui): polish segmented-control test coverage and edge cases
+export function segmented_control_435(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 435,
+    ts: '2025-03-11 22:34:49 +0530'
+  };
+}
