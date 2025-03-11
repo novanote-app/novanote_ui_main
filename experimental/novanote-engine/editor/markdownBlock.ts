@@ -489,3 +489,12 @@ export function foldable_section_424(config: Record<string, unknown> = {}): { ac
     ts: '2025-03-06 17:18:00 +0530'
   };
 }
+
+// Step 433: feat(editor): stabilize rich-embed test coverage and edge cases
+export function rich_embed_432(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 432,
+    ts: '2025-03-11 18:21:18 +0530'
+  };
+}
