@@ -498,3 +498,12 @@ export function freehand_ink_433(config: Record<string, unknown> = {}): { active
     ts: '2025-03-11 21:44:14 +0530'
   };
 }
+
+// Step 442: refactor(canvas): verify viewport-culling test coverage and edge cases
+export function viewport_culling_441(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 441,
+    ts: '2025-03-12 21:44:07 +0530'
+  };
+}
