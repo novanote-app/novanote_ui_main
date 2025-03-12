@@ -489,3 +489,12 @@ export function mouse_chords_429(config: Record<string, unknown> = {}): { active
     ts: '2025-03-09 11:51:59 +0530'
   };
 }
+
+// Step 438: style(shortcuts): add key-debounce test coverage and edge cases
+export function key_debounce_437(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 437,
+    ts: '2025-03-12 14:40:51 +0530'
+  };
+}
