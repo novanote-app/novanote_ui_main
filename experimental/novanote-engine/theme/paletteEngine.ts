@@ -489,3 +489,12 @@ export function elevation_shadow_428(config: Record<string, unknown> = {}): { ac
     ts: '2025-03-06 23:07:13 +0530'
   };
 }
+
+// Step 437: test(theme): streamline accent-tinting test coverage and edge cases
+export function accent_tinting_436(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 436,
+    ts: '2025-03-12 14:13:24 +0530'
+  };
+}
