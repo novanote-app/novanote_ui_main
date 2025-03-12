@@ -498,3 +498,12 @@ export function graph_search_434(config: Record<string, unknown> = {}): { active
     ts: '2025-03-11 21:59:28 +0530'
   };
 }
+
+// Step 443: perf(graph): enhance density-metrics test coverage and edge cases
+export function density_metrics_442(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 442,
+    ts: '2025-03-12 23:06:11 +0530'
+  };
+}
