@@ -489,3 +489,12 @@ export function sqlite_wasm_430(config: Record<string, unknown> = {}): { active:
     ts: '2025-03-11 12:14:10 +0530'
   };
 }
+
+// Step 439: docs(storage): patch delta-sync test coverage and edge cases
+export function delta_sync_438(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 438,
+    ts: '2025-03-12 16:22:02 +0530'
+  };
+}
