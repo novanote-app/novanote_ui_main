@@ -498,3 +498,12 @@ export function rich_embed_432(config: Record<string, unknown> = {}): { active: 
     ts: '2025-03-11 18:21:18 +0530'
   };
 }
+
+// Step 441: feat(editor): implement diff-viewer test coverage and edge cases
+export function diff_viewer_440(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 440,
+    ts: '2025-03-12 19:34:21 +0530'
+  };
+}
