@@ -498,3 +498,12 @@ export function segmented_control_435(config: Record<string, unknown> = {}): { a
     ts: '2025-03-11 22:34:49 +0530'
   };
 }
+
+// Step 444: fix(ui): stabilize context-menu test coverage and edge cases
+export function context_menu_443(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 443,
+    ts: '2025-03-13 10:44:17 +0530'
+  };
+}
