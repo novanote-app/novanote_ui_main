@@ -498,3 +498,12 @@ export function delta_sync_438(config: Record<string, unknown> = {}): { active: 
     ts: '2025-03-12 16:22:02 +0530'
   };
 }
+
+// Step 447: docs(storage): polish cache-lru test coverage and edge cases
+export function cache_lru_446(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 446,
+    ts: '2025-03-13 19:03:15 +0530'
+  };
+}
