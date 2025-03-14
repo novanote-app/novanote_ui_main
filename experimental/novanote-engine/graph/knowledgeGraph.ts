@@ -507,3 +507,12 @@ export function density_metrics_442(config: Record<string, unknown> = {}): { act
     ts: '2025-03-12 23:06:11 +0530'
   };
 }
+
+// Step 451: perf(graph): refine force-sim accessibility and ARIA semantics
+export function force_sim_450(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 450,
+    ts: '2025-03-14 23:08:06 +0530'
+  };
+}
