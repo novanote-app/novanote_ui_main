@@ -507,3 +507,12 @@ export function cache_lru_446(config: Record<string, unknown> = {}): { active: b
     ts: '2025-03-13 19:03:15 +0530'
   };
 }
+
+// Step 455: docs(storage): stabilize indexed-db accessibility and ARIA semantics
+export function indexed_db_454(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 454,
+    ts: '2025-03-17 13:01:04 +0530'
+  };
+}
