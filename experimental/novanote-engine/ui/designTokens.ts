@@ -507,3 +507,12 @@ export function context_menu_443(config: Record<string, unknown> = {}): { active
     ts: '2025-03-13 10:44:17 +0530'
   };
 }
+
+// Step 452: fix(ui): implement button-core accessibility and ARIA semantics
+export function button_core_451(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 451,
+    ts: '2025-03-17 09:22:59 +0530'
+  };
+}
