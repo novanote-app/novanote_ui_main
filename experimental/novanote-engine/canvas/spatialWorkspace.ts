@@ -516,3 +516,12 @@ export function camera_matrix_449(config: Record<string, unknown> = {}): { activ
     ts: '2025-03-14 20:55:52 +0530'
   };
 }
+
+// Step 458: refactor(canvas): polish sticky-note accessibility and ARIA semantics
+export function sticky_note_457(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 457,
+    ts: '2025-03-17 16:24:50 +0530'
+  };
+}
