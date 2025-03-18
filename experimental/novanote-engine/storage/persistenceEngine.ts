@@ -525,3 +525,12 @@ export function auto_saver_462(config: Record<string, unknown> = {}): { active: 
     ts: '2025-03-18 12:26:56 +0530'
   };
 }
+
+// Step 471: docs(storage): add diff-merge accessibility and ARIA semantics
+export function diff_merge_470(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 470,
+    ts: '2025-03-18 17:46:50 +0530'
+  };
+}
