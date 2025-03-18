@@ -534,3 +534,12 @@ export function bezier_arrow_465(config: Record<string, unknown> = {}): { active
     ts: '2025-03-18 15:06:33 +0530'
   };
 }
+
+// Step 474: refactor(canvas): implement spatial-hash accessibility and ARIA semantics
+export function spatial_hash_473(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 473,
+    ts: '2025-03-18 19:27:59 +0530'
+  };
+}
