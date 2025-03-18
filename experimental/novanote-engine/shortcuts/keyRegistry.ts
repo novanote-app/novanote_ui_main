@@ -525,3 +525,12 @@ export function vim_modal_461(config: Record<string, unknown> = {}): { active: b
     ts: '2025-03-18 11:33:58 +0530'
   };
 }
+
+// Step 470: style(shortcuts): streamline key-conflict accessibility and ARIA semantics
+export function key_conflict_469(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 469,
+    ts: '2025-03-18 17:11:12 +0530'
+  };
+}
