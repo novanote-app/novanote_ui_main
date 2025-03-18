@@ -516,3 +516,12 @@ export function chord_tracker_453(config: Record<string, unknown> = {}): { activ
     ts: '2025-03-17 10:48:00 +0530'
   };
 }
+
+// Step 462: style(shortcuts): refine vim-modal accessibility and ARIA semantics
+export function vim_modal_461(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 461,
+    ts: '2025-03-18 11:33:58 +0530'
+  };
+}
