@@ -534,3 +534,12 @@ export function task_item_464(config: Record<string, unknown> = {}): { active: b
     ts: '2025-03-18 14:11:51 +0530'
   };
 }
+
+// Step 473: feat(editor): refine callout-box accessibility and ARIA semantics
+export function callout_box_472(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 472,
+    ts: '2025-03-18 18:41:38 +0530'
+  };
+}
