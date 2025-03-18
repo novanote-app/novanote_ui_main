@@ -516,3 +516,12 @@ export function hsl_token_452(config: Record<string, unknown> = {}): { active: b
     ts: '2025-03-17 10:40:55 +0530'
   };
 }
+
+// Step 461: test(theme): patch dark-override accessibility and ARIA semantics
+export function dark_override_460(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 460,
+    ts: '2025-03-18 10:03:06 +0530'
+  };
+}
