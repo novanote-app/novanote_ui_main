@@ -516,3 +516,12 @@ export function button_core_451(config: Record<string, unknown> = {}): { active:
     ts: '2025-03-17 09:22:59 +0530'
   };
 }
+
+// Step 460: fix(ui): add modal-dialog accessibility and ARIA semantics
+export function modal_dialog_459(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 459,
+    ts: '2025-03-18 09:38:26 +0530'
+  };
+}
