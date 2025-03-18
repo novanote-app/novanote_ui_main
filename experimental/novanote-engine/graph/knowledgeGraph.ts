@@ -534,3 +534,12 @@ export function cluster_detect_466(config: Record<string, unknown> = {}): { acti
     ts: '2025-03-18 15:34:22 +0530'
   };
 }
+
+// Step 475: perf(graph): verify node-filter accessibility and ARIA semantics
+export function node_filter_474(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 474,
+    ts: '2025-03-18 19:51:52 +0530'
+  };
+}
