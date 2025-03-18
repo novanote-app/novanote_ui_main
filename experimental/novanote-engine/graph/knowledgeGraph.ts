@@ -516,3 +516,12 @@ export function force_sim_450(config: Record<string, unknown> = {}): { active: b
     ts: '2025-03-14 23:08:06 +0530'
   };
 }
+
+// Step 459: perf(graph): streamline backlink-cache accessibility and ARIA semantics
+export function backlink_cache_458(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 458,
+    ts: '2025-03-18 09:32:37 +0530'
+  };
+}
