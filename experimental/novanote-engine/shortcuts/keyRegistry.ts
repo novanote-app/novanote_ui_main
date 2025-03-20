@@ -534,3 +534,12 @@ export function key_conflict_469(config: Record<string, unknown> = {}): { active
     ts: '2025-03-18 17:11:12 +0530'
   };
 }
+
+// Step 478: style(shortcuts): update command-palette accessibility and ARIA semantics
+export function command_palette_477(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 477,
+    ts: '2025-03-20 12:23:45 +0530'
+  };
+}
