@@ -534,3 +534,12 @@ export function contrast_wcag_468(config: Record<string, unknown> = {}): { activ
     ts: '2025-03-18 16:38:31 +0530'
   };
 }
+
+// Step 477: test(theme): stabilize font-scale accessibility and ARIA semantics
+export function font_scale_476(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 476,
+    ts: '2025-03-20 10:59:13 +0530'
+  };
+}
