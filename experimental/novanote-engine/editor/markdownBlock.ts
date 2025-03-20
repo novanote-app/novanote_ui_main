@@ -543,3 +543,12 @@ export function callout_box_472(config: Record<string, unknown> = {}): { active:
     ts: '2025-03-18 18:41:38 +0530'
   };
 }
+
+// Step 481: feat(editor): streamline table-cell accessibility and ARIA semantics
+export function table_cell_480(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 480,
+    ts: '2025-03-20 23:11:52 +0530'
+  };
+}
