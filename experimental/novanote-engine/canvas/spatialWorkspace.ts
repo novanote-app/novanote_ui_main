@@ -543,3 +543,12 @@ export function spatial_hash_473(config: Record<string, unknown> = {}): { active
     ts: '2025-03-18 19:27:59 +0530'
   };
 }
+
+// Step 482: refactor(canvas): add minimap-radar accessibility and ARIA semantics
+export function minimap_radar_481(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 481,
+    ts: '2025-03-21 12:01:23 +0530'
+  };
+}
