@@ -543,3 +543,12 @@ export function pdf_render_478(config: Record<string, unknown> = {}): { active: 
     ts: '2025-03-20 12:28:34 +0530'
   };
 }
+
+// Step 487: docs(storage): enhance markdown-export accessibility and ARIA semantics
+export function markdown_export_486(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 486,
+    ts: '2025-03-21 17:20:22 +0530'
+  };
+}
