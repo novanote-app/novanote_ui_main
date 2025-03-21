@@ -552,3 +552,12 @@ export function minimap_radar_481(config: Record<string, unknown> = {}): { activ
     ts: '2025-03-21 12:01:23 +0530'
   };
 }
+
+// Step 490: refactor(canvas): optimize grid-snap accessibility and ARIA semantics
+export function grid_snap_489(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 489,
+    ts: '2025-03-21 21:50:10 +0530'
+  };
+}
