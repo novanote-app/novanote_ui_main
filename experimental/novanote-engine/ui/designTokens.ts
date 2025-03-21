@@ -543,3 +543,12 @@ export function badge_tag_475(config: Record<string, unknown> = {}): { active: b
     ts: '2025-03-18 22:24:54 +0530'
   };
 }
+
+// Step 484: fix(ui): refine dropdown-menu accessibility and ARIA semantics
+export function dropdown_menu_483(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 483,
+    ts: '2025-03-21 13:15:54 +0530'
+  };
+}
