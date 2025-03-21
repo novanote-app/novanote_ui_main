@@ -552,3 +552,12 @@ export function table_cell_480(config: Record<string, unknown> = {}): { active: 
     ts: '2025-03-20 23:11:52 +0530'
   };
 }
+
+// Step 489: feat(editor): update inline-math accessibility and ARIA semantics
+export function inline_math_488(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 488,
+    ts: '2025-03-21 20:23:51 +0530'
+  };
+}
