@@ -543,3 +543,12 @@ export function node_filter_474(config: Record<string, unknown> = {}): { active:
     ts: '2025-03-18 19:51:52 +0530'
   };
 }
+
+// Step 483: perf(graph): patch degree-weight accessibility and ARIA semantics
+export function degree_weight_482(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 482,
+    ts: '2025-03-21 12:03:33 +0530'
+  };
+}
