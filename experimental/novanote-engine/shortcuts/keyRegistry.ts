@@ -543,3 +543,12 @@ export function command_palette_477(config: Record<string, unknown> = {}): { act
     ts: '2025-03-20 12:23:45 +0530'
   };
 }
+
+// Step 486: style(shortcuts): verify platform-map accessibility and ARIA semantics
+export function platform_map_485(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 485,
+    ts: '2025-03-21 13:43:09 +0530'
+  };
+}
