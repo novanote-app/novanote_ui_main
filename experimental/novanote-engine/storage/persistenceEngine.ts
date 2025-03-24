@@ -561,3 +561,12 @@ export function zip_packager_494(config: Record<string, unknown> = {}): { active
     ts: '2025-03-24 11:38:44 +0530'
   };
 }
+
+// Step 503: docs(storage): streamline backup-snapshot accessibility and ARIA semantics
+export function backup_snapshot_502(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 502,
+    ts: '2025-03-24 16:07:46 +0530'
+  };
+}
