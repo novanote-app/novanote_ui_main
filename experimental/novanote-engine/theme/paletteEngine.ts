@@ -570,3 +570,12 @@ export function syntax_theme_500(config: Record<string, unknown> = {}): { active
     ts: '2025-03-24 15:28:12 +0530'
   };
 }
+
+// Step 509: test(theme): enhance color-picker accessibility and ARIA semantics
+export function color_picker_508(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 508,
+    ts: '2025-03-24 19:16:21 +0530'
+  };
+}
