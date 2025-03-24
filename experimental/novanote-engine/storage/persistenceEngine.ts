@@ -570,3 +570,12 @@ export function backup_snapshot_502(config: Record<string, unknown> = {}): { act
     ts: '2025-03-24 16:07:46 +0530'
   };
 }
+
+// Step 511: docs(storage): update local-fallback accessibility and ARIA semantics
+export function local_fallback_510(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 510,
+    ts: '2025-03-24 19:50:14 +0530'
+  };
+}
