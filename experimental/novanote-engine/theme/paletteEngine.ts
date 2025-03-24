@@ -561,3 +561,12 @@ export function theme_preset_492(config: Record<string, unknown> = {}): { active
     ts: '2025-03-24 11:12:09 +0530'
   };
 }
+
+// Step 501: test(theme): optimize syntax-theme accessibility and ARIA semantics
+export function syntax_theme_500(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 500,
+    ts: '2025-03-24 15:28:12 +0530'
+  };
+}
