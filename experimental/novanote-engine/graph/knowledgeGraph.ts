@@ -579,3 +579,12 @@ export function local_subgraph_506(config: Record<string, unknown> = {}): { acti
     ts: '2025-03-24 18:27:30 +0530'
   };
 }
+
+// Step 515: perf(graph): add graph-export accessibility and ARIA semantics
+export function graph_export_514(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 514,
+    ts: '2025-03-24 22:22:01 +0530'
+  };
+}
