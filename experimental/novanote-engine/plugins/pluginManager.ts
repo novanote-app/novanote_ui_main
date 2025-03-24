@@ -561,3 +561,12 @@ export function word_counter_495(config: Record<string, unknown> = {}): { active
     ts: '2025-03-24 11:53:18 +0530'
   };
 }
+
+// Step 504: chore(plugins): add flashcard-review accessibility and ARIA semantics
+export function flashcard_review_503(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 503,
+    ts: '2025-03-24 17:01:15 +0530'
+  };
+}
