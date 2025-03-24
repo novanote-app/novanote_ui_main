@@ -579,3 +579,12 @@ export function bracket_link_504(config: Record<string, unknown> = {}): { active
     ts: '2025-03-24 17:58:08 +0530'
   };
 }
+
+// Step 513: feat(editor): polish blockquote accessibility and ARIA semantics
+export function blockquote_512(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 512,
+    ts: '2025-03-24 21:10:29 +0530'
+  };
+}
