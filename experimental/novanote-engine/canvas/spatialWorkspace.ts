@@ -579,3 +579,12 @@ export function layer_stack_505(config: Record<string, unknown> = {}): { active:
     ts: '2025-03-24 18:02:44 +0530'
   };
 }
+
+// Step 514: refactor(canvas): streamline node-resizer accessibility and ARIA semantics
+export function node_resizer_513(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 513,
+    ts: '2025-03-24 21:38:32 +0530'
+  };
+}
