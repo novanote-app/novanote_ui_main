@@ -552,3 +552,12 @@ export function css_injector_484(config: Record<string, unknown> = {}): { active
     ts: '2025-03-21 13:41:12 +0530'
   };
 }
+
+// Step 493: test(theme): add theme-preset accessibility and ARIA semantics
+export function theme_preset_492(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 492,
+    ts: '2025-03-24 11:12:09 +0530'
+  };
+}
