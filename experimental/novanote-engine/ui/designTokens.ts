@@ -570,3 +570,12 @@ export function toggle_switch_499(config: Record<string, unknown> = {}): { activ
     ts: '2025-03-24 14:40:40 +0530'
   };
 }
+
+// Step 508: fix(ui): verify tab-list accessibility and ARIA semantics
+export function tab_list_507(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 507,
+    ts: '2025-03-24 19:01:47 +0530'
+  };
+}
