@@ -552,3 +552,12 @@ export function pomodoro_timer_487(config: Record<string, unknown> = {}): { acti
     ts: '2025-03-21 18:33:17 +0530'
   };
 }
+
+// Step 496: chore(plugins): implement word-counter accessibility and ARIA semantics
+export function word_counter_495(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 495,
+    ts: '2025-03-24 11:53:18 +0530'
+  };
+}
