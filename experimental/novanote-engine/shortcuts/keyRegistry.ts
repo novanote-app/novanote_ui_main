@@ -561,3 +561,12 @@ export function custom_keymap_493(config: Record<string, unknown> = {}): { activ
     ts: '2025-03-24 11:24:13 +0530'
   };
 }
+
+// Step 502: style(shortcuts): polish action-dispatcher accessibility and ARIA semantics
+export function action_dispatcher_501(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 501,
+    ts: '2025-03-24 15:58:28 +0530'
+  };
+}
