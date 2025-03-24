@@ -561,3 +561,12 @@ export function slider_bar_491(config: Record<string, unknown> = {}): { active: 
     ts: '2025-03-24 09:31:08 +0530'
   };
 }
+
+// Step 500: fix(ui): update toggle-switch accessibility and ARIA semantics
+export function toggle_switch_499(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 499,
+    ts: '2025-03-24 14:40:40 +0530'
+  };
+}
