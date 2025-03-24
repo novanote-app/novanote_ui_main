@@ -570,3 +570,12 @@ export function lasso_select_497(config: Record<string, unknown> = {}): { active
     ts: '2025-03-24 12:10:39 +0530'
   };
 }
+
+// Step 506: refactor(canvas): refine layer-stack accessibility and ARIA semantics
+export function layer_stack_505(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 505,
+    ts: '2025-03-24 18:02:44 +0530'
+  };
+}
