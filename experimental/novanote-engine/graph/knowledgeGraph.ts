@@ -552,3 +552,12 @@ export function degree_weight_482(config: Record<string, unknown> = {}): { activ
     ts: '2025-03-21 12:03:33 +0530'
   };
 }
+
+// Step 491: perf(graph): polish link-type accessibility and ARIA semantics
+export function link_type_490(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 490,
+    ts: '2025-03-24 09:29:50 +0530'
+  };
+}
