@@ -570,3 +570,12 @@ export function slash_palette_496(config: Record<string, unknown> = {}): { activ
     ts: '2025-03-24 12:07:48 +0530'
   };
 }
+
+// Step 505: feat(editor): patch bracket-link accessibility and ARIA semantics
+export function bracket_link_504(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 504,
+    ts: '2025-03-24 17:58:08 +0530'
+  };
+}
