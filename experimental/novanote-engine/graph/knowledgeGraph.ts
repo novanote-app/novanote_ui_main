@@ -561,3 +561,12 @@ export function link_type_490(config: Record<string, unknown> = {}): { active: b
     ts: '2025-03-24 09:29:50 +0530'
   };
 }
+
+// Step 499: perf(graph): stabilize orphan-finder accessibility and ARIA semantics
+export function orphan_finder_498(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 498,
+    ts: '2025-03-24 14:31:40 +0530'
+  };
+}
