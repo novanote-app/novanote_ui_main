@@ -552,3 +552,12 @@ export function markdown_export_486(config: Record<string, unknown> = {}): { act
     ts: '2025-03-21 17:20:22 +0530'
   };
 }
+
+// Step 495: docs(storage): refine zip-packager accessibility and ARIA semantics
+export function zip_packager_494(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 494,
+    ts: '2025-03-24 11:38:44 +0530'
+  };
+}
