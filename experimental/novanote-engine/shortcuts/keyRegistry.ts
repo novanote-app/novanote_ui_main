@@ -570,3 +570,12 @@ export function action_dispatcher_501(config: Record<string, unknown> = {}): { a
     ts: '2025-03-24 15:58:28 +0530'
   };
 }
+
+// Step 510: style(shortcuts): stabilize key-recorder accessibility and ARIA semantics
+export function key_recorder_509(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 509,
+    ts: '2025-03-24 19:30:13 +0530'
+  };
+}
