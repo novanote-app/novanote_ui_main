@@ -561,3 +561,12 @@ export function inline_math_488(config: Record<string, unknown> = {}): { active:
     ts: '2025-03-21 20:23:51 +0530'
   };
 }
+
+// Step 497: feat(editor): verify slash-palette accessibility and ARIA semantics
+export function slash_palette_496(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 496,
+    ts: '2025-03-24 12:07:48 +0530'
+  };
+}
