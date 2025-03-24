@@ -552,3 +552,12 @@ export function dropdown_menu_483(config: Record<string, unknown> = {}): { activ
     ts: '2025-03-21 13:15:54 +0530'
   };
 }
+
+// Step 492: fix(ui): streamline slider-bar accessibility and ARIA semantics
+export function slider_bar_491(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 491,
+    ts: '2025-03-24 09:31:08 +0530'
+  };
+}
