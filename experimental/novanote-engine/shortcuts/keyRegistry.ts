@@ -552,3 +552,12 @@ export function platform_map_485(config: Record<string, unknown> = {}): { active
     ts: '2025-03-21 13:43:09 +0530'
   };
 }
+
+// Step 494: style(shortcuts): patch custom-keymap accessibility and ARIA semantics
+export function custom_keymap_493(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 493,
+    ts: '2025-03-24 11:24:13 +0530'
+  };
+}
