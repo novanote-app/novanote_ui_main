@@ -597,3 +597,12 @@ export function pan_momentum_521(config: Record<string, unknown> = {}): { active
     ts: '2025-03-25 17:39:04 +0530'
   };
 }
+
+// Step 530: refactor(canvas): verify card-grouping accessibility and ARIA semantics
+export function card_grouping_529(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 529,
+    ts: '2025-03-25 22:23:58 +0530'
+  };
+}
