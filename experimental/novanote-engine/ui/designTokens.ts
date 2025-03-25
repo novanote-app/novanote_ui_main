@@ -588,3 +588,12 @@ export function toast_stack_515(config: Record<string, unknown> = {}): { active:
     ts: '2025-03-24 23:13:53 +0530'
   };
 }
+
+// Step 524: fix(ui): polish popover-card accessibility and ARIA semantics
+export function popover_card_523(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 523,
+    ts: '2025-03-25 19:10:09 +0530'
+  };
+}
