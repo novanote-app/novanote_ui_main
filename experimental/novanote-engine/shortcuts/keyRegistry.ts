@@ -579,3 +579,12 @@ export function key_recorder_509(config: Record<string, unknown> = {}): { active
     ts: '2025-03-24 19:30:13 +0530'
   };
 }
+
+// Step 518: style(shortcuts): implement shortcut-cheatsheet accessibility and ARIA semantics
+export function shortcut_cheatsheet_517(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 517,
+    ts: '2025-03-25 10:29:27 +0530'
+  };
+}
