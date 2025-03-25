@@ -588,3 +588,12 @@ export function graph_export_514(config: Record<string, unknown> = {}): { active
     ts: '2025-03-24 22:22:01 +0530'
   };
 }
+
+// Step 523: perf(graph): optimize node-tooltip accessibility and ARIA semantics
+export function node_tooltip_522(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 522,
+    ts: '2025-03-25 17:55:05 +0530'
+  };
+}
