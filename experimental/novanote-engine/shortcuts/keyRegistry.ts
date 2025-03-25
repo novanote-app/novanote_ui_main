@@ -588,3 +588,12 @@ export function shortcut_cheatsheet_517(config: Record<string, unknown> = {}): {
     ts: '2025-03-25 10:29:27 +0530'
   };
 }
+
+// Step 526: style(shortcuts): add leader-key accessibility and ARIA semantics
+export function leader_key_525(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 525,
+    ts: '2025-03-25 19:51:57 +0530'
+  };
+}
