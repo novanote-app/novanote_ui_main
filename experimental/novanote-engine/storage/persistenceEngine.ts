@@ -588,3 +588,12 @@ export function crypto_vault_518(config: Record<string, unknown> = {}): { active
     ts: '2025-03-25 12:33:56 +0530'
   };
 }
+
+// Step 527: docs(storage): patch storage-quota accessibility and ARIA semantics
+export function storage_quota_526(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 526,
+    ts: '2025-03-25 20:50:02 +0530'
+  };
+}
