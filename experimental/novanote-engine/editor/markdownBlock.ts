@@ -588,3 +588,12 @@ export function blockquote_512(config: Record<string, unknown> = {}): { active: 
     ts: '2025-03-24 21:10:29 +0530'
   };
 }
+
+// Step 521: feat(editor): stabilize divider-hr accessibility and ARIA semantics
+export function divider_hr_520(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 520,
+    ts: '2025-03-25 14:09:39 +0530'
+  };
+}
