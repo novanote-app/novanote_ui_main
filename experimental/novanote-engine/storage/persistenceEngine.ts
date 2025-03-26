@@ -597,3 +597,12 @@ export function storage_quota_526(config: Record<string, unknown> = {}): { activ
     ts: '2025-03-25 20:50:02 +0530'
   };
 }
+
+// Step 535: docs(storage): polish version-history accessibility and ARIA semantics
+export function version_history_534(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 534,
+    ts: '2025-03-26 11:08:48 +0530'
+  };
+}
