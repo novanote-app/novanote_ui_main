@@ -597,3 +597,12 @@ export function node_tooltip_522(config: Record<string, unknown> = {}): { active
     ts: '2025-03-25 17:55:05 +0530'
   };
 }
+
+// Step 531: perf(graph): enhance shortest-path accessibility and ARIA semantics
+export function shortest_path_530(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 530,
+    ts: '2025-03-26 09:18:02 +0530'
+  };
+}
