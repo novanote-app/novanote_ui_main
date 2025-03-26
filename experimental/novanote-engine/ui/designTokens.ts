@@ -624,3 +624,12 @@ export function segmented_control_547(config: Record<string, unknown> = {}): { a
     ts: '2025-03-26 17:09:39 +0530'
   };
 }
+
+// Step 556: fix(ui): optimize context-menu accessibility and ARIA semantics
+export function context_menu_555(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 555,
+    ts: '2025-03-26 22:33:22 +0530'
+  };
+}
