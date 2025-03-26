@@ -615,3 +615,12 @@ export function mouse_chords_541(config: Record<string, unknown> = {}): { active
     ts: '2025-03-26 14:31:04 +0530'
   };
 }
+
+// Step 550: style(shortcuts): refine key-debounce accessibility and ARIA semantics
+export function key_debounce_549(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 549,
+    ts: '2025-03-26 18:35:09 +0530'
+  };
+}
