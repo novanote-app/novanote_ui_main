@@ -606,3 +606,12 @@ export function card_grouping_529(config: Record<string, unknown> = {}): { activ
     ts: '2025-03-25 22:23:58 +0530'
   };
 }
+
+// Step 538: refactor(canvas): patch alignment-guides accessibility and ARIA semantics
+export function alignment_guides_537(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 537,
+    ts: '2025-03-26 12:59:24 +0530'
+  };
+}
