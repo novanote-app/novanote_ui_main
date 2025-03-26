@@ -597,3 +597,12 @@ export function popover_card_523(config: Record<string, unknown> = {}): { active
     ts: '2025-03-25 19:10:09 +0530'
   };
 }
+
+// Step 532: fix(ui): stabilize avatar-stack accessibility and ARIA semantics
+export function avatar_stack_531(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 531,
+    ts: '2025-03-26 09:45:37 +0530'
+  };
+}
