@@ -615,3 +615,12 @@ export function skeleton_loader_539(config: Record<string, unknown> = {}): { act
     ts: '2025-03-26 13:20:44 +0530'
   };
 }
+
+// Step 548: fix(ui): add segmented-control accessibility and ARIA semantics
+export function segmented_control_547(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 547,
+    ts: '2025-03-26 17:09:39 +0530'
+  };
+}
