@@ -624,3 +624,12 @@ export function key_debounce_549(config: Record<string, unknown> = {}): { active
     ts: '2025-03-26 18:35:09 +0530'
   };
 }
+
+// Step 558: style(shortcuts): streamline action-macro accessibility and ARIA semantics
+export function action_macro_557(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 557,
+    ts: '2025-03-27 14:58:45 +0530'
+  };
+}
