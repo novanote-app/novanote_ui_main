@@ -624,3 +624,12 @@ export function delta_sync_550(config: Record<string, unknown> = {}): { active: 
     ts: '2025-03-26 18:54:06 +0530'
   };
 }
+
+// Step 559: docs(storage): add cache-lru accessibility and ARIA semantics
+export function cache_lru_558(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 558,
+    ts: '2025-03-27 17:55:28 +0530'
+  };
+}
