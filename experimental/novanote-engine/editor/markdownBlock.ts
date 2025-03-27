@@ -633,3 +633,12 @@ export function diff_viewer_552(config: Record<string, unknown> = {}): { active:
     ts: '2025-03-26 21:15:40 +0530'
   };
 }
+
+// Step 561: feat(editor): refine heading-parser integration details (5)
+export function heading_parser_560(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 560,
+    ts: '2025-03-27 21:45:54 +0530'
+  };
+}
