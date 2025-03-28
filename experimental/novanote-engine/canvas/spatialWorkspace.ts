@@ -633,3 +633,12 @@ export function viewport_culling_553(config: Record<string, unknown> = {}): { ac
     ts: '2025-03-26 21:24:36 +0530'
   };
 }
+
+// Step 562: refactor(canvas): implement camera-matrix integration details (5)
+export function camera_matrix_561(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 561,
+    ts: '2025-03-28 09:38:35 +0530'
+  };
+}
