@@ -633,3 +633,12 @@ export function oled_pure_black_556(config: Record<string, unknown> = {}): { act
     ts: '2025-03-27 12:52:56 +0530'
   };
 }
+
+// Step 565: test(theme): stabilize hsl-token integration details (5)
+export function hsl_token_564(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 564,
+    ts: '2025-03-28 14:02:51 +0530'
+  };
+}
