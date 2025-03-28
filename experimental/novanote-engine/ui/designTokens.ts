@@ -633,3 +633,12 @@ export function context_menu_555(config: Record<string, unknown> = {}): { active
     ts: '2025-03-26 22:33:22 +0530'
   };
 }
+
+// Step 564: fix(ui): enhance button-core integration details (5)
+export function button_core_563(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 563,
+    ts: '2025-03-28 11:59:03 +0530'
+  };
+}
