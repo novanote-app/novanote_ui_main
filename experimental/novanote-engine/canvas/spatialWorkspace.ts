@@ -642,3 +642,12 @@ export function camera_matrix_561(config: Record<string, unknown> = {}): { activ
     ts: '2025-03-28 09:38:35 +0530'
   };
 }
+
+// Step 570: refactor(canvas): add sticky-note integration details (5)
+export function sticky_note_569(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 569,
+    ts: '2025-03-28 22:34:34 +0530'
+  };
+}
