@@ -633,3 +633,12 @@ export function habit_streak_559(config: Record<string, unknown> = {}): { active
     ts: '2025-03-27 21:43:44 +0530'
   };
 }
+
+// Step 568: chore(plugins): polish sandbox-host integration details (5)
+export function sandbox_host_567(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 567,
+    ts: '2025-03-28 22:04:02 +0530'
+  };
+}
