@@ -642,3 +642,12 @@ export function chord_tracker_565(config: Record<string, unknown> = {}): { activ
     ts: '2025-03-28 15:21:25 +0530'
   };
 }
+
+// Step 574: style(shortcuts): verify vim-modal integration details (5)
+export function vim_modal_573(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 573,
+    ts: '2025-03-29 18:14:28 +0530'
+  };
+}
