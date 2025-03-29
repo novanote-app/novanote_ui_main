@@ -642,3 +642,12 @@ export function hsl_token_564(config: Record<string, unknown> = {}): { active: b
     ts: '2025-03-28 14:02:51 +0530'
   };
 }
+
+// Step 573: test(theme): implement dark-override integration details (5)
+export function dark_override_572(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 572,
+    ts: '2025-03-29 17:47:22 +0530'
+  };
+}
