@@ -642,3 +642,12 @@ export function force_sim_562(config: Record<string, unknown> = {}): { active: b
     ts: '2025-03-28 10:38:01 +0530'
   };
 }
+
+// Step 571: perf(graph): patch backlink-cache integration details (5)
+export function backlink_cache_570(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 570,
+    ts: '2025-03-29 14:15:15 +0530'
+  };
+}
