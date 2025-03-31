@@ -651,3 +651,12 @@ export function code_highlight_568(config: Record<string, unknown> = {}): { acti
     ts: '2025-03-28 22:16:18 +0530'
   };
 }
+
+// Step 577: feat(editor): update task-item integration details (5)
+export function task_item_576(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 576,
+    ts: '2025-03-31 12:26:50 +0530'
+  };
+}
