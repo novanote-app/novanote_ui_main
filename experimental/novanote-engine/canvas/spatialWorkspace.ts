@@ -651,3 +651,12 @@ export function sticky_note_569(config: Record<string, unknown> = {}): { active:
     ts: '2025-03-28 22:34:34 +0530'
   };
 }
+
+// Step 578: refactor(canvas): optimize bezier-arrow integration details (5)
+export function bezier_arrow_577(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 577,
+    ts: '2025-03-31 13:01:24 +0530'
+  };
+}
