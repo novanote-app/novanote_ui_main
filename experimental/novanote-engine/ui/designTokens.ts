@@ -651,3 +651,12 @@ export function modal_dialog_571(config: Record<string, unknown> = {}): { active
     ts: '2025-03-29 14:52:40 +0530'
   };
 }
+
+// Step 580: fix(ui): streamline tooltip-float integration details (5)
+export function tooltip_float_579(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 579,
+    ts: '2025-03-31 19:27:48 +0530'
+  };
+}
