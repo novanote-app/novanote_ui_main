@@ -651,3 +651,12 @@ export function dark_override_572(config: Record<string, unknown> = {}): { activ
     ts: '2025-03-29 17:47:22 +0530'
   };
 }
+
+// Step 581: test(theme): add contrast-wcag integration details (5)
+export function contrast_wcag_580(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 580,
+    ts: '2025-04-01 10:11:14 +0530'
+  };
+}
