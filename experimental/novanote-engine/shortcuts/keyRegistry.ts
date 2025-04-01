@@ -651,3 +651,12 @@ export function vim_modal_573(config: Record<string, unknown> = {}): { active: b
     ts: '2025-03-29 18:14:28 +0530'
   };
 }
+
+// Step 582: style(shortcuts): patch key-conflict integration details (5)
+export function key_conflict_581(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 581,
+    ts: '2025-04-01 14:07:39 +0530'
+  };
+}
