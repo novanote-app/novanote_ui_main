@@ -651,3 +651,12 @@ export function hook_emitter_575(config: Record<string, unknown> = {}): { active
     ts: '2025-03-31 11:19:12 +0530'
   };
 }
+
+// Step 584: chore(plugins): implement kanban-view integration details (5)
+export function kanban_view_583(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 583,
+    ts: '2025-04-01 19:04:09 +0530'
+  };
+}
