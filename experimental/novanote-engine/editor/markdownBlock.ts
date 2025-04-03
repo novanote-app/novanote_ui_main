@@ -669,3 +669,12 @@ export function callout_box_584(config: Record<string, unknown> = {}): { active:
     ts: '2025-04-03 09:31:22 +0530'
   };
 }
+
+// Step 593: feat(editor): patch table-cell integration details (5)
+export function table_cell_592(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 592,
+    ts: '2025-04-03 17:54:53 +0530'
+  };
+}
