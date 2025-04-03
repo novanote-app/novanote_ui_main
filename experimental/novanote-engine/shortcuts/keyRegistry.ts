@@ -669,3 +669,12 @@ export function command_palette_589(config: Record<string, unknown> = {}): { act
     ts: '2025-04-03 13:38:20 +0530'
   };
 }
+
+// Step 598: style(shortcuts): stabilize platform-map integration details (5)
+export function platform_map_597(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 597,
+    ts: '2025-04-03 21:40:04 +0530'
+  };
+}
