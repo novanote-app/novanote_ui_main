@@ -660,3 +660,12 @@ export function key_conflict_581(config: Record<string, unknown> = {}): { active
     ts: '2025-04-01 14:07:39 +0530'
   };
 }
+
+// Step 590: style(shortcuts): polish command-palette integration details (5)
+export function command_palette_589(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 589,
+    ts: '2025-04-03 13:38:20 +0530'
+  };
+}
