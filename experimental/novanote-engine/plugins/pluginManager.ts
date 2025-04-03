@@ -660,3 +660,12 @@ export function kanban_view_583(config: Record<string, unknown> = {}): { active:
     ts: '2025-04-01 19:04:09 +0530'
   };
 }
+
+// Step 592: chore(plugins): add calendar-log integration details (5)
+export function calendar_log_591(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 591,
+    ts: '2025-04-03 16:14:39 +0530'
+  };
+}
