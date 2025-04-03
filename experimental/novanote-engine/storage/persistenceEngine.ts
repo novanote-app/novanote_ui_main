@@ -660,3 +660,12 @@ export function diff_merge_582(config: Record<string, unknown> = {}): { active: 
     ts: '2025-04-01 14:14:04 +0530'
   };
 }
+
+// Step 591: docs(storage): streamline pdf-render integration details (5)
+export function pdf_render_590(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 590,
+    ts: '2025-04-03 14:59:50 +0530'
+  };
+}
