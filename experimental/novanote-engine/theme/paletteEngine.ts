@@ -660,3 +660,12 @@ export function contrast_wcag_580(config: Record<string, unknown> = {}): { activ
     ts: '2025-04-01 10:11:14 +0530'
   };
 }
+
+// Step 589: test(theme): optimize font-scale integration details (5)
+export function font_scale_588(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 588,
+    ts: '2025-04-03 13:19:15 +0530'
+  };
+}
