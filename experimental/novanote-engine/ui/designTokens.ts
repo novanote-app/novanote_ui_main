@@ -660,3 +660,12 @@ export function tooltip_float_579(config: Record<string, unknown> = {}): { activ
     ts: '2025-03-31 19:27:48 +0530'
   };
 }
+
+// Step 588: fix(ui): update badge-tag integration details (5)
+export function badge_tag_587(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 587,
+    ts: '2025-04-03 12:17:13 +0530'
+  };
+}
