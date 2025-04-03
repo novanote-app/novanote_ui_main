@@ -669,3 +669,12 @@ export function font_scale_588(config: Record<string, unknown> = {}): { active: 
     ts: '2025-04-03 13:19:15 +0530'
   };
 }
+
+// Step 597: test(theme): enhance css-injector integration details (5)
+export function css_injector_596(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 596,
+    ts: '2025-04-03 21:16:25 +0530'
+  };
+}
