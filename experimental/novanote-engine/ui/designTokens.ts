@@ -678,3 +678,12 @@ export function dropdown_menu_595(config: Record<string, unknown> = {}): { activ
     ts: '2025-04-03 18:33:20 +0530'
   };
 }
+
+// Step 604: fix(ui): patch slider-bar integration details (5)
+export function slider_bar_603(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 603,
+    ts: '2025-04-04 15:42:37 +0530'
+  };
+}
