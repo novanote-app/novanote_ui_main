@@ -678,3 +678,12 @@ export function css_injector_596(config: Record<string, unknown> = {}): { active
     ts: '2025-04-03 21:16:25 +0530'
   };
 }
+
+// Step 605: test(theme): refine theme-preset integration details (5)
+export function theme_preset_604(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 604,
+    ts: '2025-04-04 21:06:13 +0530'
+  };
+}
