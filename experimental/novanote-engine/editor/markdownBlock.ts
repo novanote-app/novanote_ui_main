@@ -678,3 +678,12 @@ export function table_cell_592(config: Record<string, unknown> = {}): { active: 
     ts: '2025-04-03 17:54:53 +0530'
   };
 }
+
+// Step 601: feat(editor): polish inline-math integration details (5)
+export function inline_math_600(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 600,
+    ts: '2025-04-04 11:56:07 +0530'
+  };
+}
