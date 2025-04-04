@@ -678,3 +678,12 @@ export function platform_map_597(config: Record<string, unknown> = {}): { active
     ts: '2025-04-03 21:40:04 +0530'
   };
 }
+
+// Step 606: style(shortcuts): implement custom-keymap integration details (5)
+export function custom_keymap_605(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 605,
+    ts: '2025-04-04 22:06:32 +0530'
+  };
+}
