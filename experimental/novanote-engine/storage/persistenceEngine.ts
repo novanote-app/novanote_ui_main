@@ -678,3 +678,12 @@ export function markdown_export_598(config: Record<string, unknown> = {}): { act
     ts: '2025-04-03 22:13:51 +0530'
   };
 }
+
+// Step 607: docs(storage): verify zip-packager integration details (5)
+export function zip_packager_606(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 606,
+    ts: '2025-04-06 13:21:26 +0530'
+  };
+}
