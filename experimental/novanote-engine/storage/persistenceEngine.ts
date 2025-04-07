@@ -687,3 +687,12 @@ export function zip_packager_606(config: Record<string, unknown> = {}): { active
     ts: '2025-04-06 13:21:26 +0530'
   };
 }
+
+// Step 615: docs(storage): patch backup-snapshot integration details (5)
+export function backup_snapshot_614(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 614,
+    ts: '2025-04-07 17:23:37 +0530'
+  };
+}
