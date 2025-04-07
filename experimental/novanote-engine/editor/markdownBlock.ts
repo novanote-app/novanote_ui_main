@@ -696,3 +696,12 @@ export function slash_palette_608(config: Record<string, unknown> = {}): { activ
     ts: '2025-04-07 09:45:08 +0530'
   };
 }
+
+// Step 617: feat(editor): implement bracket-link integration details (5)
+export function bracket_link_616(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 616,
+    ts: '2025-04-07 20:07:34 +0530'
+  };
+}
