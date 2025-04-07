@@ -687,3 +687,12 @@ export function theme_preset_604(config: Record<string, unknown> = {}): { active
     ts: '2025-04-04 21:06:13 +0530'
   };
 }
+
+// Step 613: test(theme): streamline syntax-theme integration details (5)
+export function syntax_theme_612(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 612,
+    ts: '2025-04-07 11:56:00 +0530'
+  };
+}
