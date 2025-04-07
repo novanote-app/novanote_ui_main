@@ -687,3 +687,12 @@ export function custom_keymap_605(config: Record<string, unknown> = {}): { activ
     ts: '2025-04-04 22:06:32 +0530'
   };
 }
+
+// Step 614: style(shortcuts): add action-dispatcher integration details (5)
+export function action_dispatcher_613(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 613,
+    ts: '2025-04-07 16:11:39 +0530'
+  };
+}
