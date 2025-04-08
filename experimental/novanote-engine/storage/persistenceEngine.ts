@@ -696,3 +696,12 @@ export function backup_snapshot_614(config: Record<string, unknown> = {}): { act
     ts: '2025-04-07 17:23:37 +0530'
   };
 }
+
+// Step 623: docs(storage): polish local-fallback integration details (5)
+export function local_fallback_622(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 622,
+    ts: '2025-04-08 19:37:16 +0530'
+  };
+}
