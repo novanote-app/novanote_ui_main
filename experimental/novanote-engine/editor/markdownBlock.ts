@@ -705,3 +705,12 @@ export function bracket_link_616(config: Record<string, unknown> = {}): { active
     ts: '2025-04-07 20:07:34 +0530'
   };
 }
+
+// Step 625: feat(editor): add blockquote integration details (5)
+export function blockquote_624(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 624,
+    ts: '2025-04-08 20:21:29 +0530'
+  };
+}
