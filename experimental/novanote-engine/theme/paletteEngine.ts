@@ -696,3 +696,12 @@ export function syntax_theme_612(config: Record<string, unknown> = {}): { active
     ts: '2025-04-07 11:56:00 +0530'
   };
 }
+
+// Step 621: test(theme): update color-picker integration details (5)
+export function color_picker_620(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 620,
+    ts: '2025-04-08 12:32:56 +0530'
+  };
+}
