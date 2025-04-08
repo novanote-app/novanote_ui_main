@@ -696,3 +696,12 @@ export function action_dispatcher_613(config: Record<string, unknown> = {}): { a
     ts: '2025-04-07 16:11:39 +0530'
   };
 }
+
+// Step 622: style(shortcuts): optimize key-recorder integration details (5)
+export function key_recorder_621(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 621,
+    ts: '2025-04-08 16:09:53 +0530'
+  };
+}
