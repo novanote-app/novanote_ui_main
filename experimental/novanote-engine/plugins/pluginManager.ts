@@ -705,3 +705,12 @@ export function git_sync_tool_623(config: Record<string, unknown> = {}): { activ
     ts: '2025-04-08 20:14:22 +0530'
   };
 }
+
+// Step 632: chore(plugins): update rss-reader integration details (5)
+export function rss_reader_631(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 631,
+    ts: '2025-04-09 19:14:55 +0530'
+  };
+}
