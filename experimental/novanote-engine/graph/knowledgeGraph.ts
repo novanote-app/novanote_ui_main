@@ -705,3 +705,12 @@ export function local_subgraph_618(config: Record<string, unknown> = {}): { acti
     ts: '2025-04-07 23:10:28 +0530'
   };
 }
+
+// Step 627: perf(graph): refine graph-export integration details (5)
+export function graph_export_626(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 626,
+    ts: '2025-04-09 12:46:07 +0530'
+  };
+}
