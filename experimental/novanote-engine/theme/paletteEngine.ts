@@ -705,3 +705,12 @@ export function color_picker_620(config: Record<string, unknown> = {}): { active
     ts: '2025-04-08 12:32:56 +0530'
   };
 }
+
+// Step 629: test(theme): verify radius-tokens integration details (5)
+export function radius_tokens_628(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 628,
+    ts: '2025-04-09 14:18:10 +0530'
+  };
+}
