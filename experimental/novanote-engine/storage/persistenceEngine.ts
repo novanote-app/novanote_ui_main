@@ -705,3 +705,12 @@ export function local_fallback_622(config: Record<string, unknown> = {}): { acti
     ts: '2025-04-08 19:37:16 +0530'
   };
 }
+
+// Step 631: docs(storage): stabilize crypto-vault integration details (5)
+export function crypto_vault_630(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 630,
+    ts: '2025-04-09 15:15:05 +0530'
+  };
+}
