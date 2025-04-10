@@ -714,3 +714,12 @@ export function graph_export_626(config: Record<string, unknown> = {}): { active
     ts: '2025-04-09 12:46:07 +0530'
   };
 }
+
+// Step 635: perf(graph): streamline node-tooltip integration details (5)
+export function node_tooltip_634(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 634,
+    ts: '2025-04-10 09:28:30 +0530'
+  };
+}
