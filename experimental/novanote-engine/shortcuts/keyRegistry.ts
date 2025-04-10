@@ -714,3 +714,12 @@ export function shortcut_cheatsheet_629(config: Record<string, unknown> = {}): {
     ts: '2025-04-09 14:22:40 +0530'
   };
 }
+
+// Step 638: style(shortcuts): refine leader-key integration details (5)
+export function leader_key_637(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 637,
+    ts: '2025-04-10 13:49:41 +0530'
+  };
+}
