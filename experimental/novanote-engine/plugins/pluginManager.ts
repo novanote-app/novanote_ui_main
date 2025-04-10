@@ -723,3 +723,12 @@ export function diagram_mermaid_639(config: Record<string, unknown> = {}): { act
     ts: '2025-04-10 16:56:44 +0530'
   };
 }
+
+// Step 648: chore(plugins): patch epub-importer integration details (5)
+export function epub_importer_647(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 647,
+    ts: '2025-04-10 20:49:04 +0530'
+  };
+}
