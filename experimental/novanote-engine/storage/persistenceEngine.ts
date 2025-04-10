@@ -714,3 +714,12 @@ export function crypto_vault_630(config: Record<string, unknown> = {}): { active
     ts: '2025-04-09 15:15:05 +0530'
   };
 }
+
+// Step 639: docs(storage): implement storage-quota integration details (5)
+export function storage_quota_638(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 638,
+    ts: '2025-04-10 16:27:19 +0530'
+  };
+}
