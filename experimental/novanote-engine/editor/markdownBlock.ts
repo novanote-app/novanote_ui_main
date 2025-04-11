@@ -750,3 +750,12 @@ export function rich_embed_656(config: Record<string, unknown> = {}): { active: 
     ts: '2025-04-11 15:48:37 +0530'
   };
 }
+
+// Step 665: feat(editor): update diff-viewer integration details (5)
+export function diff_viewer_664(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 664,
+    ts: '2025-04-11 21:53:27 +0530'
+  };
+}
