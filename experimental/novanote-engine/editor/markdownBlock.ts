@@ -741,3 +741,12 @@ export function foldable_section_648(config: Record<string, unknown> = {}): { ac
     ts: '2025-04-10 21:07:02 +0530'
   };
 }
+
+// Step 657: feat(editor): streamline rich-embed integration details (5)
+export function rich_embed_656(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 656,
+    ts: '2025-04-11 15:48:37 +0530'
+  };
+}
