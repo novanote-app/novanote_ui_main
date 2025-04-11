@@ -732,3 +732,12 @@ export function shortest_path_642(config: Record<string, unknown> = {}): { activ
     ts: '2025-04-10 18:24:36 +0530'
   };
 }
+
+// Step 651: perf(graph): verify centrality-rank integration details (5)
+export function centrality_rank_650(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 650,
+    ts: '2025-04-11 10:11:49 +0530'
+  };
+}
