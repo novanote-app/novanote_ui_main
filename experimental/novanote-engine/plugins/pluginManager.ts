@@ -732,3 +732,12 @@ export function epub_importer_647(config: Record<string, unknown> = {}): { activ
     ts: '2025-04-10 20:49:04 +0530'
   };
 }
+
+// Step 656: chore(plugins): polish audio-dictate integration details (5)
+export function audio_dictate_655(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 655,
+    ts: '2025-04-11 14:20:25 +0530'
+  };
+}
