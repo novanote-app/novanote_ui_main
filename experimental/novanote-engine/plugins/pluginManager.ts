@@ -741,3 +741,12 @@ export function audio_dictate_655(config: Record<string, unknown> = {}): { activ
     ts: '2025-04-11 14:20:25 +0530'
   };
 }
+
+// Step 664: chore(plugins): stabilize latex-snippets integration details (5)
+export function latex_snippets_663(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 663,
+    ts: '2025-04-11 20:07:20 +0530'
+  };
+}
