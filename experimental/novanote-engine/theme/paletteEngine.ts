@@ -741,3 +741,12 @@ export function elevation_shadow_652(config: Record<string, unknown> = {}): { ac
     ts: '2025-04-11 12:05:06 +0530'
   };
 }
+
+// Step 661: test(theme): implement accent-tinting integration details (5)
+export function accent_tinting_660(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 660,
+    ts: '2025-04-11 18:26:41 +0530'
+  };
+}
