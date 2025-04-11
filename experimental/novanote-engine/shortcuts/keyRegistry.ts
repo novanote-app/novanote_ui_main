@@ -741,3 +741,12 @@ export function mouse_chords_653(config: Record<string, unknown> = {}): { active
     ts: '2025-04-11 12:25:04 +0530'
   };
 }
+
+// Step 662: style(shortcuts): verify key-debounce integration details (5)
+export function key_debounce_661(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 661,
+    ts: '2025-04-11 18:56:39 +0530'
+  };
+}
