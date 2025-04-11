@@ -732,3 +732,12 @@ export function emacs_kill_ring_645(config: Record<string, unknown> = {}): { act
     ts: '2025-04-10 19:29:58 +0530'
   };
 }
+
+// Step 654: style(shortcuts): update mouse-chords integration details (5)
+export function mouse_chords_653(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 653,
+    ts: '2025-04-11 12:25:04 +0530'
+  };
+}
