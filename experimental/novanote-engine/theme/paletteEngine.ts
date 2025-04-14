@@ -750,3 +750,12 @@ export function accent_tinting_660(config: Record<string, unknown> = {}): { acti
     ts: '2025-04-11 18:26:41 +0530'
   };
 }
+
+// Step 669: test(theme): add oled-pure-black integration details (5)
+export function oled_pure_black_668(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 668,
+    ts: '2025-04-14 12:31:31 +0530'
+  };
+}
