@@ -750,3 +750,12 @@ export function segmented_control_659(config: Record<string, unknown> = {}): { a
     ts: '2025-04-11 16:56:49 +0530'
   };
 }
+
+// Step 668: fix(ui): streamline context-menu integration details (5)
+export function context_menu_667(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 667,
+    ts: '2025-04-14 11:54:02 +0530'
+  };
+}
