@@ -750,3 +750,12 @@ export function delta_sync_662(config: Record<string, unknown> = {}): { active: 
     ts: '2025-04-11 19:31:16 +0530'
   };
 }
+
+// Step 671: docs(storage): refine cache-lru integration details (5)
+export function cache_lru_670(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 670,
+    ts: '2025-04-14 21:13:21 +0530'
+  };
+}
