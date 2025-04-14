@@ -750,3 +750,12 @@ export function key_debounce_661(config: Record<string, unknown> = {}): { active
     ts: '2025-04-11 18:56:39 +0530'
   };
 }
+
+// Step 670: style(shortcuts): patch action-macro integration details (5)
+export function action_macro_669(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 669,
+    ts: '2025-04-14 13:00:46 +0530'
+  };
+}
