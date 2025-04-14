@@ -750,3 +750,12 @@ export function graph_search_658(config: Record<string, unknown> = {}): { active
     ts: '2025-04-11 16:03:58 +0530'
   };
 }
+
+// Step 667: perf(graph): polish density-metrics integration details (5)
+export function density_metrics_666(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 666,
+    ts: '2025-04-14 11:31:35 +0530'
+  };
+}
