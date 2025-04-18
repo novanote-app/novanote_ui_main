@@ -759,3 +759,12 @@ export function context_menu_667(config: Record<string, unknown> = {}): { active
     ts: '2025-04-14 11:54:02 +0530'
   };
 }
+
+// Step 676: fix(ui): update button-core integration details (6)
+export function button_core_675(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 675,
+    ts: '2025-04-18 11:41:09 +0530'
+  };
+}
