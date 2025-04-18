@@ -759,3 +759,12 @@ export function cache_lru_670(config: Record<string, unknown> = {}): { active: b
     ts: '2025-04-14 21:13:21 +0530'
   };
 }
+
+// Step 679: docs(storage): streamline indexed-db integration details (6)
+export function indexed_db_678(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 678,
+    ts: '2025-04-18 13:40:28 +0530'
+  };
+}
