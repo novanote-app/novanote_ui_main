@@ -768,3 +768,12 @@ export function heading_parser_672(config: Record<string, unknown> = {}): { acti
     ts: '2025-04-18 09:35:02 +0530'
   };
 }
+
+// Step 681: feat(editor): patch code-highlight integration details (6)
+export function code_highlight_680(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 680,
+    ts: '2025-04-18 15:39:38 +0530'
+  };
+}
