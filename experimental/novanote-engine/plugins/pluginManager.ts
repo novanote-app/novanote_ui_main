@@ -750,3 +750,12 @@ export function latex_snippets_663(config: Record<string, unknown> = {}): { acti
     ts: '2025-04-11 20:07:20 +0530'
   };
 }
+
+// Step 672: chore(plugins): implement habit-streak integration details (5)
+export function habit_streak_671(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 671,
+    ts: '2025-04-18 09:26:59 +0530'
+  };
+}
