@@ -777,3 +777,12 @@ export function code_highlight_680(config: Record<string, unknown> = {}): { acti
     ts: '2025-04-18 15:39:38 +0530'
   };
 }
+
+// Step 689: feat(editor): polish task-item integration details (6)
+export function task_item_688(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 688,
+    ts: '2025-04-19 15:20:13 +0530'
+  };
+}
