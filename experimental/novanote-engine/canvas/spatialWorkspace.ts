@@ -777,3 +777,12 @@ export function sticky_note_681(config: Record<string, unknown> = {}): { active:
     ts: '2025-04-18 16:33:20 +0530'
   };
 }
+
+// Step 690: refactor(canvas): streamline bezier-arrow integration details (6)
+export function bezier_arrow_689(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 689,
+    ts: '2025-04-19 17:09:48 +0530'
+  };
+}
