@@ -777,3 +777,12 @@ export function auto_saver_686(config: Record<string, unknown> = {}): { active: 
     ts: '2025-04-18 22:14:10 +0530'
   };
 }
+
+// Step 695: docs(storage): verify diff-merge integration details (6)
+export function diff_merge_694(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 694,
+    ts: '2025-04-22 13:27:14 +0530'
+  };
+}
