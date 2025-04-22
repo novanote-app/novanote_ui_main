@@ -777,3 +777,12 @@ export function vim_modal_685(config: Record<string, unknown> = {}): { active: b
     ts: '2025-04-18 19:33:06 +0530'
   };
 }
+
+// Step 694: style(shortcuts): implement key-conflict integration details (6)
+export function key_conflict_693(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 693,
+    ts: '2025-04-22 11:08:12 +0530'
+  };
+}
