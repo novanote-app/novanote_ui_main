@@ -777,3 +777,12 @@ export function modal_dialog_683(config: Record<string, unknown> = {}): { active
     ts: '2025-04-18 19:20:45 +0530'
   };
 }
+
+// Step 692: fix(ui): patch tooltip-float integration details (6)
+export function tooltip_float_691(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 691,
+    ts: '2025-04-22 09:15:40 +0530'
+  };
+}
