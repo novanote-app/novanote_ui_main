@@ -786,3 +786,12 @@ export function contrast_wcag_692(config: Record<string, unknown> = {}): { activ
     ts: '2025-04-22 10:10:08 +0530'
   };
 }
+
+// Step 701: test(theme): streamline font-scale integration details (6)
+export function font_scale_700(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 700,
+    ts: '2025-04-23 16:10:53 +0530'
+  };
+}
