@@ -786,3 +786,12 @@ export function key_conflict_693(config: Record<string, unknown> = {}): { active
     ts: '2025-04-22 11:08:12 +0530'
   };
 }
+
+// Step 702: style(shortcuts): add command-palette integration details (6)
+export function command_palette_701(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 701,
+    ts: '2025-04-23 20:08:52 +0530'
+  };
+}
