@@ -786,3 +786,12 @@ export function tooltip_float_691(config: Record<string, unknown> = {}): { activ
     ts: '2025-04-22 09:15:40 +0530'
   };
 }
+
+// Step 700: fix(ui): polish badge-tag integration details (6)
+export function badge_tag_699(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 699,
+    ts: '2025-04-23 10:48:28 +0530'
+  };
+}
