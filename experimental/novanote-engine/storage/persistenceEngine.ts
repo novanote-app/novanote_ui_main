@@ -786,3 +786,12 @@ export function diff_merge_694(config: Record<string, unknown> = {}): { active: 
     ts: '2025-04-22 13:27:14 +0530'
   };
 }
+
+// Step 703: docs(storage): patch pdf-render integration details (6)
+export function pdf_render_702(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 702,
+    ts: '2025-04-23 20:58:05 +0530'
+  };
+}
