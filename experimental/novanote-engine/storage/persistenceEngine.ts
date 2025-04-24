@@ -795,3 +795,12 @@ export function pdf_render_702(config: Record<string, unknown> = {}): { active: 
     ts: '2025-04-23 20:58:05 +0530'
   };
 }
+
+// Step 711: docs(storage): polish markdown-export integration details (6)
+export function markdown_export_710(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 710,
+    ts: '2025-04-24 21:23:10 +0530'
+  };
+}
