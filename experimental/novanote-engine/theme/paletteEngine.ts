@@ -795,3 +795,12 @@ export function font_scale_700(config: Record<string, unknown> = {}): { active: 
     ts: '2025-04-23 16:10:53 +0530'
   };
 }
+
+// Step 709: test(theme): update css-injector integration details (6)
+export function css_injector_708(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 708,
+    ts: '2025-04-24 16:14:20 +0530'
+  };
+}
