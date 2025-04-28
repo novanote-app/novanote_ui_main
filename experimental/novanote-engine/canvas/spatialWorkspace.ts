@@ -804,3 +804,12 @@ export function minimap_radar_705(config: Record<string, unknown> = {}): { activ
     ts: '2025-04-24 12:33:23 +0530'
   };
 }
+
+// Step 714: refactor(canvas): patch grid-snap integration details (6)
+export function grid_snap_713(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 713,
+    ts: '2025-04-28 13:31:04 +0530'
+  };
+}
