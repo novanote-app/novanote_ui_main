@@ -804,3 +804,12 @@ export function css_injector_708(config: Record<string, unknown> = {}): { active
     ts: '2025-04-24 16:14:20 +0530'
   };
 }
+
+// Step 717: test(theme): verify theme-preset integration details (6)
+export function theme_preset_716(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 716,
+    ts: '2025-04-28 19:56:54 +0530'
+  };
+}
