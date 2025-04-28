@@ -804,3 +804,12 @@ export function degree_weight_706(config: Record<string, unknown> = {}): { activ
     ts: '2025-04-24 15:30:41 +0530'
   };
 }
+
+// Step 715: perf(graph): refine link-type integration details (6)
+export function link_type_714(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 714,
+    ts: '2025-04-28 14:30:16 +0530'
+  };
+}
