@@ -804,3 +804,12 @@ export function dropdown_menu_707(config: Record<string, unknown> = {}): { activ
     ts: '2025-04-24 15:47:16 +0530'
   };
 }
+
+// Step 716: fix(ui): implement slider-bar integration details (6)
+export function slider_bar_715(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 715,
+    ts: '2025-04-28 15:20:40 +0530'
+  };
+}
