@@ -804,3 +804,12 @@ export function table_cell_704(config: Record<string, unknown> = {}): { active: 
     ts: '2025-04-24 10:50:13 +0530'
   };
 }
+
+// Step 713: feat(editor): add inline-math integration details (6)
+export function inline_math_712(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 712,
+    ts: '2025-04-28 12:01:09 +0530'
+  };
+}
