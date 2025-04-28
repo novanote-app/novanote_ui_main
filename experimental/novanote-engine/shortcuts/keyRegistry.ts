@@ -804,3 +804,12 @@ export function platform_map_709(config: Record<string, unknown> = {}): { active
     ts: '2025-04-24 17:11:13 +0530'
   };
 }
+
+// Step 718: style(shortcuts): enhance custom-keymap integration details (6)
+export function custom_keymap_717(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 717,
+    ts: '2025-04-28 20:16:14 +0530'
+  };
+}
