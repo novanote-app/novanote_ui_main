@@ -813,3 +813,12 @@ export function word_counter_719(config: Record<string, unknown> = {}): { active
     ts: '2025-04-29 11:28:22 +0530'
   };
 }
+
+// Step 728: chore(plugins): verify flashcard-review integration details (6)
+export function flashcard_review_727(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 727,
+    ts: '2025-04-29 16:59:43 +0530'
+  };
+}
