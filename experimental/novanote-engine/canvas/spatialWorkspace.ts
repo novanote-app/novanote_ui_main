@@ -813,3 +813,12 @@ export function grid_snap_713(config: Record<string, unknown> = {}): { active: b
     ts: '2025-04-28 13:31:04 +0530'
   };
 }
+
+// Step 722: refactor(canvas): polish lasso-select integration details (6)
+export function lasso_select_721(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 721,
+    ts: '2025-04-29 13:09:09 +0530'
+  };
+}
