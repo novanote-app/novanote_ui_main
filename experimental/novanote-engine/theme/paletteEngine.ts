@@ -813,3 +813,12 @@ export function theme_preset_716(config: Record<string, unknown> = {}): { active
     ts: '2025-04-28 19:56:54 +0530'
   };
 }
+
+// Step 725: test(theme): patch syntax-theme integration details (6)
+export function syntax_theme_724(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 724,
+    ts: '2025-04-29 13:54:17 +0530'
+  };
+}
