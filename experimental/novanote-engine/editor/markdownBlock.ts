@@ -813,3 +813,12 @@ export function inline_math_712(config: Record<string, unknown> = {}): { active:
     ts: '2025-04-28 12:01:09 +0530'
   };
 }
+
+// Step 721: feat(editor): optimize slash-palette integration details (6)
+export function slash_palette_720(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 720,
+    ts: '2025-04-29 11:30:56 +0530'
+  };
+}
