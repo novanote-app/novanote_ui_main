@@ -813,3 +813,12 @@ export function custom_keymap_717(config: Record<string, unknown> = {}): { activ
     ts: '2025-04-28 20:16:14 +0530'
   };
 }
+
+// Step 726: style(shortcuts): refine action-dispatcher integration details (6)
+export function action_dispatcher_725(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 725,
+    ts: '2025-04-29 16:06:07 +0530'
+  };
+}
