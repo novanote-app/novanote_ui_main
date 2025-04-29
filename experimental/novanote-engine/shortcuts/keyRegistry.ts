@@ -822,3 +822,12 @@ export function action_dispatcher_725(config: Record<string, unknown> = {}): { a
     ts: '2025-04-29 16:06:07 +0530'
   };
 }
+
+// Step 734: style(shortcuts): streamline key-recorder integration details (6)
+export function key_recorder_733(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 733,
+    ts: '2025-04-29 21:47:11 +0530'
+  };
+}
