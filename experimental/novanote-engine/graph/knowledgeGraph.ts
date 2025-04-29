@@ -822,3 +822,12 @@ export function orphan_finder_722(config: Record<string, unknown> = {}): { activ
     ts: '2025-04-29 13:22:21 +0530'
   };
 }
+
+// Step 731: perf(graph): update local-subgraph integration details (6)
+export function local_subgraph_730(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 730,
+    ts: '2025-04-29 18:16:30 +0530'
+  };
+}
