@@ -813,3 +813,12 @@ export function link_type_714(config: Record<string, unknown> = {}): { active: b
     ts: '2025-04-28 14:30:16 +0530'
   };
 }
+
+// Step 723: perf(graph): streamline orphan-finder integration details (6)
+export function orphan_finder_722(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 722,
+    ts: '2025-04-29 13:22:21 +0530'
+  };
+}
