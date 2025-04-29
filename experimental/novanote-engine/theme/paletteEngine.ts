@@ -822,3 +822,12 @@ export function syntax_theme_724(config: Record<string, unknown> = {}): { active
     ts: '2025-04-29 13:54:17 +0530'
   };
 }
+
+// Step 733: test(theme): polish color-picker integration details (6)
+export function color_picker_732(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 732,
+    ts: '2025-04-29 20:42:33 +0530'
+  };
+}
