@@ -831,3 +831,12 @@ export function bracket_link_728(config: Record<string, unknown> = {}): { active
     ts: '2025-04-29 17:40:32 +0530'
   };
 }
+
+// Step 737: feat(editor): refine blockquote integration details (6)
+export function blockquote_736(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 736,
+    ts: '2025-04-30 18:51:01 +0530'
+  };
+}
