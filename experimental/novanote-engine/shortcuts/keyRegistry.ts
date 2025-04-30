@@ -831,3 +831,12 @@ export function key_recorder_733(config: Record<string, unknown> = {}): { active
     ts: '2025-04-29 21:47:11 +0530'
   };
 }
+
+// Step 742: style(shortcuts): update shortcut-cheatsheet integration details (6)
+export function shortcut_cheatsheet_741(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 741,
+    ts: '2025-04-30 22:43:21 +0530'
+  };
+}
