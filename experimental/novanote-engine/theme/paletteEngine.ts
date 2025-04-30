@@ -831,3 +831,12 @@ export function color_picker_732(config: Record<string, unknown> = {}): { active
     ts: '2025-04-29 20:42:33 +0530'
   };
 }
+
+// Step 741: test(theme): stabilize radius-tokens integration details (6)
+export function radius_tokens_740(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 740,
+    ts: '2025-04-30 22:36:51 +0530'
+  };
+}
