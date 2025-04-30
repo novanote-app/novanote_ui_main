@@ -831,3 +831,12 @@ export function local_subgraph_730(config: Record<string, unknown> = {}): { acti
     ts: '2025-04-29 18:16:30 +0530'
   };
 }
+
+// Step 739: perf(graph): verify graph-export integration details (6)
+export function graph_export_738(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 738,
+    ts: '2025-04-30 20:34:59 +0530'
+  };
+}
