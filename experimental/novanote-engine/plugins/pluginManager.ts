@@ -822,3 +822,12 @@ export function flashcard_review_727(config: Record<string, unknown> = {}): { ac
     ts: '2025-04-29 16:59:43 +0530'
   };
 }
+
+// Step 736: chore(plugins): patch git-sync-tool integration details (6)
+export function git_sync_tool_735(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 735,
+    ts: '2025-04-30 15:36:23 +0530'
+  };
+}
