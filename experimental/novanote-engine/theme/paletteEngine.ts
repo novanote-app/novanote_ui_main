@@ -849,3 +849,12 @@ export function motion_tokens_748(config: Record<string, unknown> = {}): { activ
     ts: '2025-05-01 15:36:22 +0530'
   };
 }
+
+// Step 757: test(theme): add glass-morphism integration details (6)
+export function glass_morphism_756(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 756,
+    ts: '2025-05-01 21:50:37 +0530'
+  };
+}
