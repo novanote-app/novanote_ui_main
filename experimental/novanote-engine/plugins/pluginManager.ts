@@ -831,3 +831,12 @@ export function git_sync_tool_735(config: Record<string, unknown> = {}): { activ
     ts: '2025-04-30 15:36:23 +0530'
   };
 }
+
+// Step 744: chore(plugins): polish rss-reader integration details (6)
+export function rss_reader_743(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 743,
+    ts: '2025-05-01 11:19:17 +0530'
+  };
+}
