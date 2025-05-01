@@ -840,3 +840,12 @@ export function rss_reader_743(config: Record<string, unknown> = {}): { active: 
     ts: '2025-05-01 11:19:17 +0530'
   };
 }
+
+// Step 752: chore(plugins): stabilize diagram-mermaid integration details (6)
+export function diagram_mermaid_751(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 751,
+    ts: '2025-05-01 16:52:12 +0530'
+  };
+}
