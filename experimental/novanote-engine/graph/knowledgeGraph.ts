@@ -849,3 +849,12 @@ export function node_tooltip_746(config: Record<string, unknown> = {}): { active
     ts: '2025-05-01 12:43:50 +0530'
   };
 }
+
+// Step 755: perf(graph): polish shortest-path integration details (6)
+export function shortest_path_754(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 754,
+    ts: '2025-05-01 21:16:13 +0530'
+  };
+}
