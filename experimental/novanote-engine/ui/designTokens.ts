@@ -849,3 +849,12 @@ export function popover_card_747(config: Record<string, unknown> = {}): { active
     ts: '2025-05-01 14:41:29 +0530'
   };
 }
+
+// Step 756: fix(ui): streamline avatar-stack integration details (6)
+export function avatar_stack_755(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 755,
+    ts: '2025-05-01 21:40:25 +0530'
+  };
+}
