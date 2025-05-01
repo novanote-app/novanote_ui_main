@@ -849,3 +849,12 @@ export function divider_hr_744(config: Record<string, unknown> = {}): { active: 
     ts: '2025-05-01 11:43:02 +0530'
   };
 }
+
+// Step 753: feat(editor): update footnote-def integration details (6)
+export function footnote_def_752(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 752,
+    ts: '2025-05-01 18:49:38 +0530'
+  };
+}
