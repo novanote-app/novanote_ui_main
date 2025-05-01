@@ -840,3 +840,12 @@ export function shortcut_cheatsheet_741(config: Record<string, unknown> = {}): {
     ts: '2025-04-30 22:43:21 +0530'
   };
 }
+
+// Step 750: style(shortcuts): verify leader-key integration details (6)
+export function leader_key_749(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 749,
+    ts: '2025-05-01 16:23:46 +0530'
+  };
+}
