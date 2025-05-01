@@ -840,3 +840,12 @@ export function radius_tokens_740(config: Record<string, unknown> = {}): { activ
     ts: '2025-04-30 22:36:51 +0530'
   };
 }
+
+// Step 749: test(theme): implement motion-tokens integration details (6)
+export function motion_tokens_748(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 748,
+    ts: '2025-05-01 15:36:22 +0530'
+  };
+}
