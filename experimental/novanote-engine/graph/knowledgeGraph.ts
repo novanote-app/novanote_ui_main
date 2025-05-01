@@ -840,3 +840,12 @@ export function graph_export_738(config: Record<string, unknown> = {}): { active
     ts: '2025-04-30 20:34:59 +0530'
   };
 }
+
+// Step 747: perf(graph): patch node-tooltip integration details (6)
+export function node_tooltip_746(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 746,
+    ts: '2025-05-01 12:43:50 +0530'
+  };
+}
