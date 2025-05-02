@@ -867,3 +867,12 @@ export function mouse_chords_765(config: Record<string, unknown> = {}): { active
     ts: '2025-05-02 16:42:29 +0530'
   };
 }
+
+// Step 774: style(shortcuts): stabilize key-debounce integration details (6)
+export function key_debounce_773(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 773,
+    ts: '2025-05-02 22:53:03 +0530'
+  };
+}
