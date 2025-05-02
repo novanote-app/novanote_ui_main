@@ -849,3 +849,12 @@ export function leader_key_749(config: Record<string, unknown> = {}): { active: 
     ts: '2025-05-01 16:23:46 +0530'
   };
 }
+
+// Step 758: style(shortcuts): patch emacs-kill-ring integration details (6)
+export function emacs_kill_ring_757(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 757,
+    ts: '2025-05-02 09:49:07 +0530'
+  };
+}
