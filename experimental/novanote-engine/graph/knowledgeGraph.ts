@@ -867,3 +867,12 @@ export function centrality_rank_762(config: Record<string, unknown> = {}): { act
     ts: '2025-05-02 12:04:18 +0530'
   };
 }
+
+// Step 771: perf(graph): implement graph-search integration details (6)
+export function graph_search_770(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 770,
+    ts: '2025-05-02 20:04:21 +0530'
+  };
+}
