@@ -867,3 +867,12 @@ export function foldable_section_760(config: Record<string, unknown> = {}): { ac
     ts: '2025-05-02 10:48:25 +0530'
   };
 }
+
+// Step 769: feat(editor): patch rich-embed integration details (6)
+export function rich_embed_768(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 768,
+    ts: '2025-05-02 17:06:38 +0530'
+  };
+}
