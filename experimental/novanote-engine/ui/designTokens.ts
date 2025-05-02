@@ -858,3 +858,12 @@ export function avatar_stack_755(config: Record<string, unknown> = {}): { active
     ts: '2025-05-01 21:40:25 +0530'
   };
 }
+
+// Step 764: fix(ui): update skeleton-loader integration details (6)
+export function skeleton_loader_763(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 763,
+    ts: '2025-05-02 14:32:01 +0530'
+  };
+}
