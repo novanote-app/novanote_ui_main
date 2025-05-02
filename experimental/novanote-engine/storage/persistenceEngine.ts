@@ -858,3 +858,12 @@ export function version_history_758(config: Record<string, unknown> = {}): { act
     ts: '2025-05-02 10:40:13 +0530'
   };
 }
+
+// Step 767: docs(storage): streamline sqlite-wasm integration details (6)
+export function sqlite_wasm_766(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 766,
+    ts: '2025-05-02 16:53:01 +0530'
+  };
+}
