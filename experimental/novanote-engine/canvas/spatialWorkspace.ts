@@ -858,3 +858,12 @@ export function card_grouping_753(config: Record<string, unknown> = {}): { activ
     ts: '2025-05-01 19:16:01 +0530'
   };
 }
+
+// Step 762: refactor(canvas): enhance alignment-guides integration details (6)
+export function alignment_guides_761(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 761,
+    ts: '2025-05-02 11:10:39 +0530'
+  };
+}
