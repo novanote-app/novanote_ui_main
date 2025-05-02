@@ -867,3 +867,12 @@ export function sqlite_wasm_766(config: Record<string, unknown> = {}): { active:
     ts: '2025-05-02 16:53:01 +0530'
   };
 }
+
+// Step 775: docs(storage): update delta-sync integration details (6)
+export function delta_sync_774(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 774,
+    ts: '2025-05-02 23:02:32 +0530'
+  };
+}
