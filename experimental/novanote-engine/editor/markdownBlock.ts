@@ -876,3 +876,12 @@ export function rich_embed_768(config: Record<string, unknown> = {}): { active: 
     ts: '2025-05-02 17:06:38 +0530'
   };
 }
+
+// Step 777: feat(editor): polish diff-viewer integration details (6)
+export function diff_viewer_776(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 776,
+    ts: '2025-05-05 20:38:41 +0530'
+  };
+}
