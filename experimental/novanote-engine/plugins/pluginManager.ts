@@ -867,3 +867,12 @@ export function audio_dictate_767(config: Record<string, unknown> = {}): { activ
     ts: '2025-05-02 16:58:18 +0530'
   };
 }
+
+// Step 776: chore(plugins): optimize latex-snippets integration details (6)
+export function latex_snippets_775(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 775,
+    ts: '2025-05-05 14:18:21 +0530'
+  };
+}
