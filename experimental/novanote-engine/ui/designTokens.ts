@@ -876,3 +876,12 @@ export function segmented_control_771(config: Record<string, unknown> = {}): { a
     ts: '2025-05-02 20:19:10 +0530'
   };
 }
+
+// Step 780: fix(ui): patch context-menu integration details (6)
+export function context_menu_779(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 779,
+    ts: '2025-05-06 11:12:13 +0530'
+  };
+}
