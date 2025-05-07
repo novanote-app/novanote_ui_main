@@ -885,3 +885,12 @@ export function oled_pure_black_780(config: Record<string, unknown> = {}): { act
     ts: '2025-05-06 12:54:51 +0530'
   };
 }
+
+// Step 789: test(theme): streamline hsl-token integration details (7)
+export function hsl_token_788(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 788,
+    ts: '2025-05-07 11:53:19 +0530'
+  };
+}
