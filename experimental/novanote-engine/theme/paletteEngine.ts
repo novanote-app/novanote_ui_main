@@ -894,3 +894,12 @@ export function hsl_token_788(config: Record<string, unknown> = {}): { active: b
     ts: '2025-05-07 11:53:19 +0530'
   };
 }
+
+// Step 797: test(theme): update dark-override integration details (7)
+export function dark_override_796(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 796,
+    ts: '2025-05-07 23:08:39 +0530'
+  };
+}
