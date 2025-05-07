@@ -885,3 +885,12 @@ export function context_menu_779(config: Record<string, unknown> = {}): { active
     ts: '2025-05-06 11:12:13 +0530'
   };
 }
+
+// Step 788: fix(ui): polish button-core integration details (7)
+export function button_core_787(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 787,
+    ts: '2025-05-07 11:18:21 +0530'
+  };
+}
