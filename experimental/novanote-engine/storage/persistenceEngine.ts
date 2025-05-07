@@ -885,3 +885,12 @@ export function cache_lru_782(config: Record<string, unknown> = {}): { active: b
     ts: '2025-05-06 16:37:10 +0530'
   };
 }
+
+// Step 791: docs(storage): patch indexed-db integration details (7)
+export function indexed_db_790(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 790,
+    ts: '2025-05-07 13:23:56 +0530'
+  };
+}
