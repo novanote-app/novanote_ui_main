@@ -894,3 +894,12 @@ export function camera_matrix_785(config: Record<string, unknown> = {}): { activ
     ts: '2025-05-07 09:32:39 +0530'
   };
 }
+
+// Step 794: refactor(canvas): verify sticky-note integration details (7)
+export function sticky_note_793(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 793,
+    ts: '2025-05-07 18:06:27 +0530'
+  };
+}
