@@ -894,3 +894,12 @@ export function button_core_787(config: Record<string, unknown> = {}): { active:
     ts: '2025-05-07 11:18:21 +0530'
   };
 }
+
+// Step 796: fix(ui): stabilize modal-dialog integration details (7)
+export function modal_dialog_795(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 795,
+    ts: '2025-05-07 22:26:47 +0530'
+  };
+}
