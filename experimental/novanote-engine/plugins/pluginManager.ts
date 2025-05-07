@@ -885,3 +885,12 @@ export function habit_streak_783(config: Record<string, unknown> = {}): { active
     ts: '2025-05-06 18:59:53 +0530'
   };
 }
+
+// Step 792: chore(plugins): refine sandbox-host integration details (7)
+export function sandbox_host_791(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 791,
+    ts: '2025-05-07 16:03:48 +0530'
+  };
+}
