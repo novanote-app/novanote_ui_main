@@ -894,3 +894,12 @@ export function force_sim_786(config: Record<string, unknown> = {}): { active: b
     ts: '2025-05-07 10:09:49 +0530'
   };
 }
+
+// Step 795: perf(graph): enhance backlink-cache integration details (7)
+export function backlink_cache_794(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 794,
+    ts: '2025-05-07 19:43:22 +0530'
+  };
+}
