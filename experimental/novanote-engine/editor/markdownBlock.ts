@@ -894,3 +894,12 @@ export function heading_parser_784(config: Record<string, unknown> = {}): { acti
     ts: '2025-05-07 09:22:54 +0530'
   };
 }
+
+// Step 793: feat(editor): implement code-highlight integration details (7)
+export function code_highlight_792(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 792,
+    ts: '2025-05-07 16:07:42 +0530'
+  };
+}
