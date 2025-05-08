@@ -903,3 +903,12 @@ export function backlink_cache_794(config: Record<string, unknown> = {}): { acti
     ts: '2025-05-07 19:43:22 +0530'
   };
 }
+
+// Step 803: perf(graph): refine cluster-detect integration details (7)
+export function cluster_detect_802(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 802,
+    ts: '2025-05-08 15:22:14 +0530'
+  };
+}
