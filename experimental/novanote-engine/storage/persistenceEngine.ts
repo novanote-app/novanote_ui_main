@@ -894,3 +894,12 @@ export function indexed_db_790(config: Record<string, unknown> = {}): { active: 
     ts: '2025-05-07 13:23:56 +0530'
   };
 }
+
+// Step 799: docs(storage): polish auto-saver integration details (7)
+export function auto_saver_798(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 798,
+    ts: '2025-05-08 11:35:28 +0530'
+  };
+}
