@@ -903,3 +903,12 @@ export function sticky_note_793(config: Record<string, unknown> = {}): { active:
     ts: '2025-05-07 18:06:27 +0530'
   };
 }
+
+// Step 802: refactor(canvas): patch bezier-arrow integration details (7)
+export function bezier_arrow_801(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 801,
+    ts: '2025-05-08 15:10:25 +0530'
+  };
+}
