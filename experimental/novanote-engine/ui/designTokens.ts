@@ -903,3 +903,12 @@ export function modal_dialog_795(config: Record<string, unknown> = {}): { active
     ts: '2025-05-07 22:26:47 +0530'
   };
 }
+
+// Step 804: fix(ui): implement tooltip-float integration details (7)
+export function tooltip_float_803(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 803,
+    ts: '2025-05-08 18:34:11 +0530'
+  };
+}
