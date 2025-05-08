@@ -903,3 +903,12 @@ export function code_highlight_792(config: Record<string, unknown> = {}): { acti
     ts: '2025-05-07 16:07:42 +0530'
   };
 }
+
+// Step 801: feat(editor): add task-item integration details (7)
+export function task_item_800(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 800,
+    ts: '2025-05-08 14:55:46 +0530'
+  };
+}
