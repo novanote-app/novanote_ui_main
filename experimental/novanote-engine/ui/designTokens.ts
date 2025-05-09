@@ -912,3 +912,12 @@ export function tooltip_float_803(config: Record<string, unknown> = {}): { activ
     ts: '2025-05-08 18:34:11 +0530'
   };
 }
+
+// Step 812: fix(ui): add badge-tag integration details (7)
+export function badge_tag_811(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 811,
+    ts: '2025-05-09 21:01:29 +0530'
+  };
+}
