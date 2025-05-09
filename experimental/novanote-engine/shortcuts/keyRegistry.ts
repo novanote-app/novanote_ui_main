@@ -903,3 +903,12 @@ export function vim_modal_797(config: Record<string, unknown> = {}): { active: b
     ts: '2025-05-07 23:13:07 +0530'
   };
 }
+
+// Step 806: style(shortcuts): enhance key-conflict integration details (7)
+export function key_conflict_805(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 805,
+    ts: '2025-05-09 09:53:15 +0530'
+  };
+}
