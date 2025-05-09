@@ -912,3 +912,12 @@ export function cluster_detect_802(config: Record<string, unknown> = {}): { acti
     ts: '2025-05-08 15:22:14 +0530'
   };
 }
+
+// Step 811: perf(graph): streamline node-filter integration details (7)
+export function node_filter_810(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 810,
+    ts: '2025-05-09 20:36:21 +0530'
+  };
+}
