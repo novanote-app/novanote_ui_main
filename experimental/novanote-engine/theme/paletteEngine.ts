@@ -912,3 +912,12 @@ export function contrast_wcag_804(config: Record<string, unknown> = {}): { activ
     ts: '2025-05-09 09:17:17 +0530'
   };
 }
+
+// Step 813: test(theme): patch font-scale integration details (7)
+export function font_scale_812(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 812,
+    ts: '2025-05-09 22:38:05 +0530'
+  };
+}
