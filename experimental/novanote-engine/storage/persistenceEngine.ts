@@ -903,3 +903,12 @@ export function auto_saver_798(config: Record<string, unknown> = {}): { active: 
     ts: '2025-05-08 11:35:28 +0530'
   };
 }
+
+// Step 807: docs(storage): stabilize diff-merge integration details (7)
+export function diff_merge_806(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 806,
+    ts: '2025-05-09 13:44:34 +0530'
+  };
+}
