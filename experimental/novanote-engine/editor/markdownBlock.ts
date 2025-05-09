@@ -912,3 +912,12 @@ export function task_item_800(config: Record<string, unknown> = {}): { active: b
     ts: '2025-05-08 14:55:46 +0530'
   };
 }
+
+// Step 809: feat(editor): optimize callout-box integration details (7)
+export function callout_box_808(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 808,
+    ts: '2025-05-09 17:50:18 +0530'
+  };
+}
