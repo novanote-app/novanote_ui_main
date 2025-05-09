@@ -912,3 +912,12 @@ export function bezier_arrow_801(config: Record<string, unknown> = {}): { active
     ts: '2025-05-08 15:10:25 +0530'
   };
 }
+
+// Step 810: refactor(canvas): polish spatial-hash integration details (7)
+export function spatial_hash_809(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 809,
+    ts: '2025-05-09 19:23:30 +0530'
+  };
+}
