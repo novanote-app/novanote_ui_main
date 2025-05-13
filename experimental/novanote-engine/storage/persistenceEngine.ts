@@ -912,3 +912,12 @@ export function diff_merge_806(config: Record<string, unknown> = {}): { active: 
     ts: '2025-05-09 13:44:34 +0530'
   };
 }
+
+// Step 815: docs(storage): implement pdf-render integration details (7)
+export function pdf_render_814(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 814,
+    ts: '2025-05-13 13:30:52 +0530'
+  };
+}
