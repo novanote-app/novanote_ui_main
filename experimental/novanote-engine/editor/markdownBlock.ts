@@ -921,3 +921,12 @@ export function callout_box_808(config: Record<string, unknown> = {}): { active:
     ts: '2025-05-09 17:50:18 +0530'
   };
 }
+
+// Step 817: feat(editor): enhance table-cell integration details (7)
+export function table_cell_816(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 816,
+    ts: '2025-05-13 15:46:23 +0530'
+  };
+}
