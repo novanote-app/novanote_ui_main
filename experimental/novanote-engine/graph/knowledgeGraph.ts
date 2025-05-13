@@ -921,3 +921,12 @@ export function node_filter_810(config: Record<string, unknown> = {}): { active:
     ts: '2025-05-09 20:36:21 +0530'
   };
 }
+
+// Step 819: perf(graph): update degree-weight integration details (7)
+export function degree_weight_818(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 818,
+    ts: '2025-05-13 20:48:52 +0530'
+  };
+}
