@@ -912,3 +912,12 @@ export function key_conflict_805(config: Record<string, unknown> = {}): { active
     ts: '2025-05-09 09:53:15 +0530'
   };
 }
+
+// Step 814: style(shortcuts): refine command-palette integration details (7)
+export function command_palette_813(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 813,
+    ts: '2025-05-13 09:57:24 +0530'
+  };
+}
