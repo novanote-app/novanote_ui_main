@@ -921,3 +921,12 @@ export function pdf_render_814(config: Record<string, unknown> = {}): { active: 
     ts: '2025-05-13 13:30:52 +0530'
   };
 }
+
+// Step 823: docs(storage): add markdown-export integration details (7)
+export function markdown_export_822(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 822,
+    ts: '2025-05-14 21:36:46 +0530'
+  };
+}
