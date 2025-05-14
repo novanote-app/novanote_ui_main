@@ -921,3 +921,12 @@ export function font_scale_812(config: Record<string, unknown> = {}): { active: 
     ts: '2025-05-09 22:38:05 +0530'
   };
 }
+
+// Step 821: test(theme): polish css-injector integration details (7)
+export function css_injector_820(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 820,
+    ts: '2025-05-14 16:12:01 +0530'
+  };
+}
