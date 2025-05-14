@@ -921,3 +921,12 @@ export function command_palette_813(config: Record<string, unknown> = {}): { act
     ts: '2025-05-13 09:57:24 +0530'
   };
 }
+
+// Step 822: style(shortcuts): streamline platform-map integration details (7)
+export function platform_map_821(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 821,
+    ts: '2025-05-14 18:37:08 +0530'
+  };
+}
