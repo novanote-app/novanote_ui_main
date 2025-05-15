@@ -948,3 +948,12 @@ export function orphan_finder_834(config: Record<string, unknown> = {}): { activ
     ts: '2025-05-15 17:27:29 +0530'
   };
 }
+
+// Step 843: perf(graph): polish local-subgraph integration details (7)
+export function local_subgraph_842(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 842,
+    ts: '2025-05-15 23:09:13 +0530'
+  };
+}
