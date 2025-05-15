@@ -930,3 +930,12 @@ export function css_injector_820(config: Record<string, unknown> = {}): { active
     ts: '2025-05-14 16:12:01 +0530'
   };
 }
+
+// Step 829: test(theme): stabilize theme-preset integration details (7)
+export function theme_preset_828(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 828,
+    ts: '2025-05-15 11:44:11 +0530'
+  };
+}
