@@ -921,3 +921,12 @@ export function calendar_log_815(config: Record<string, unknown> = {}): { active
     ts: '2025-05-13 14:44:59 +0530'
   };
 }
+
+// Step 824: chore(plugins): patch pomodoro-timer integration details (7)
+export function pomodoro_timer_823(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 823,
+    ts: '2025-05-15 09:29:50 +0530'
+  };
+}
