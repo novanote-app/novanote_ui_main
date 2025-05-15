@@ -948,3 +948,12 @@ export function lasso_select_833(config: Record<string, unknown> = {}): { active
     ts: '2025-05-15 16:27:41 +0530'
   };
 }
+
+// Step 842: refactor(canvas): optimize layer-stack integration details (7)
+export function layer_stack_841(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 841,
+    ts: '2025-05-15 22:56:15 +0530'
+  };
+}
