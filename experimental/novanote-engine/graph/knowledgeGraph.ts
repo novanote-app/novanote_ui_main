@@ -939,3 +939,12 @@ export function link_type_826(config: Record<string, unknown> = {}): { active: b
     ts: '2025-05-15 10:39:22 +0530'
   };
 }
+
+// Step 835: perf(graph): patch orphan-finder integration details (7)
+export function orphan_finder_834(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 834,
+    ts: '2025-05-15 17:27:29 +0530'
+  };
+}
