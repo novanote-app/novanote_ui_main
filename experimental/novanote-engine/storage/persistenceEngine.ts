@@ -939,3 +939,12 @@ export function zip_packager_830(config: Record<string, unknown> = {}): { active
     ts: '2025-05-15 15:44:13 +0530'
   };
 }
+
+// Step 839: docs(storage): enhance backup-snapshot integration details (7)
+export function backup_snapshot_838(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 838,
+    ts: '2025-05-15 19:56:00 +0530'
+  };
+}
