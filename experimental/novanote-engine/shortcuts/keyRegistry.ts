@@ -930,3 +930,12 @@ export function platform_map_821(config: Record<string, unknown> = {}): { active
     ts: '2025-05-14 18:37:08 +0530'
   };
 }
+
+// Step 830: style(shortcuts): update custom-keymap integration details (7)
+export function custom_keymap_829(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 829,
+    ts: '2025-05-15 13:34:37 +0530'
+  };
+}
