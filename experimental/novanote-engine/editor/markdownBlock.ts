@@ -930,3 +930,12 @@ export function table_cell_816(config: Record<string, unknown> = {}): { active: 
     ts: '2025-05-13 15:46:23 +0530'
   };
 }
+
+// Step 825: feat(editor): refine inline-math integration details (7)
+export function inline_math_824(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 824,
+    ts: '2025-05-15 10:06:51 +0530'
+  };
+}
