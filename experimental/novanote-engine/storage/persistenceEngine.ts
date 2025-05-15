@@ -930,3 +930,12 @@ export function markdown_export_822(config: Record<string, unknown> = {}): { act
     ts: '2025-05-14 21:36:46 +0530'
   };
 }
+
+// Step 831: docs(storage): optimize zip-packager integration details (7)
+export function zip_packager_830(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 830,
+    ts: '2025-05-15 15:44:13 +0530'
+  };
+}
