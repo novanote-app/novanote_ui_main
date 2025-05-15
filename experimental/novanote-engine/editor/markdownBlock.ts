@@ -939,3 +939,12 @@ export function inline_math_824(config: Record<string, unknown> = {}): { active:
     ts: '2025-05-15 10:06:51 +0530'
   };
 }
+
+// Step 833: feat(editor): streamline slash-palette integration details (7)
+export function slash_palette_832(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 832,
+    ts: '2025-05-15 16:23:44 +0530'
+  };
+}
