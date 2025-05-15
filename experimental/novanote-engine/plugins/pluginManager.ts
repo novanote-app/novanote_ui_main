@@ -939,3 +939,12 @@ export function word_counter_831(config: Record<string, unknown> = {}): { active
     ts: '2025-05-15 16:22:56 +0530'
   };
 }
+
+// Step 840: chore(plugins): stabilize flashcard-review integration details (7)
+export function flashcard_review_839(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 839,
+    ts: '2025-05-15 20:13:38 +0530'
+  };
+}
