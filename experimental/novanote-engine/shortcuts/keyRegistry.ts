@@ -939,3 +939,12 @@ export function custom_keymap_829(config: Record<string, unknown> = {}): { activ
     ts: '2025-05-15 13:34:37 +0530'
   };
 }
+
+// Step 838: style(shortcuts): verify action-dispatcher integration details (7)
+export function action_dispatcher_837(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 837,
+    ts: '2025-05-15 18:45:19 +0530'
+  };
+}
