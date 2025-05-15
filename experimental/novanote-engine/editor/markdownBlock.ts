@@ -948,3 +948,12 @@ export function slash_palette_832(config: Record<string, unknown> = {}): { activ
     ts: '2025-05-15 16:23:44 +0530'
   };
 }
+
+// Step 841: feat(editor): update bracket-link integration details (7)
+export function bracket_link_840(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 840,
+    ts: '2025-05-15 20:59:07 +0530'
+  };
+}
