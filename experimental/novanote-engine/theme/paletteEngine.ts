@@ -939,3 +939,12 @@ export function theme_preset_828(config: Record<string, unknown> = {}): { active
     ts: '2025-05-15 11:44:11 +0530'
   };
 }
+
+// Step 837: test(theme): implement syntax-theme integration details (7)
+export function syntax_theme_836(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 836,
+    ts: '2025-05-15 18:06:25 +0530'
+  };
+}
