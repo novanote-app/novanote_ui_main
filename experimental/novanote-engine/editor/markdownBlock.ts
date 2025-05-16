@@ -957,3 +957,12 @@ export function bracket_link_840(config: Record<string, unknown> = {}): { active
     ts: '2025-05-15 20:59:07 +0530'
   };
 }
+
+// Step 849: feat(editor): verify blockquote integration details (7)
+export function blockquote_848(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 848,
+    ts: '2025-05-16 11:12:12 +0530'
+  };
+}
