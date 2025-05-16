@@ -957,3 +957,12 @@ export function local_fallback_846(config: Record<string, unknown> = {}): { acti
     ts: '2025-05-16 10:38:01 +0530'
   };
 }
+
+// Step 855: docs(storage): streamline crypto-vault integration details (7)
+export function crypto_vault_854(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 854,
+    ts: '2025-05-16 16:00:01 +0530'
+  };
+}
