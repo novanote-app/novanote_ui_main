@@ -948,3 +948,12 @@ export function syntax_theme_836(config: Record<string, unknown> = {}): { active
     ts: '2025-05-15 18:06:25 +0530'
   };
 }
+
+// Step 845: test(theme): add color-picker integration details (7)
+export function color_picker_844(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 844,
+    ts: '2025-05-16 10:21:52 +0530'
+  };
+}
