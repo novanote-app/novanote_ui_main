@@ -966,3 +966,12 @@ export function radius_tokens_852(config: Record<string, unknown> = {}): { activ
     ts: '2025-05-16 14:56:42 +0530'
   };
 }
+
+// Step 861: test(theme): enhance motion-tokens integration details (7)
+export function motion_tokens_860(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 860,
+    ts: '2025-05-16 20:46:07 +0530'
+  };
+}
