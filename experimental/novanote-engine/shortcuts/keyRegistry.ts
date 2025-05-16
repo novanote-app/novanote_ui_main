@@ -948,3 +948,12 @@ export function action_dispatcher_837(config: Record<string, unknown> = {}): { a
     ts: '2025-05-15 18:45:19 +0530'
   };
 }
+
+// Step 846: style(shortcuts): patch key-recorder integration details (7)
+export function key_recorder_845(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 845,
+    ts: '2025-05-16 10:29:18 +0530'
+  };
+}
