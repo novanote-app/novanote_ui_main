@@ -957,3 +957,12 @@ export function key_recorder_845(config: Record<string, unknown> = {}): { active
     ts: '2025-05-16 10:29:18 +0530'
   };
 }
+
+// Step 854: style(shortcuts): polish shortcut-cheatsheet integration details (7)
+export function shortcut_cheatsheet_853(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 853,
+    ts: '2025-05-16 15:14:14 +0530'
+  };
+}
