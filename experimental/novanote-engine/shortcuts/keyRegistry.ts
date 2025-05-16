@@ -966,3 +966,12 @@ export function shortcut_cheatsheet_853(config: Record<string, unknown> = {}): {
     ts: '2025-05-16 15:14:14 +0530'
   };
 }
+
+// Step 862: style(shortcuts): stabilize leader-key integration details (7)
+export function leader_key_861(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 861,
+    ts: '2025-05-16 20:52:27 +0530'
+  };
+}
