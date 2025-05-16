@@ -948,3 +948,12 @@ export function toggle_switch_835(config: Record<string, unknown> = {}): { activ
     ts: '2025-05-15 17:49:26 +0530'
   };
 }
+
+// Step 844: fix(ui): streamline tab-list integration details (7)
+export function tab_list_843(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 843,
+    ts: '2025-05-16 09:32:19 +0530'
+  };
+}
