@@ -957,3 +957,12 @@ export function local_subgraph_842(config: Record<string, unknown> = {}): { acti
     ts: '2025-05-15 23:09:13 +0530'
   };
 }
+
+// Step 851: perf(graph): stabilize graph-export integration details (7)
+export function graph_export_850(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 850,
+    ts: '2025-05-16 13:01:53 +0530'
+  };
+}
