@@ -966,3 +966,12 @@ export function crypto_vault_854(config: Record<string, unknown> = {}): { active
     ts: '2025-05-16 16:00:01 +0530'
   };
 }
+
+// Step 863: docs(storage): update storage-quota integration details (7)
+export function storage_quota_862(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 862,
+    ts: '2025-05-16 21:33:10 +0530'
+  };
+}
