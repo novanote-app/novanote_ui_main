@@ -975,3 +975,12 @@ export function divider_hr_856(config: Record<string, unknown> = {}): { active: 
     ts: '2025-05-16 18:00:38 +0530'
   };
 }
+
+// Step 865: feat(editor): polish footnote-def integration details (7)
+export function footnote_def_864(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 864,
+    ts: '2025-05-20 09:50:08 +0530'
+  };
+}
