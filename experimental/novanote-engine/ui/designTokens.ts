@@ -975,3 +975,12 @@ export function popover_card_859(config: Record<string, unknown> = {}): { active
     ts: '2025-05-16 20:34:21 +0530'
   };
 }
+
+// Step 868: fix(ui): patch avatar-stack integration details (7)
+export function avatar_stack_867(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 867,
+    ts: '2025-05-20 16:44:41 +0530'
+  };
+}
