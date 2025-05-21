@@ -984,3 +984,12 @@ export function avatar_stack_867(config: Record<string, unknown> = {}): { active
     ts: '2025-05-20 16:44:41 +0530'
   };
 }
+
+// Step 876: fix(ui): polish skeleton-loader integration details (7)
+export function skeleton_loader_875(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 875,
+    ts: '2025-05-21 18:10:44 +0530'
+  };
+}
