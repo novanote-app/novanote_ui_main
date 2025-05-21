@@ -984,3 +984,12 @@ export function emacs_kill_ring_869(config: Record<string, unknown> = {}): { act
     ts: '2025-05-20 21:49:11 +0530'
   };
 }
+
+// Step 878: style(shortcuts): add mouse-chords integration details (7)
+export function mouse_chords_877(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 877,
+    ts: '2025-05-21 18:29:04 +0530'
+  };
+}
