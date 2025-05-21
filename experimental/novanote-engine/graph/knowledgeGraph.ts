@@ -984,3 +984,12 @@ export function shortest_path_866(config: Record<string, unknown> = {}): { activ
     ts: '2025-05-20 14:31:27 +0530'
   };
 }
+
+// Step 875: perf(graph): optimize centrality-rank integration details (7)
+export function centrality_rank_874(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 874,
+    ts: '2025-05-21 16:48:53 +0530'
+  };
+}
