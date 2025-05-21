@@ -975,3 +975,12 @@ export function storage_quota_862(config: Record<string, unknown> = {}): { activ
     ts: '2025-05-16 21:33:10 +0530'
   };
 }
+
+// Step 871: docs(storage): verify version-history integration details (7)
+export function version_history_870(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 870,
+    ts: '2025-05-21 09:52:23 +0530'
+  };
+}
