@@ -1002,3 +1002,12 @@ export function rich_embed_880(config: Record<string, unknown> = {}): { active: 
     ts: '2025-05-22 10:19:14 +0530'
   };
 }
+
+// Step 889: feat(editor): add diff-viewer integration details (7)
+export function diff_viewer_888(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 888,
+    ts: '2025-05-22 21:10:46 +0530'
+  };
+}
