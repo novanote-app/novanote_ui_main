@@ -984,3 +984,12 @@ export function epub_importer_871(config: Record<string, unknown> = {}): { activ
     ts: '2025-05-21 11:33:23 +0530'
   };
 }
+
+// Step 880: chore(plugins): refine audio-dictate integration details (7)
+export function audio_dictate_879(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 879,
+    ts: '2025-05-22 09:53:03 +0530'
+  };
+}
