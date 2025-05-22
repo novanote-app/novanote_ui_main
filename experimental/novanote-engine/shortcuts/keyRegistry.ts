@@ -993,3 +993,12 @@ export function mouse_chords_877(config: Record<string, unknown> = {}): { active
     ts: '2025-05-21 18:29:04 +0530'
   };
 }
+
+// Step 886: style(shortcuts): optimize key-debounce integration details (7)
+export function key_debounce_885(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 885,
+    ts: '2025-05-22 15:58:44 +0530'
+  };
+}
