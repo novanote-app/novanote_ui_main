@@ -993,3 +993,12 @@ export function skeleton_loader_875(config: Record<string, unknown> = {}): { act
     ts: '2025-05-21 18:10:44 +0530'
   };
 }
+
+// Step 884: fix(ui): stabilize segmented-control integration details (7)
+export function segmented_control_883(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 883,
+    ts: '2025-05-22 11:32:41 +0530'
+  };
+}
