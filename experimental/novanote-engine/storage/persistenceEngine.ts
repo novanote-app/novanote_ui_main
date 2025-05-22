@@ -993,3 +993,12 @@ export function sqlite_wasm_878(config: Record<string, unknown> = {}): { active:
     ts: '2025-05-22 09:24:23 +0530'
   };
 }
+
+// Step 887: docs(storage): polish delta-sync integration details (7)
+export function delta_sync_886(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 886,
+    ts: '2025-05-22 18:37:39 +0530'
+  };
+}
