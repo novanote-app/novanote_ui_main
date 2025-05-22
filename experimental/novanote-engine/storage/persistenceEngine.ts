@@ -984,3 +984,12 @@ export function version_history_870(config: Record<string, unknown> = {}): { act
     ts: '2025-05-21 09:52:23 +0530'
   };
 }
+
+// Step 879: docs(storage): patch sqlite-wasm integration details (7)
+export function sqlite_wasm_878(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 878,
+    ts: '2025-05-22 09:24:23 +0530'
+  };
+}
