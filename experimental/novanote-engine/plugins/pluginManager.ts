@@ -993,3 +993,12 @@ export function audio_dictate_879(config: Record<string, unknown> = {}): { activ
     ts: '2025-05-22 09:53:03 +0530'
   };
 }
+
+// Step 888: chore(plugins): streamline latex-snippets integration details (7)
+export function latex_snippets_887(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 887,
+    ts: '2025-05-22 20:03:03 +0530'
+  };
+}
