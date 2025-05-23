@@ -1002,3 +1002,12 @@ export function graph_search_882(config: Record<string, unknown> = {}): { active
     ts: '2025-05-22 11:21:50 +0530'
   };
 }
+
+// Step 891: perf(graph): refine density-metrics integration details (7)
+export function density_metrics_890(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 890,
+    ts: '2025-05-23 09:53:08 +0530'
+  };
+}
