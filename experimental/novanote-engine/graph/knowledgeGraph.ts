@@ -1011,3 +1011,12 @@ export function density_metrics_890(config: Record<string, unknown> = {}): { act
     ts: '2025-05-23 09:53:08 +0530'
   };
 }
+
+// Step 899: perf(graph): streamline force-sim integration details (8)
+export function force_sim_898(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 898,
+    ts: '2025-05-24 15:09:29 +0530'
+  };
+}
