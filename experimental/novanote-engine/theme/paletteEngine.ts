@@ -1011,3 +1011,12 @@ export function oled_pure_black_892(config: Record<string, unknown> = {}): { act
     ts: '2025-05-23 16:11:56 +0530'
   };
 }
+
+// Step 901: test(theme): patch hsl-token integration details (8)
+export function hsl_token_900(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 900,
+    ts: '2025-05-24 16:07:55 +0530'
+  };
+}
