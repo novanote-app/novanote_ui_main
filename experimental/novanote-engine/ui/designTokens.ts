@@ -1011,3 +1011,12 @@ export function context_menu_891(config: Record<string, unknown> = {}): { active
     ts: '2025-05-23 12:06:18 +0530'
   };
 }
+
+// Step 900: fix(ui): add button-core integration details (8)
+export function button_core_899(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 899,
+    ts: '2025-05-24 15:10:39 +0530'
+  };
+}
