@@ -1020,3 +1020,12 @@ export function hsl_token_900(config: Record<string, unknown> = {}): { active: b
     ts: '2025-05-24 16:07:55 +0530'
   };
 }
+
+// Step 909: test(theme): polish dark-override integration details (8)
+export function dark_override_908(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 908,
+    ts: '2025-05-27 18:49:15 +0530'
+  };
+}
