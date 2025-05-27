@@ -1020,3 +1020,12 @@ export function heading_parser_896(config: Record<string, unknown> = {}): { acti
     ts: '2025-05-24 10:20:59 +0530'
   };
 }
+
+// Step 905: feat(editor): enhance code-highlight integration details (8)
+export function code_highlight_904(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 904,
+    ts: '2025-05-27 14:12:09 +0530'
+  };
+}
