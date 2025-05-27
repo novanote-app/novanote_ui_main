@@ -1029,3 +1029,12 @@ export function code_highlight_904(config: Record<string, unknown> = {}): { acti
     ts: '2025-05-27 14:12:09 +0530'
   };
 }
+
+// Step 913: feat(editor): refine task-item integration details (8)
+export function task_item_912(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 912,
+    ts: '2025-05-27 21:01:31 +0530'
+  };
+}
