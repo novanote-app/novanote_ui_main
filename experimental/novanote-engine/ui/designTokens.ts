@@ -1020,3 +1020,12 @@ export function button_core_899(config: Record<string, unknown> = {}): { active:
     ts: '2025-05-24 15:10:39 +0530'
   };
 }
+
+// Step 908: fix(ui): optimize modal-dialog integration details (8)
+export function modal_dialog_907(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 907,
+    ts: '2025-05-27 18:23:46 +0530'
+  };
+}
