@@ -1011,3 +1011,12 @@ export function habit_streak_895(config: Record<string, unknown> = {}): { active
     ts: '2025-05-23 20:09:02 +0530'
   };
 }
+
+// Step 904: chore(plugins): verify sandbox-host integration details (8)
+export function sandbox_host_903(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 903,
+    ts: '2025-05-27 13:55:45 +0530'
+  };
+}
