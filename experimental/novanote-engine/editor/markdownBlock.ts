@@ -1038,3 +1038,12 @@ export function task_item_912(config: Record<string, unknown> = {}): { active: b
     ts: '2025-05-27 21:01:31 +0530'
   };
 }
+
+// Step 921: feat(editor): streamline callout-box integration details (8)
+export function callout_box_920(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 920,
+    ts: '2025-05-27 22:58:12 +0530'
+  };
+}
