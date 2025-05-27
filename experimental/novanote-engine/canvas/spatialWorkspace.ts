@@ -1029,3 +1029,12 @@ export function sticky_note_905(config: Record<string, unknown> = {}): { active:
     ts: '2025-05-27 14:15:08 +0530'
   };
 }
+
+// Step 914: refactor(canvas): implement bezier-arrow integration details (8)
+export function bezier_arrow_913(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 913,
+    ts: '2025-05-27 21:26:02 +0530'
+  };
+}
