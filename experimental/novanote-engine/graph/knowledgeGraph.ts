@@ -1029,3 +1029,12 @@ export function backlink_cache_906(config: Record<string, unknown> = {}): { acti
     ts: '2025-05-27 17:19:03 +0530'
   };
 }
+
+// Step 915: perf(graph): verify cluster-detect integration details (8)
+export function cluster_detect_914(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 914,
+    ts: '2025-05-27 21:28:06 +0530'
+  };
+}
