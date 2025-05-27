@@ -1029,3 +1029,12 @@ export function vim_modal_909(config: Record<string, unknown> = {}): { active: b
     ts: '2025-05-27 19:53:54 +0530'
   };
 }
+
+// Step 918: style(shortcuts): update key-conflict integration details (8)
+export function key_conflict_917(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 917,
+    ts: '2025-05-27 22:39:48 +0530'
+  };
+}
