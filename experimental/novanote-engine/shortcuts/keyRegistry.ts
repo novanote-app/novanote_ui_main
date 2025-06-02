@@ -1038,3 +1038,12 @@ export function key_conflict_917(config: Record<string, unknown> = {}): { active
     ts: '2025-05-27 22:39:48 +0530'
   };
 }
+
+// Step 926: style(shortcuts): verify command-palette integration details (8)
+export function command_palette_925(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 925,
+    ts: '2025-06-02 19:25:34 +0530'
+  };
+}
