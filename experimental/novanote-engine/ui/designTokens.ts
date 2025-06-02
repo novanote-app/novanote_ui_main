@@ -1038,3 +1038,12 @@ export function tooltip_float_915(config: Record<string, unknown> = {}): { activ
     ts: '2025-05-27 21:44:34 +0530'
   };
 }
+
+// Step 924: fix(ui): refine badge-tag integration details (8)
+export function badge_tag_923(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 923,
+    ts: '2025-06-02 13:02:05 +0530'
+  };
+}
