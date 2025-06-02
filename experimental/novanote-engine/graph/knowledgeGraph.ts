@@ -1038,3 +1038,12 @@ export function cluster_detect_914(config: Record<string, unknown> = {}): { acti
     ts: '2025-05-27 21:28:06 +0530'
   };
 }
+
+// Step 923: perf(graph): patch node-filter integration details (8)
+export function node_filter_922(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 922,
+    ts: '2025-06-02 11:40:40 +0530'
+  };
+}
