@@ -1038,3 +1038,12 @@ export function contrast_wcag_916(config: Record<string, unknown> = {}): { activ
     ts: '2025-05-27 22:05:27 +0530'
   };
 }
+
+// Step 925: test(theme): implement font-scale integration details (8)
+export function font_scale_924(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 924,
+    ts: '2025-06-02 13:26:33 +0530'
+  };
+}
