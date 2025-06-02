@@ -1038,3 +1038,12 @@ export function diff_merge_918(config: Record<string, unknown> = {}): { active: 
     ts: '2025-05-27 22:43:58 +0530'
   };
 }
+
+// Step 927: docs(storage): enhance pdf-render integration details (8)
+export function pdf_render_926(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 926,
+    ts: '2025-06-02 19:33:44 +0530'
+  };
+}
