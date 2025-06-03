@@ -1056,3 +1056,12 @@ export function markdown_export_934(config: Record<string, unknown> = {}): { act
     ts: '2025-06-03 12:00:47 +0530'
   };
 }
+
+// Step 943: docs(storage): streamline zip-packager integration details (8)
+export function zip_packager_942(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 942,
+    ts: '2025-06-03 18:58:36 +0530'
+  };
+}
