@@ -1065,3 +1065,12 @@ export function inline_math_936(config: Record<string, unknown> = {}): { active:
     ts: '2025-06-03 12:46:19 +0530'
   };
 }
+
+// Step 945: feat(editor): patch slash-palette integration details (8)
+export function slash_palette_944(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 944,
+    ts: '2025-06-03 19:24:13 +0530'
+  };
+}
