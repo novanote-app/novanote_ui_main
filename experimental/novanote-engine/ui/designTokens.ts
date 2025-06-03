@@ -1056,3 +1056,12 @@ export function dropdown_menu_931(config: Record<string, unknown> = {}): { activ
     ts: '2025-06-03 11:29:01 +0530'
   };
 }
+
+// Step 940: fix(ui): update slider-bar integration details (8)
+export function slider_bar_939(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 939,
+    ts: '2025-06-03 15:11:30 +0530'
+  };
+}
