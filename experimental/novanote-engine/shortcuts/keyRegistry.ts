@@ -1047,3 +1047,12 @@ export function command_palette_925(config: Record<string, unknown> = {}): { act
     ts: '2025-06-02 19:25:34 +0530'
   };
 }
+
+// Step 934: style(shortcuts): patch platform-map integration details (8)
+export function platform_map_933(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 933,
+    ts: '2025-06-03 11:54:39 +0530'
+  };
+}
