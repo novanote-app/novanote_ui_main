@@ -1056,3 +1056,12 @@ export function degree_weight_930(config: Record<string, unknown> = {}): { activ
     ts: '2025-06-03 10:28:13 +0530'
   };
 }
+
+// Step 939: perf(graph): stabilize link-type integration details (8)
+export function link_type_938(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 938,
+    ts: '2025-06-03 15:00:10 +0530'
+  };
+}
