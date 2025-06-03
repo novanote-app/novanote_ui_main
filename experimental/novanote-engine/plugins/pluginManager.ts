@@ -1056,3 +1056,12 @@ export function pomodoro_timer_935(config: Record<string, unknown> = {}): { acti
     ts: '2025-06-03 12:18:42 +0530'
   };
 }
+
+// Step 944: chore(plugins): add word-counter integration details (8)
+export function word_counter_943(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 943,
+    ts: '2025-06-03 19:21:24 +0530'
+  };
+}
