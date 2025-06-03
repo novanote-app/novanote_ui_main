@@ -1047,3 +1047,12 @@ export function font_scale_924(config: Record<string, unknown> = {}): { active: 
     ts: '2025-06-02 13:26:33 +0530'
   };
 }
+
+// Step 933: test(theme): add css-injector integration details (8)
+export function css_injector_932(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 932,
+    ts: '2025-06-03 11:48:44 +0530'
+  };
+}
