@@ -1056,3 +1056,12 @@ export function css_injector_932(config: Record<string, unknown> = {}): { active
     ts: '2025-06-03 11:48:44 +0530'
   };
 }
+
+// Step 941: test(theme): optimize theme-preset integration details (8)
+export function theme_preset_940(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 940,
+    ts: '2025-06-03 15:29:43 +0530'
+  };
+}
