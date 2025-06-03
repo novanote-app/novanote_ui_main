@@ -1056,3 +1056,12 @@ export function table_cell_928(config: Record<string, unknown> = {}): { active: 
     ts: '2025-06-03 09:50:07 +0530'
   };
 }
+
+// Step 937: feat(editor): verify inline-math integration details (8)
+export function inline_math_936(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 936,
+    ts: '2025-06-03 12:46:19 +0530'
+  };
+}
