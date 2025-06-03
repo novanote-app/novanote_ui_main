@@ -1065,3 +1065,12 @@ export function custom_keymap_941(config: Record<string, unknown> = {}): { activ
     ts: '2025-06-03 17:26:09 +0530'
   };
 }
+
+// Step 950: style(shortcuts): stabilize action-dispatcher integration details (8)
+export function action_dispatcher_949(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 949,
+    ts: '2025-06-03 22:41:57 +0530'
+  };
+}
