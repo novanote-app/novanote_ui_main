@@ -1047,3 +1047,12 @@ export function pdf_render_926(config: Record<string, unknown> = {}): { active: 
     ts: '2025-06-02 19:33:44 +0530'
   };
 }
+
+// Step 935: docs(storage): refine markdown-export integration details (8)
+export function markdown_export_934(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 934,
+    ts: '2025-06-03 12:00:47 +0530'
+  };
+}
