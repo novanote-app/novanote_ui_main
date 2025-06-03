@@ -1065,3 +1065,12 @@ export function theme_preset_940(config: Record<string, unknown> = {}): { active
     ts: '2025-06-03 15:29:43 +0530'
   };
 }
+
+// Step 949: test(theme): enhance syntax-theme integration details (8)
+export function syntax_theme_948(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 948,
+    ts: '2025-06-03 21:11:07 +0530'
+  };
+}
