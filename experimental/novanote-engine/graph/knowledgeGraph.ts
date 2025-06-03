@@ -1047,3 +1047,12 @@ export function node_filter_922(config: Record<string, unknown> = {}): { active:
     ts: '2025-06-02 11:40:40 +0530'
   };
 }
+
+// Step 931: perf(graph): polish degree-weight integration details (8)
+export function degree_weight_930(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 930,
+    ts: '2025-06-03 10:28:13 +0530'
+  };
+}
