@@ -1056,3 +1056,12 @@ export function platform_map_933(config: Record<string, unknown> = {}): { active
     ts: '2025-06-03 11:54:39 +0530'
   };
 }
+
+// Step 942: style(shortcuts): polish custom-keymap integration details (8)
+export function custom_keymap_941(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 941,
+    ts: '2025-06-03 17:26:09 +0530'
+  };
+}
