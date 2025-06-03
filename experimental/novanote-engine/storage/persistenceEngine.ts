@@ -1065,3 +1065,12 @@ export function zip_packager_942(config: Record<string, unknown> = {}): { active
     ts: '2025-06-03 18:58:36 +0530'
   };
 }
+
+// Step 951: docs(storage): update backup-snapshot integration details (8)
+export function backup_snapshot_950(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 950,
+    ts: '2025-06-03 23:07:24 +0530'
+  };
+}
