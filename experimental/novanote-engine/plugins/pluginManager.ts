@@ -1065,3 +1065,12 @@ export function word_counter_943(config: Record<string, unknown> = {}): { active
     ts: '2025-06-03 19:21:24 +0530'
   };
 }
+
+// Step 952: chore(plugins): optimize flashcard-review integration details (8)
+export function flashcard_review_951(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 951,
+    ts: '2025-06-04 11:15:39 +0530'
+  };
+}
