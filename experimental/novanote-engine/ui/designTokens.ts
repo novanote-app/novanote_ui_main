@@ -1074,3 +1074,12 @@ export function toggle_switch_947(config: Record<string, unknown> = {}): { activ
     ts: '2025-06-03 21:09:02 +0530'
   };
 }
+
+// Step 956: fix(ui): patch tab-list integration details (8)
+export function tab_list_955(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 955,
+    ts: '2025-06-04 19:48:30 +0530'
+  };
+}
