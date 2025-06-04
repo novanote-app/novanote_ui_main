@@ -1074,3 +1074,12 @@ export function slash_palette_944(config: Record<string, unknown> = {}): { activ
     ts: '2025-06-03 19:24:13 +0530'
   };
 }
+
+// Step 953: feat(editor): polish bracket-link integration details (8)
+export function bracket_link_952(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 952,
+    ts: '2025-06-04 12:39:35 +0530'
+  };
+}
