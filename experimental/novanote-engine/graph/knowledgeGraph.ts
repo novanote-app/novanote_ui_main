@@ -1074,3 +1074,12 @@ export function orphan_finder_946(config: Record<string, unknown> = {}): { activ
     ts: '2025-06-03 20:49:35 +0530'
   };
 }
+
+// Step 955: perf(graph): add local-subgraph integration details (8)
+export function local_subgraph_954(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 954,
+    ts: '2025-06-04 19:44:46 +0530'
+  };
+}
