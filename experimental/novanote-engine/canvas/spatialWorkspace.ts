@@ -1074,3 +1074,12 @@ export function lasso_select_945(config: Record<string, unknown> = {}): { active
     ts: '2025-06-03 20:16:03 +0530'
   };
 }
+
+// Step 954: refactor(canvas): streamline layer-stack integration details (8)
+export function layer_stack_953(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 953,
+    ts: '2025-06-04 19:32:03 +0530'
+  };
+}
