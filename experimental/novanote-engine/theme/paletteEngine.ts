@@ -1074,3 +1074,12 @@ export function syntax_theme_948(config: Record<string, unknown> = {}): { active
     ts: '2025-06-03 21:11:07 +0530'
   };
 }
+
+// Step 957: test(theme): refine color-picker integration details (8)
+export function color_picker_956(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 956,
+    ts: '2025-06-04 21:33:45 +0530'
+  };
+}
