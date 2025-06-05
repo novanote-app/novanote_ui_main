@@ -1083,3 +1083,12 @@ export function tab_list_955(config: Record<string, unknown> = {}): { active: bo
     ts: '2025-06-04 19:48:30 +0530'
   };
 }
+
+// Step 964: fix(ui): polish toast-stack integration details (8)
+export function toast_stack_963(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 963,
+    ts: '2025-06-05 11:09:51 +0530'
+  };
+}
