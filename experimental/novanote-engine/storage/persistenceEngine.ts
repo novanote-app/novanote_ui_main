@@ -1083,3 +1083,12 @@ export function local_fallback_958(config: Record<string, unknown> = {}): { acti
     ts: '2025-06-04 21:42:09 +0530'
   };
 }
+
+// Step 967: docs(storage): patch crypto-vault integration details (8)
+export function crypto_vault_966(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 966,
+    ts: '2025-06-05 13:28:41 +0530'
+  };
+}
