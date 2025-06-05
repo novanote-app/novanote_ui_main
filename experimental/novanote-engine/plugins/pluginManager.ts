@@ -1074,3 +1074,12 @@ export function flashcard_review_951(config: Record<string, unknown> = {}): { ac
     ts: '2025-06-04 11:15:39 +0530'
   };
 }
+
+// Step 960: chore(plugins): enhance git-sync-tool integration details (8)
+export function git_sync_tool_959(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 959,
+    ts: '2025-06-05 09:39:19 +0530'
+  };
+}
