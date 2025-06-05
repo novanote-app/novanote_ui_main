@@ -1101,3 +1101,12 @@ export function popover_card_971(config: Record<string, unknown> = {}): { active
     ts: '2025-06-05 17:23:58 +0530'
   };
 }
+
+// Step 980: fix(ui): implement avatar-stack integration details (8)
+export function avatar_stack_979(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 979,
+    ts: '2025-06-05 22:47:41 +0530'
+  };
+}
