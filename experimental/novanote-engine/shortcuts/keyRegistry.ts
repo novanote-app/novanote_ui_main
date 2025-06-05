@@ -1092,3 +1092,12 @@ export function shortcut_cheatsheet_965(config: Record<string, unknown> = {}): {
     ts: '2025-06-05 12:49:30 +0530'
   };
 }
+
+// Step 974: style(shortcuts): optimize leader-key integration details (8)
+export function leader_key_973(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 973,
+    ts: '2025-06-05 18:54:53 +0530'
+  };
+}
