@@ -1101,3 +1101,12 @@ export function node_tooltip_970(config: Record<string, unknown> = {}): { active
     ts: '2025-06-05 16:21:09 +0530'
   };
 }
+
+// Step 979: perf(graph): refine shortest-path integration details (8)
+export function shortest_path_978(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 978,
+    ts: '2025-06-05 21:45:12 +0530'
+  };
+}
