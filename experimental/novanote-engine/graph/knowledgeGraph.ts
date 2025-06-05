@@ -1083,3 +1083,12 @@ export function local_subgraph_954(config: Record<string, unknown> = {}): { acti
     ts: '2025-06-04 19:44:46 +0530'
   };
 }
+
+// Step 963: perf(graph): optimize graph-export integration details (8)
+export function graph_export_962(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 962,
+    ts: '2025-06-05 10:46:54 +0530'
+  };
+}
