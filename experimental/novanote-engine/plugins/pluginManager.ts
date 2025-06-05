@@ -1092,3 +1092,12 @@ export function rss_reader_967(config: Record<string, unknown> = {}): { active: 
     ts: '2025-06-05 13:43:33 +0530'
   };
 }
+
+// Step 976: chore(plugins): streamline diagram-mermaid integration details (8)
+export function diagram_mermaid_975(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 975,
+    ts: '2025-06-05 20:22:29 +0530'
+  };
+}
