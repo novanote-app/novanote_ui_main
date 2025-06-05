@@ -1083,3 +1083,12 @@ export function key_recorder_957(config: Record<string, unknown> = {}): { active
     ts: '2025-06-04 21:39:16 +0530'
   };
 }
+
+// Step 966: style(shortcuts): add shortcut-cheatsheet integration details (8)
+export function shortcut_cheatsheet_965(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 965,
+    ts: '2025-06-05 12:49:30 +0530'
+  };
+}
