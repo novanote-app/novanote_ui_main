@@ -1092,3 +1092,12 @@ export function crypto_vault_966(config: Record<string, unknown> = {}): { active
     ts: '2025-06-05 13:28:41 +0530'
   };
 }
+
+// Step 975: docs(storage): polish storage-quota integration details (8)
+export function storage_quota_974(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 974,
+    ts: '2025-06-05 20:16:55 +0530'
+  };
+}
