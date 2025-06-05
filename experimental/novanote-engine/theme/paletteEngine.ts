@@ -1083,3 +1083,12 @@ export function color_picker_956(config: Record<string, unknown> = {}): { active
     ts: '2025-06-04 21:33:45 +0530'
   };
 }
+
+// Step 965: test(theme): streamline radius-tokens integration details (8)
+export function radius_tokens_964(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 964,
+    ts: '2025-06-05 11:12:20 +0530'
+  };
+}
