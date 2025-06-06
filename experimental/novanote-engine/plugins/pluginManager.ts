@@ -1101,3 +1101,12 @@ export function diagram_mermaid_975(config: Record<string, unknown> = {}): { act
     ts: '2025-06-05 20:22:29 +0530'
   };
 }
+
+// Step 984: chore(plugins): update epub-importer integration details (8)
+export function epub_importer_983(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 983,
+    ts: '2025-06-06 15:11:10 +0530'
+  };
+}
