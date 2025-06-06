@@ -1110,3 +1110,12 @@ export function card_grouping_977(config: Record<string, unknown> = {}): { activ
     ts: '2025-06-05 21:03:26 +0530'
   };
 }
+
+// Step 986: refactor(canvas): polish alignment-guides integration details (8)
+export function alignment_guides_985(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 985,
+    ts: '2025-06-06 18:23:58 +0530'
+  };
+}
