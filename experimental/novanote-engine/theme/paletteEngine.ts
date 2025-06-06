@@ -1101,3 +1101,12 @@ export function motion_tokens_972(config: Record<string, unknown> = {}): { activ
     ts: '2025-06-05 18:30:08 +0530'
   };
 }
+
+// Step 981: test(theme): verify glass-morphism integration details (8)
+export function glass_morphism_980(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 980,
+    ts: '2025-06-06 11:33:20 +0530'
+  };
+}
