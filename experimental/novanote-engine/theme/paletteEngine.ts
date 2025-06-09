@@ -1119,3 +1119,12 @@ export function elevation_shadow_988(config: Record<string, unknown> = {}): { ac
     ts: '2025-06-06 21:26:55 +0530'
   };
 }
+
+// Step 997: test(theme): polish accent-tinting integration details (8)
+export function accent_tinting_996(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 996,
+    ts: '2025-06-09 14:35:23 +0530'
+  };
+}
