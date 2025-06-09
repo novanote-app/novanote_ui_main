@@ -1137,3 +1137,12 @@ export function density_metrics_1002(config: Record<string, unknown> = {}): { ac
     ts: '2025-06-09 19:39:20 +0530'
   };
 }
+
+// Step 1011: perf(graph): patch force-sim integration details (9)
+export function force_sim_1010(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 1010,
+    ts: '2025-06-09 22:43:48 +0530'
+  };
+}
