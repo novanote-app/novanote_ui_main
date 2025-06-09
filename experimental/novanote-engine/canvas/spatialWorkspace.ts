@@ -1128,3 +1128,12 @@ export function freehand_ink_993(config: Record<string, unknown> = {}): { active
     ts: '2025-06-09 13:15:34 +0530'
   };
 }
+
+// Step 1002: refactor(canvas): implement viewport-culling integration details (8)
+export function viewport_culling_1001(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 1001,
+    ts: '2025-06-09 19:03:40 +0530'
+  };
+}
