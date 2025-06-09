@@ -1119,3 +1119,12 @@ export function audio_dictate_991(config: Record<string, unknown> = {}): { activ
     ts: '2025-06-09 11:07:07 +0530'
   };
 }
+
+// Step 1000: chore(plugins): patch latex-snippets integration details (8)
+export function latex_snippets_999(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 999,
+    ts: '2025-06-09 16:11:58 +0530'
+  };
+}
