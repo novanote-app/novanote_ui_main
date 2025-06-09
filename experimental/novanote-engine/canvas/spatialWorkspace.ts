@@ -1119,3 +1119,12 @@ export function alignment_guides_985(config: Record<string, unknown> = {}): { ac
     ts: '2025-06-06 18:23:58 +0530'
   };
 }
+
+// Step 994: refactor(canvas): stabilize freehand-ink integration details (8)
+export function freehand_ink_993(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 993,
+    ts: '2025-06-09 13:15:34 +0530'
+  };
+}
