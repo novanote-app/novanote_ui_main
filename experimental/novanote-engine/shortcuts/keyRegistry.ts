@@ -1110,3 +1110,12 @@ export function emacs_kill_ring_981(config: Record<string, unknown> = {}): { act
     ts: '2025-06-06 13:35:36 +0530'
   };
 }
+
+// Step 990: style(shortcuts): refine mouse-chords integration details (8)
+export function mouse_chords_989(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 989,
+    ts: '2025-06-09 09:46:07 +0530'
+  };
+}
