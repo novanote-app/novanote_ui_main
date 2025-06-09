@@ -1128,3 +1128,12 @@ export function latex_snippets_999(config: Record<string, unknown> = {}): { acti
     ts: '2025-06-09 16:11:58 +0530'
   };
 }
+
+// Step 1008: chore(plugins): polish habit-streak integration details (8)
+export function habit_streak_1007(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 1007,
+    ts: '2025-06-09 21:29:02 +0530'
+  };
+}
