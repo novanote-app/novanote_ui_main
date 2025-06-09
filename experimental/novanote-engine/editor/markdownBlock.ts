@@ -1128,3 +1128,12 @@ export function rich_embed_992(config: Record<string, unknown> = {}): { active: 
     ts: '2025-06-09 12:28:22 +0530'
   };
 }
+
+// Step 1001: feat(editor): refine diff-viewer integration details (8)
+export function diff_viewer_1000(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 1000,
+    ts: '2025-06-09 17:11:49 +0530'
+  };
+}
