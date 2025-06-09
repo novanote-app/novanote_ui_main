@@ -1119,3 +1119,12 @@ export function centrality_rank_986(config: Record<string, unknown> = {}): { act
     ts: '2025-06-06 20:05:27 +0530'
   };
 }
+
+// Step 995: perf(graph): update graph-search integration details (8)
+export function graph_search_994(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 994,
+    ts: '2025-06-09 13:45:48 +0530'
+  };
+}
