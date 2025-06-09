@@ -1119,3 +1119,12 @@ export function mouse_chords_989(config: Record<string, unknown> = {}): { active
     ts: '2025-06-09 09:46:07 +0530'
   };
 }
+
+// Step 998: style(shortcuts): streamline key-debounce integration details (8)
+export function key_debounce_997(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 997,
+    ts: '2025-06-09 15:42:18 +0530'
+  };
+}
