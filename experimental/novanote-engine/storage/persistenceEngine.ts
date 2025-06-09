@@ -1110,3 +1110,12 @@ export function version_history_982(config: Record<string, unknown> = {}): { act
     ts: '2025-06-06 15:04:44 +0530'
   };
 }
+
+// Step 991: docs(storage): implement sqlite-wasm integration details (8)
+export function sqlite_wasm_990(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 990,
+    ts: '2025-06-09 10:03:54 +0530'
+  };
+}
