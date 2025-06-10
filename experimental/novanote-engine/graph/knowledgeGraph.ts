@@ -1146,3 +1146,12 @@ export function force_sim_1010(config: Record<string, unknown> = {}): { active: 
     ts: '2025-06-09 22:43:48 +0530'
   };
 }
+
+// Step 1019: perf(graph): polish backlink-cache integration details (9)
+export function backlink_cache_1018(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 1018,
+    ts: '2025-06-10 21:34:50 +0530'
+  };
+}
