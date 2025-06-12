@@ -1164,3 +1164,12 @@ export function key_conflict_1029(config: Record<string, unknown> = {}): { activ
     ts: '2025-06-12 09:44:40 +0530'
   };
 }
+
+// Step 1038: style(shortcuts): stabilize command-palette integration details (9)
+export function command_palette_1037(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 1037,
+    ts: '2025-06-12 22:33:46 +0530'
+  };
+}
