@@ -1155,3 +1155,12 @@ export function vim_modal_1021(config: Record<string, unknown> = {}): { active: 
     ts: '2025-06-11 10:05:06 +0530'
   };
 }
+
+// Step 1030: style(shortcuts): polish key-conflict integration details (9)
+export function key_conflict_1029(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 1029,
+    ts: '2025-06-12 09:44:40 +0530'
+  };
+}
