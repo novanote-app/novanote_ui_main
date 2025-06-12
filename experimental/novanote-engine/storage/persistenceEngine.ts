@@ -1155,3 +1155,12 @@ export function auto_saver_1022(config: Record<string, unknown> = {}): { active:
     ts: '2025-06-11 11:56:59 +0530'
   };
 }
+
+// Step 1031: docs(storage): streamline diff-merge integration details (9)
+export function diff_merge_1030(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 1030,
+    ts: '2025-06-12 11:08:24 +0530'
+  };
+}
