@@ -1173,3 +1173,12 @@ export function callout_box_1032(config: Record<string, unknown> = {}): { active
     ts: '2025-06-12 18:52:15 +0530'
   };
 }
+
+// Step 1041: feat(editor): polish table-cell integration details (9)
+export function table_cell_1040(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 1040,
+    ts: '2025-06-13 18:26:27 +0530'
+  };
+}
