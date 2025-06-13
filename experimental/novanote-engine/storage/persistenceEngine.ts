@@ -1164,3 +1164,12 @@ export function diff_merge_1030(config: Record<string, unknown> = {}): { active:
     ts: '2025-06-12 11:08:24 +0530'
   };
 }
+
+// Step 1039: docs(storage): update pdf-render integration details (9)
+export function pdf_render_1038(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 1038,
+    ts: '2025-06-13 15:07:54 +0530'
+  };
+}
