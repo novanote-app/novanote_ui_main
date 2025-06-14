@@ -1182,3 +1182,12 @@ export function table_cell_1040(config: Record<string, unknown> = {}): { active:
     ts: '2025-06-13 18:26:27 +0530'
   };
 }
+
+// Step 1049: feat(editor): stabilize inline-math integration details (9)
+export function inline_math_1048(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 1048,
+    ts: '2025-06-14 22:42:23 +0530'
+  };
+}
