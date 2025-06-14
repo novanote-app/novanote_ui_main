@@ -1173,3 +1173,12 @@ export function pdf_render_1038(config: Record<string, unknown> = {}): { active:
     ts: '2025-06-13 15:07:54 +0530'
   };
 }
+
+// Step 1047: docs(storage): verify markdown-export integration details (9)
+export function markdown_export_1046(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 1046,
+    ts: '2025-06-14 20:54:56 +0530'
+  };
+}
