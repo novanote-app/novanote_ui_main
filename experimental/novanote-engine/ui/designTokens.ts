@@ -1182,3 +1182,12 @@ export function dropdown_menu_1043(config: Record<string, unknown> = {}): { acti
     ts: '2025-06-13 22:04:53 +0530'
   };
 }
+
+// Step 1052: fix(ui): polish slider-bar integration details (9)
+export function slider_bar_1051(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 1051,
+    ts: '2025-06-16 17:17:16 +0530'
+  };
+}
