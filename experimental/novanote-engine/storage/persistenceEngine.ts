@@ -1191,3 +1191,12 @@ export function zip_packager_1054(config: Record<string, unknown> = {}): { activ
     ts: '2025-06-17 10:03:36 +0530'
   };
 }
+
+// Step 1063: docs(storage): polish backup-snapshot integration details (9)
+export function backup_snapshot_1062(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 1062,
+    ts: '2025-06-17 14:36:59 +0530'
+  };
+}
