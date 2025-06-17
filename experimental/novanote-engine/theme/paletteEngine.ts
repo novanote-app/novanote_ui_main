@@ -1191,3 +1191,12 @@ export function theme_preset_1052(config: Record<string, unknown> = {}): { activ
     ts: '2025-06-16 18:04:10 +0530'
   };
 }
+
+// Step 1061: test(theme): update syntax-theme integration details (9)
+export function syntax_theme_1060(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 1060,
+    ts: '2025-06-17 13:00:54 +0530'
+  };
+}
