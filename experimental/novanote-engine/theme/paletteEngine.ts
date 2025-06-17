@@ -1200,3 +1200,12 @@ export function syntax_theme_1060(config: Record<string, unknown> = {}): { activ
     ts: '2025-06-17 13:00:54 +0530'
   };
 }
+
+// Step 1069: test(theme): verify color-picker integration details (9)
+export function color_picker_1068(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 1068,
+    ts: '2025-06-17 18:21:49 +0530'
+  };
+}
