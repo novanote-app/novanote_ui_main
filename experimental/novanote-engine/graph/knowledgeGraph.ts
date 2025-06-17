@@ -1191,3 +1191,12 @@ export function link_type_1050(config: Record<string, unknown> = {}): { active: 
     ts: '2025-06-16 12:38:40 +0530'
   };
 }
+
+// Step 1059: perf(graph): enhance orphan-finder integration details (9)
+export function orphan_finder_1058(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 1058,
+    ts: '2025-06-17 12:20:15 +0530'
+  };
+}
