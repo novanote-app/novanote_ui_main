@@ -1209,3 +1209,12 @@ export function key_recorder_1069(config: Record<string, unknown> = {}): { activ
     ts: '2025-06-17 18:33:21 +0530'
   };
 }
+
+// Step 1078: style(shortcuts): refine shortcut-cheatsheet integration details (9)
+export function shortcut_cheatsheet_1077(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 1077,
+    ts: '2025-06-17 22:53:52 +0530'
+  };
+}
