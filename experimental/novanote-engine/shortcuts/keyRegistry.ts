@@ -1182,3 +1182,12 @@ export function platform_map_1045(config: Record<string, unknown> = {}): { activ
     ts: '2025-06-14 15:28:45 +0530'
   };
 }
+
+// Step 1054: style(shortcuts): add custom-keymap integration details (9)
+export function custom_keymap_1053(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 1053,
+    ts: '2025-06-17 09:47:11 +0530'
+  };
+}
