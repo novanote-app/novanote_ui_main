@@ -1191,3 +1191,12 @@ export function word_counter_1055(config: Record<string, unknown> = {}): { activ
     ts: '2025-06-17 11:27:35 +0530'
   };
 }
+
+// Step 1064: chore(plugins): streamline flashcard-review integration details (9)
+export function flashcard_review_1063(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 1063,
+    ts: '2025-06-17 14:49:16 +0530'
+  };
+}
