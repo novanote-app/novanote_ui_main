@@ -1227,3 +1227,12 @@ export function node_tooltip_1082(config: Record<string, unknown> = {}): { activ
     ts: '2025-06-18 11:57:32 +0530'
   };
 }
+
+// Step 1091: perf(graph): verify shortest-path integration details (9)
+export function shortest_path_1090(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 1090,
+    ts: '2025-06-18 16:51:03 +0530'
+  };
+}
