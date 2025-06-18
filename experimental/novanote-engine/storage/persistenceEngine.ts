@@ -1227,3 +1227,12 @@ export function storage_quota_1086(config: Record<string, unknown> = {}): { acti
     ts: '2025-06-18 14:22:13 +0530'
   };
 }
+
+// Step 1095: docs(storage): optimize version-history integration details (9)
+export function version_history_1094(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 1094,
+    ts: '2025-06-18 19:56:58 +0530'
+  };
+}
