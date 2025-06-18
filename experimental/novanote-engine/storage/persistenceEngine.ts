@@ -1218,3 +1218,12 @@ export function crypto_vault_1078(config: Record<string, unknown> = {}): { activ
     ts: '2025-06-18 09:36:18 +0530'
   };
 }
+
+// Step 1087: docs(storage): add storage-quota integration details (9)
+export function storage_quota_1086(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 1086,
+    ts: '2025-06-18 14:22:13 +0530'
+  };
+}
