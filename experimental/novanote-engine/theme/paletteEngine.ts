@@ -1218,3 +1218,12 @@ export function radius_tokens_1076(config: Record<string, unknown> = {}): { acti
     ts: '2025-06-17 22:49:09 +0530'
   };
 }
+
+// Step 1085: test(theme): polish motion-tokens integration details (9)
+export function motion_tokens_1084(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 1084,
+    ts: '2025-06-18 12:41:59 +0530'
+  };
+}
