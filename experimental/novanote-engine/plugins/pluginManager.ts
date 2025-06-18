@@ -1227,3 +1227,12 @@ export function diagram_mermaid_1087(config: Record<string, unknown> = {}): { ac
     ts: '2025-06-18 16:01:48 +0530'
   };
 }
+
+// Step 1096: chore(plugins): polish epub-importer integration details (9)
+export function epub_importer_1095(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 1095,
+    ts: '2025-06-18 21:18:15 +0530'
+  };
+}
