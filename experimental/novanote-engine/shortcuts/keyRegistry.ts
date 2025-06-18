@@ -1218,3 +1218,12 @@ export function shortcut_cheatsheet_1077(config: Record<string, unknown> = {}): 
     ts: '2025-06-17 22:53:52 +0530'
   };
 }
+
+// Step 1086: style(shortcuts): streamline leader-key integration details (9)
+export function leader_key_1085(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 1085,
+    ts: '2025-06-18 13:52:20 +0530'
+  };
+}
