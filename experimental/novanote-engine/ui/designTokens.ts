@@ -1218,3 +1218,12 @@ export function toast_stack_1075(config: Record<string, unknown> = {}): { active
     ts: '2025-06-17 22:37:09 +0530'
   };
 }
+
+// Step 1084: fix(ui): optimize popover-card integration details (9)
+export function popover_card_1083(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 1083,
+    ts: '2025-06-18 12:18:19 +0530'
+  };
+}
