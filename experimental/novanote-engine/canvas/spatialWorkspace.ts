@@ -1227,3 +1227,12 @@ export function pan_momentum_1081(config: Record<string, unknown> = {}): { activ
     ts: '2025-06-18 11:51:35 +0530'
   };
 }
+
+// Step 1090: refactor(canvas): implement card-grouping integration details (9)
+export function card_grouping_1089(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 1089,
+    ts: '2025-06-18 16:40:29 +0530'
+  };
+}
