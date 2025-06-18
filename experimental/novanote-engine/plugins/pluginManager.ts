@@ -1209,3 +1209,12 @@ export function git_sync_tool_1071(config: Record<string, unknown> = {}): { acti
     ts: '2025-06-17 20:39:17 +0530'
   };
 }
+
+// Step 1080: chore(plugins): verify rss-reader integration details (9)
+export function rss_reader_1079(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 1079,
+    ts: '2025-06-18 10:01:53 +0530'
+  };
+}
