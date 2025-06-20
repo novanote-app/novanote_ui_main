@@ -1245,3 +1245,12 @@ export function mouse_chords_1101(config: Record<string, unknown> = {}): { activ
     ts: '2025-06-19 16:53:09 +0530'
   };
 }
+
+// Step 1110: style(shortcuts): patch key-debounce integration details (9)
+export function key_debounce_1109(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 1109,
+    ts: '2025-06-20 16:31:06 +0530'
+  };
+}
