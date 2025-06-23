@@ -1254,3 +1254,12 @@ export function key_debounce_1109(config: Record<string, unknown> = {}): { activ
     ts: '2025-06-20 16:31:06 +0530'
   };
 }
+
+// Step 1118: style(shortcuts): polish action-macro integration details (9)
+export function action_macro_1117(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 1117,
+    ts: '2025-06-23 21:59:19 +0530'
+  };
+}
