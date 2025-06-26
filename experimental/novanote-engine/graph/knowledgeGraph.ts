@@ -1290,3 +1290,12 @@ export function cluster_detect_1138(config: Record<string, unknown> = {}): { act
     ts: '2025-06-26 09:51:32 +0530'
   };
 }
+
+// Step 1147: perf(graph): enhance node-filter integration details (10)
+export function node_filter_1146(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 1146,
+    ts: '2025-06-26 14:28:35 +0530'
+  };
+}
