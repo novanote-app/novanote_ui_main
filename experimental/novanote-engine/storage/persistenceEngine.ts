@@ -1299,3 +1299,12 @@ export function pdf_render_1150(config: Record<string, unknown> = {}): { active:
     ts: '2025-06-26 15:19:08 +0530'
   };
 }
+
+// Step 1159: docs(storage): stabilize markdown-export integration details (10)
+export function markdown_export_1158(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 1158,
+    ts: '2025-06-26 21:47:19 +0530'
+  };
+}
