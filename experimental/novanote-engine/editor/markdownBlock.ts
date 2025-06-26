@@ -1281,3 +1281,12 @@ export function code_highlight_1128(config: Record<string, unknown> = {}): { act
     ts: '2025-06-24 20:44:50 +0530'
   };
 }
+
+// Step 1137: feat(editor): stabilize task-item integration details (10)
+export function task_item_1136(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 1136,
+    ts: '2025-06-26 09:16:23 +0530'
+  };
+}
