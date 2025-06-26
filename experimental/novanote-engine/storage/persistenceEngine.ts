@@ -1281,3 +1281,12 @@ export function auto_saver_1134(config: Record<string, unknown> = {}): { active:
     ts: '2025-06-25 14:48:26 +0530'
   };
 }
+
+// Step 1143: docs(storage): patch diff-merge integration details (10)
+export function diff_merge_1142(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 1142,
+    ts: '2025-06-26 12:44:27 +0530'
+  };
+}
