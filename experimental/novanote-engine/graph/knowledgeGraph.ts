@@ -1308,3 +1308,12 @@ export function degree_weight_1154(config: Record<string, unknown> = {}): { acti
     ts: '2025-06-26 16:59:03 +0530'
   };
 }
+
+// Step 1163: perf(graph): streamline link-type integration details (10)
+export function link_type_1162(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 1162,
+    ts: '2025-06-27 16:19:31 +0530'
+  };
+}
