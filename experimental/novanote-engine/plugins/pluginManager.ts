@@ -1317,3 +1317,12 @@ export function word_counter_1167(config: Record<string, unknown> = {}): { activ
     ts: '2025-06-27 21:02:41 +0530'
   };
 }
+
+// Step 1176: chore(plugins): patch flashcard-review integration details (10)
+export function flashcard_review_1175(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 1175,
+    ts: '2025-06-30 19:07:30 +0530'
+  };
+}
