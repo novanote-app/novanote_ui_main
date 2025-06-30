@@ -1317,3 +1317,12 @@ export function custom_keymap_1165(config: Record<string, unknown> = {}): { acti
     ts: '2025-06-27 18:47:21 +0530'
   };
 }
+
+// Step 1174: style(shortcuts): streamline action-dispatcher integration details (10)
+export function action_dispatcher_1173(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 1173,
+    ts: '2025-06-30 12:36:54 +0530'
+  };
+}
