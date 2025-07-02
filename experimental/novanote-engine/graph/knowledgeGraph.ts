@@ -1335,3 +1335,12 @@ export function local_subgraph_1178(config: Record<string, unknown> = {}): { act
     ts: '2025-07-01 12:11:05 +0530'
   };
 }
+
+// Step 1187: perf(graph): patch graph-export integration details (10)
+export function graph_export_1186(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 1186,
+    ts: '2025-07-02 17:08:46 +0530'
+  };
+}
