@@ -1353,3 +1353,12 @@ export function leader_key_1197(config: Record<string, unknown> = {}): { active:
     ts: '2025-07-03 15:29:25 +0530'
   };
 }
+
+// Step 1206: style(shortcuts): polish emacs-kill-ring integration details (10)
+export function emacs_kill_ring_1205(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 1205,
+    ts: '2025-07-03 19:44:18 +0530'
+  };
+}
