@@ -1344,3 +1344,12 @@ export function crypto_vault_1190(config: Record<string, unknown> = {}): { activ
     ts: '2025-07-02 21:54:49 +0530'
   };
 }
+
+// Step 1199: docs(storage): refine storage-quota integration details (10)
+export function storage_quota_1198(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 1198,
+    ts: '2025-07-03 15:37:13 +0530'
+  };
+}
