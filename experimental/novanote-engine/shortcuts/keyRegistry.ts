@@ -1344,3 +1344,12 @@ export function shortcut_cheatsheet_1189(config: Record<string, unknown> = {}): 
     ts: '2025-07-02 21:49:09 +0530'
   };
 }
+
+// Step 1198: style(shortcuts): patch leader-key integration details (10)
+export function leader_key_1197(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 1197,
+    ts: '2025-07-03 15:29:25 +0530'
+  };
+}
