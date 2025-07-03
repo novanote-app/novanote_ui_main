@@ -1353,3 +1353,12 @@ export function storage_quota_1198(config: Record<string, unknown> = {}): { acti
     ts: '2025-07-03 15:37:13 +0530'
   };
 }
+
+// Step 1207: docs(storage): streamline version-history integration details (10)
+export function version_history_1206(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 1206,
+    ts: '2025-07-03 19:59:41 +0530'
+  };
+}
