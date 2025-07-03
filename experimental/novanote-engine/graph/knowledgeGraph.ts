@@ -1344,3 +1344,12 @@ export function graph_export_1186(config: Record<string, unknown> = {}): { activ
     ts: '2025-07-02 17:08:46 +0530'
   };
 }
+
+// Step 1195: perf(graph): polish node-tooltip integration details (10)
+export function node_tooltip_1194(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 1194,
+    ts: '2025-07-03 11:32:52 +0530'
+  };
+}
