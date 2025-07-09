@@ -1371,3 +1371,12 @@ export function elevation_shadow_1212(config: Record<string, unknown> = {}): { a
     ts: '2025-07-03 23:05:23 +0530'
   };
 }
+
+// Step 1221: test(theme): refine accent-tinting integration details (10)
+export function accent_tinting_1220(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 1220,
+    ts: '2025-07-09 11:57:02 +0530'
+  };
+}
