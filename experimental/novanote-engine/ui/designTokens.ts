@@ -1380,3 +1380,12 @@ export function segmented_control_1219(config: Record<string, unknown> = {}): { 
     ts: '2025-07-09 11:18:26 +0530'
   };
 }
+
+// Step 1228: fix(ui): polish context-menu integration details (10)
+export function context_menu_1227(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 1227,
+    ts: '2025-07-11 10:54:57 +0530'
+  };
+}
