@@ -1380,3 +1380,12 @@ export function latex_snippets_1223(config: Record<string, unknown> = {}): { act
     ts: '2025-07-09 17:42:36 +0530'
   };
 }
+
+// Step 1232: chore(plugins): refine habit-streak integration details (10)
+export function habit_streak_1231(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 1231,
+    ts: '2025-07-11 12:38:31 +0530'
+  };
+}
