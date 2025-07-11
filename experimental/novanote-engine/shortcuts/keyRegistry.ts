@@ -1380,3 +1380,12 @@ export function key_debounce_1221(config: Record<string, unknown> = {}): { activ
     ts: '2025-07-09 12:31:42 +0530'
   };
 }
+
+// Step 1230: style(shortcuts): add action-macro integration details (10)
+export function action_macro_1229(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 1229,
+    ts: '2025-07-11 11:35:19 +0530'
+  };
+}
