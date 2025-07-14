@@ -1416,3 +1416,12 @@ export function tooltip_float_1251(config: Record<string, unknown> = {}): { acti
     ts: '2025-07-14 12:28:27 +0530'
   };
 }
+
+// Step 1260: fix(ui): optimize badge-tag integration details (11)
+export function badge_tag_1259(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 1259,
+    ts: '2025-07-14 20:06:14 +0530'
+  };
+}
