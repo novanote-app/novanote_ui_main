@@ -1416,3 +1416,12 @@ export function key_conflict_1253(config: Record<string, unknown> = {}): { activ
     ts: '2025-07-14 16:33:28 +0530'
   };
 }
+
+// Step 1262: style(shortcuts): streamline command-palette integration details (11)
+export function command_palette_1261(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 1261,
+    ts: '2025-07-14 21:13:02 +0530'
+  };
+}
