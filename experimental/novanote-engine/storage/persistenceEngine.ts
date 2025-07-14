@@ -1407,3 +1407,12 @@ export function auto_saver_1246(config: Record<string, unknown> = {}): { active:
     ts: '2025-07-11 22:00:59 +0530'
   };
 }
+
+// Step 1255: docs(storage): implement diff-merge integration details (11)
+export function diff_merge_1254(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 1254,
+    ts: '2025-07-14 16:40:49 +0530'
+  };
+}
