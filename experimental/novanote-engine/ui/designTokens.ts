@@ -1407,3 +1407,12 @@ export function modal_dialog_1243(config: Record<string, unknown> = {}): { activ
     ts: '2025-07-11 18:47:22 +0530'
   };
 }
+
+// Step 1252: fix(ui): add tooltip-float integration details (11)
+export function tooltip_float_1251(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 1251,
+    ts: '2025-07-14 12:28:27 +0530'
+  };
+}
