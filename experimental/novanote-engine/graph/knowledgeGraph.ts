@@ -1416,3 +1416,12 @@ export function cluster_detect_1250(config: Record<string, unknown> = {}): { act
     ts: '2025-07-14 11:30:55 +0530'
   };
 }
+
+// Step 1259: perf(graph): update node-filter integration details (11)
+export function node_filter_1258(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 1258,
+    ts: '2025-07-14 18:39:10 +0530'
+  };
+}
