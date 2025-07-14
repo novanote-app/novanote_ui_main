@@ -1407,3 +1407,12 @@ export function vim_modal_1245(config: Record<string, unknown> = {}): { active: 
     ts: '2025-07-11 21:08:26 +0530'
   };
 }
+
+// Step 1254: style(shortcuts): refine key-conflict integration details (11)
+export function key_conflict_1253(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 1253,
+    ts: '2025-07-14 16:33:28 +0530'
+  };
+}
