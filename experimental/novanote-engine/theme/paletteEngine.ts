@@ -1416,3 +1416,12 @@ export function contrast_wcag_1252(config: Record<string, unknown> = {}): { acti
     ts: '2025-07-14 14:59:05 +0530'
   };
 }
+
+// Step 1261: test(theme): polish font-scale integration details (11)
+export function font_scale_1260(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 1260,
+    ts: '2025-07-14 20:32:21 +0530'
+  };
+}
