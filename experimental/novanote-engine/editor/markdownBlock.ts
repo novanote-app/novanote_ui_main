@@ -1407,3 +1407,12 @@ export function code_highlight_1240(config: Record<string, unknown> = {}): { act
     ts: '2025-07-11 17:32:31 +0530'
   };
 }
+
+// Step 1249: feat(editor): optimize task-item integration details (11)
+export function task_item_1248(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 1248,
+    ts: '2025-07-14 09:38:40 +0530'
+  };
+}
