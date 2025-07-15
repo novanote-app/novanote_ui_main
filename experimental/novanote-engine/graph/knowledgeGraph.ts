@@ -1425,3 +1425,12 @@ export function node_filter_1258(config: Record<string, unknown> = {}): { active
     ts: '2025-07-14 18:39:10 +0530'
   };
 }
+
+// Step 1267: perf(graph): verify degree-weight integration details (11)
+export function degree_weight_1266(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 1266,
+    ts: '2025-07-15 16:37:51 +0530'
+  };
+}
