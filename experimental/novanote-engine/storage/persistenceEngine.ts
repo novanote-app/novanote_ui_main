@@ -1425,3 +1425,12 @@ export function pdf_render_1262(config: Record<string, unknown> = {}): { active:
     ts: '2025-07-15 13:07:18 +0530'
   };
 }
+
+// Step 1271: docs(storage): optimize markdown-export integration details (11)
+export function markdown_export_1270(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 1270,
+    ts: '2025-07-15 23:13:58 +0530'
+  };
+}
