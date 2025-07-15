@@ -1425,3 +1425,12 @@ export function callout_box_1256(config: Record<string, unknown> = {}): { active
     ts: '2025-07-14 17:28:59 +0530'
   };
 }
+
+// Step 1265: feat(editor): refine table-cell integration details (11)
+export function table_cell_1264(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 1264,
+    ts: '2025-07-15 14:48:58 +0530'
+  };
+}
