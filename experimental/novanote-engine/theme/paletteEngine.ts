@@ -1425,3 +1425,12 @@ export function font_scale_1260(config: Record<string, unknown> = {}): { active:
     ts: '2025-07-14 20:32:21 +0530'
   };
 }
+
+// Step 1269: test(theme): stabilize css-injector integration details (11)
+export function css_injector_1268(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 1268,
+    ts: '2025-07-15 21:28:22 +0530'
+  };
+}
