@@ -1461,3 +1461,12 @@ export function color_picker_1292(config: Record<string, unknown> = {}): { activ
     ts: '2025-07-17 19:13:42 +0530'
   };
 }
+
+// Step 1301: test(theme): enhance radius-tokens integration details (11)
+export function radius_tokens_1300(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 1300,
+    ts: '2025-07-17 22:58:55 +0530'
+  };
+}
