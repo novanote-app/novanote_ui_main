@@ -1434,3 +1434,12 @@ export function dropdown_menu_1267(config: Record<string, unknown> = {}): { acti
     ts: '2025-07-15 18:23:07 +0530'
   };
 }
+
+// Step 1276: fix(ui): refine slider-bar integration details (11)
+export function slider_bar_1275(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 1275,
+    ts: '2025-07-17 10:20:54 +0530'
+  };
+}
