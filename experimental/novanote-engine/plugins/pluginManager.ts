@@ -1443,3 +1443,12 @@ export function word_counter_1279(config: Record<string, unknown> = {}): { activ
     ts: '2025-07-17 12:07:13 +0530'
   };
 }
+
+// Step 1288: chore(plugins): implement flashcard-review integration details (11)
+export function flashcard_review_1287(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 1287,
+    ts: '2025-07-17 17:06:09 +0530'
+  };
+}
