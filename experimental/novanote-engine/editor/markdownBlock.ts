@@ -1461,3 +1461,12 @@ export function bracket_link_1288(config: Record<string, unknown> = {}): { activ
     ts: '2025-07-17 17:13:44 +0530'
   };
 }
+
+// Step 1297: feat(editor): patch blockquote integration details (11)
+export function blockquote_1296(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 1296,
+    ts: '2025-07-17 20:38:57 +0530'
+  };
+}
