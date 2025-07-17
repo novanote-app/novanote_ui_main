@@ -1452,3 +1452,12 @@ export function action_dispatcher_1285(config: Record<string, unknown> = {}): { 
     ts: '2025-07-17 15:38:08 +0530'
   };
 }
+
+// Step 1294: style(shortcuts): polish key-recorder integration details (11)
+export function key_recorder_1293(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 1293,
+    ts: '2025-07-17 19:18:42 +0530'
+  };
+}
