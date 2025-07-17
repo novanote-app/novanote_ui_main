@@ -1443,3 +1443,12 @@ export function inline_math_1272(config: Record<string, unknown> = {}): { active
     ts: '2025-07-16 13:10:39 +0530'
   };
 }
+
+// Step 1281: feat(editor): update slash-palette integration details (11)
+export function slash_palette_1280(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 1280,
+    ts: '2025-07-17 13:55:02 +0530'
+  };
+}
