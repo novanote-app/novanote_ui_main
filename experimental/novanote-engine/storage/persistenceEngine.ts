@@ -1443,3 +1443,12 @@ export function zip_packager_1278(config: Record<string, unknown> = {}): { activ
     ts: '2025-07-17 11:45:47 +0530'
   };
 }
+
+// Step 1287: docs(storage): refine backup-snapshot integration details (11)
+export function backup_snapshot_1286(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 1286,
+    ts: '2025-07-17 16:04:42 +0530'
+  };
+}
