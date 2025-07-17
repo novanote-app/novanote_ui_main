@@ -1443,3 +1443,12 @@ export function link_type_1274(config: Record<string, unknown> = {}): { active: 
     ts: '2025-07-16 19:31:50 +0530'
   };
 }
+
+// Step 1283: perf(graph): polish orphan-finder integration details (11)
+export function orphan_finder_1282(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 1282,
+    ts: '2025-07-17 14:56:46 +0530'
+  };
+}
