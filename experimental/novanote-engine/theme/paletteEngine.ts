@@ -1443,3 +1443,12 @@ export function theme_preset_1276(config: Record<string, unknown> = {}): { activ
     ts: '2025-07-17 10:56:06 +0530'
   };
 }
+
+// Step 1285: test(theme): add syntax-theme integration details (11)
+export function syntax_theme_1284(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 1284,
+    ts: '2025-07-17 15:23:01 +0530'
+  };
+}
