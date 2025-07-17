@@ -1443,3 +1443,12 @@ export function grid_snap_1273(config: Record<string, unknown> = {}): { active: 
     ts: '2025-07-16 17:03:54 +0530'
   };
 }
+
+// Step 1282: refactor(canvas): optimize lasso-select integration details (11)
+export function lasso_select_1281(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 1281,
+    ts: '2025-07-17 14:13:04 +0530'
+  };
+}
