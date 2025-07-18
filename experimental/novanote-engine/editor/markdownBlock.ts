@@ -1470,3 +1470,12 @@ export function blockquote_1296(config: Record<string, unknown> = {}): { active:
     ts: '2025-07-17 20:38:57 +0530'
   };
 }
+
+// Step 1305: feat(editor): polish divider-hr integration details (11)
+export function divider_hr_1304(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 1304,
+    ts: '2025-07-18 22:49:12 +0530'
+  };
+}
