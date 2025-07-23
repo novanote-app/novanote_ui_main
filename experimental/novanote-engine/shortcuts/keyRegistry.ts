@@ -1479,3 +1479,12 @@ export function leader_key_1309(config: Record<string, unknown> = {}): { active:
     ts: '2025-07-23 11:30:35 +0530'
   };
 }
+
+// Step 1318: style(shortcuts): add emacs-kill-ring integration details (11)
+export function emacs_kill_ring_1317(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 1317,
+    ts: '2025-07-23 16:55:21 +0530'
+  };
+}
