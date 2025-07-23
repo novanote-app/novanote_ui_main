@@ -1488,3 +1488,12 @@ export function footnote_def_1312(config: Record<string, unknown> = {}): { activ
     ts: '2025-07-23 14:23:02 +0530'
   };
 }
+
+// Step 1321: feat(editor): implement foldable-section integration details (11)
+export function foldable_section_1320(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 1320,
+    ts: '2025-07-23 19:21:07 +0530'
+  };
+}
