@@ -1479,3 +1479,12 @@ export function diagram_mermaid_1311(config: Record<string, unknown> = {}): { ac
     ts: '2025-07-23 14:13:05 +0530'
   };
 }
+
+// Step 1320: chore(plugins): refine epub-importer integration details (11)
+export function epub_importer_1319(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 1319,
+    ts: '2025-07-23 19:12:00 +0530'
+  };
+}
