@@ -1479,3 +1479,12 @@ export function divider_hr_1304(config: Record<string, unknown> = {}): { active:
     ts: '2025-07-18 22:49:12 +0530'
   };
 }
+
+// Step 1313: feat(editor): stabilize footnote-def integration details (11)
+export function footnote_def_1312(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 1312,
+    ts: '2025-07-23 14:23:02 +0530'
+  };
+}
