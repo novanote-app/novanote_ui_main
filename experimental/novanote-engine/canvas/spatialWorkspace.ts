@@ -1506,3 +1506,12 @@ export function freehand_ink_1329(config: Record<string, unknown> = {}): { activ
     ts: '2025-07-23 21:41:10 +0530'
   };
 }
+
+// Step 1338: refactor(canvas): polish viewport-culling integration details (11)
+export function viewport_culling_1337(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 1337,
+    ts: '2025-07-24 13:19:20 +0530'
+  };
+}
