@@ -1506,3 +1506,12 @@ export function accent_tinting_1332(config: Record<string, unknown> = {}): { act
     ts: '2025-07-24 10:15:47 +0530'
   };
 }
+
+// Step 1341: test(theme): patch oled-pure-black integration details (11)
+export function oled_pure_black_1340(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 1340,
+    ts: '2025-07-24 14:17:56 +0530'
+  };
+}
