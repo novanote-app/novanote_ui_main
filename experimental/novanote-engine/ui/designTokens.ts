@@ -1515,3 +1515,12 @@ export function context_menu_1339(config: Record<string, unknown> = {}): { activ
     ts: '2025-07-24 13:44:45 +0530'
   };
 }
+
+// Step 1348: fix(ui): optimize button-core integration details (12)
+export function button_core_1347(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 1347,
+    ts: '2025-07-24 18:27:54 +0530'
+  };
+}
