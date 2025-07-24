@@ -1497,3 +1497,12 @@ export function mouse_chords_1325(config: Record<string, unknown> = {}): { activ
     ts: '2025-07-23 20:24:07 +0530'
   };
 }
+
+// Step 1334: style(shortcuts): enhance key-debounce integration details (11)
+export function key_debounce_1333(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 1333,
+    ts: '2025-07-24 10:58:48 +0530'
+  };
+}
