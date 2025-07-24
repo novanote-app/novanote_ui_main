@@ -1506,3 +1506,12 @@ export function graph_search_1330(config: Record<string, unknown> = {}): { activ
     ts: '2025-07-23 21:51:47 +0530'
   };
 }
+
+// Step 1339: perf(graph): streamline density-metrics integration details (11)
+export function density_metrics_1338(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 1338,
+    ts: '2025-07-24 13:40:42 +0530'
+  };
+}
