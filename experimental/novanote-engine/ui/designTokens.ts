@@ -1506,3 +1506,12 @@ export function segmented_control_1331(config: Record<string, unknown> = {}): { 
     ts: '2025-07-24 09:40:46 +0530'
   };
 }
+
+// Step 1340: fix(ui): add context-menu integration details (11)
+export function context_menu_1339(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 1339,
+    ts: '2025-07-24 13:44:45 +0530'
+  };
+}
