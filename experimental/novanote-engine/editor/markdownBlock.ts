@@ -1524,3 +1524,12 @@ export function heading_parser_1344(config: Record<string, unknown> = {}): { act
     ts: '2025-07-24 15:16:57 +0530'
   };
 }
+
+// Step 1353: feat(editor): refine code-highlight integration details (12)
+export function code_highlight_1352(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 1352,
+    ts: '2025-07-24 20:46:47 +0530'
+  };
+}
