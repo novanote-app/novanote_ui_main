@@ -1533,3 +1533,12 @@ export function code_highlight_1352(config: Record<string, unknown> = {}): { act
     ts: '2025-07-24 20:46:47 +0530'
   };
 }
+
+// Step 1361: feat(editor): streamline task-item integration details (12)
+export function task_item_1360(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 1360,
+    ts: '2025-07-25 21:57:32 +0530'
+  };
+}
