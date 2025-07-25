@@ -1524,3 +1524,12 @@ export function chord_tracker_1349(config: Record<string, unknown> = {}): { acti
     ts: '2025-07-24 19:45:47 +0530'
   };
 }
+
+// Step 1358: style(shortcuts): update vim-modal integration details (12)
+export function vim_modal_1357(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 1357,
+    ts: '2025-07-25 14:06:58 +0530'
+  };
+}
