@@ -1533,3 +1533,12 @@ export function vim_modal_1357(config: Record<string, unknown> = {}): { active: 
     ts: '2025-07-25 14:06:58 +0530'
   };
 }
+
+// Step 1366: style(shortcuts): verify key-conflict integration details (12)
+export function key_conflict_1365(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 1365,
+    ts: '2025-07-29 12:50:28 +0530'
+  };
+}
