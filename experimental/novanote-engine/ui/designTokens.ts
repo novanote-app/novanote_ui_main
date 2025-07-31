@@ -1542,3 +1542,12 @@ export function tooltip_float_1363(config: Record<string, unknown> = {}): { acti
     ts: '2025-07-29 09:45:20 +0530'
   };
 }
+
+// Step 1372: fix(ui): streamline badge-tag integration details (12)
+export function badge_tag_1371(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 1371,
+    ts: '2025-07-31 12:43:30 +0530'
+  };
+}
