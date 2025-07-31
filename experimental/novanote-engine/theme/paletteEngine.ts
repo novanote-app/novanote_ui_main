@@ -1542,3 +1542,12 @@ export function contrast_wcag_1364(config: Record<string, unknown> = {}): { acti
     ts: '2025-07-29 11:49:09 +0530'
   };
 }
+
+// Step 1373: test(theme): add font-scale integration details (12)
+export function font_scale_1372(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 1372,
+    ts: '2025-07-31 15:24:05 +0530'
+  };
+}
