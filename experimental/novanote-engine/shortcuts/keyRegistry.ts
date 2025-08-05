@@ -1551,3 +1551,12 @@ export function command_palette_1373(config: Record<string, unknown> = {}): { ac
     ts: '2025-07-31 20:40:44 +0530'
   };
 }
+
+// Step 1382: style(shortcuts): polish platform-map integration details (12)
+export function platform_map_1381(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 1381,
+    ts: '2025-08-05 22:34:46 +0530'
+  };
+}
