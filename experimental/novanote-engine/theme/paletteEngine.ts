@@ -1551,3 +1551,12 @@ export function font_scale_1372(config: Record<string, unknown> = {}): { active:
     ts: '2025-07-31 15:24:05 +0530'
   };
 }
+
+// Step 1381: test(theme): optimize css-injector integration details (12)
+export function css_injector_1380(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 1380,
+    ts: '2025-08-05 20:53:51 +0530'
+  };
+}
