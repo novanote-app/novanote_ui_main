@@ -1569,3 +1569,12 @@ export function inline_math_1384(config: Record<string, unknown> = {}): { active
     ts: '2025-08-06 10:56:31 +0530'
   };
 }
+
+// Step 1393: feat(editor): polish slash-palette integration details (12)
+export function slash_palette_1392(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 1392,
+    ts: '2025-08-06 17:33:09 +0530'
+  };
+}
