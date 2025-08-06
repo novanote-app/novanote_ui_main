@@ -1560,3 +1560,12 @@ export function table_cell_1376(config: Record<string, unknown> = {}): { active:
     ts: '2025-08-05 14:19:17 +0530'
   };
 }
+
+// Step 1385: feat(editor): patch inline-math integration details (12)
+export function inline_math_1384(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 1384,
+    ts: '2025-08-06 10:56:31 +0530'
+  };
+}
