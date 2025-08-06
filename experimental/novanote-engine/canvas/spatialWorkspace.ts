@@ -1569,3 +1569,12 @@ export function grid_snap_1385(config: Record<string, unknown> = {}): { active: 
     ts: '2025-08-06 11:10:32 +0530'
   };
 }
+
+// Step 1394: refactor(canvas): streamline lasso-select integration details (12)
+export function lasso_select_1393(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 1393,
+    ts: '2025-08-06 17:48:16 +0530'
+  };
+}
