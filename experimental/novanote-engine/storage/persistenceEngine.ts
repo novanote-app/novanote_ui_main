@@ -1560,3 +1560,12 @@ export function markdown_export_1382(config: Record<string, unknown> = {}): { ac
     ts: '2025-08-06 09:34:23 +0530'
   };
 }
+
+// Step 1391: docs(storage): update zip-packager integration details (12)
+export function zip_packager_1390(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 1390,
+    ts: '2025-08-06 15:35:15 +0530'
+  };
+}
