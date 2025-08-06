@@ -1569,3 +1569,12 @@ export function theme_preset_1388(config: Record<string, unknown> = {}): { activ
     ts: '2025-08-06 14:57:38 +0530'
   };
 }
+
+// Step 1397: test(theme): refine syntax-theme integration details (12)
+export function syntax_theme_1396(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 1396,
+    ts: '2025-08-06 19:00:51 +0530'
+  };
+}
