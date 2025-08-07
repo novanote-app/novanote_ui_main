@@ -1578,3 +1578,12 @@ export function backup_snapshot_1398(config: Record<string, unknown> = {}): { ac
     ts: '2025-08-06 21:21:30 +0530'
   };
 }
+
+// Step 1407: docs(storage): patch local-fallback integration details (12)
+export function local_fallback_1406(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 1406,
+    ts: '2025-08-07 12:57:49 +0530'
+  };
+}
