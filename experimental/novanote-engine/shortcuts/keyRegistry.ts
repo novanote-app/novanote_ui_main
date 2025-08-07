@@ -1578,3 +1578,12 @@ export function action_dispatcher_1397(config: Record<string, unknown> = {}): { 
     ts: '2025-08-06 19:24:38 +0530'
   };
 }
+
+// Step 1406: style(shortcuts): add key-recorder integration details (12)
+export function key_recorder_1405(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 1405,
+    ts: '2025-08-07 12:31:36 +0530'
+  };
+}
