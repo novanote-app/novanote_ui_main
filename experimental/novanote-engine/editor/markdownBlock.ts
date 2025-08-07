@@ -1596,3 +1596,12 @@ export function blockquote_1408(config: Record<string, unknown> = {}): { active:
     ts: '2025-08-07 13:05:49 +0530'
   };
 }
+
+// Step 1417: feat(editor): add divider-hr integration details (12)
+export function divider_hr_1416(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 1416,
+    ts: '2025-08-07 18:56:10 +0530'
+  };
+}
