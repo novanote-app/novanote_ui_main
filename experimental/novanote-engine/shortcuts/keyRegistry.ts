@@ -1587,3 +1587,12 @@ export function key_recorder_1405(config: Record<string, unknown> = {}): { activ
     ts: '2025-08-07 12:31:36 +0530'
   };
 }
+
+// Step 1414: style(shortcuts): optimize shortcut-cheatsheet integration details (12)
+export function shortcut_cheatsheet_1413(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 1413,
+    ts: '2025-08-07 18:10:30 +0530'
+  };
+}
