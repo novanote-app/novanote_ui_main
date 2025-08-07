@@ -1596,3 +1596,12 @@ export function shortcut_cheatsheet_1413(config: Record<string, unknown> = {}): 
     ts: '2025-08-07 18:10:30 +0530'
   };
 }
+
+// Step 1422: style(shortcuts): enhance leader-key integration details (12)
+export function leader_key_1421(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 1421,
+    ts: '2025-08-07 22:58:19 +0530'
+  };
+}
