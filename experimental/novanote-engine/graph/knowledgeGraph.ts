@@ -1596,3 +1596,12 @@ export function graph_export_1410(config: Record<string, unknown> = {}): { activ
     ts: '2025-08-07 14:05:19 +0530'
   };
 }
+
+// Step 1419: perf(graph): refine node-tooltip integration details (12)
+export function node_tooltip_1418(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 1418,
+    ts: '2025-08-07 20:08:05 +0530'
+  };
+}
