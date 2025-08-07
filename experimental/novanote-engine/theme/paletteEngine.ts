@@ -1578,3 +1578,12 @@ export function syntax_theme_1396(config: Record<string, unknown> = {}): { activ
     ts: '2025-08-06 19:00:51 +0530'
   };
 }
+
+// Step 1405: test(theme): streamline color-picker integration details (12)
+export function color_picker_1404(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 1404,
+    ts: '2025-08-07 12:23:31 +0530'
+  };
+}
