@@ -1596,3 +1596,12 @@ export function node_resizer_1409(config: Record<string, unknown> = {}): { activ
     ts: '2025-08-07 13:35:03 +0530'
   };
 }
+
+// Step 1418: refactor(canvas): patch pan-momentum integration details (12)
+export function pan_momentum_1417(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 1417,
+    ts: '2025-08-07 19:33:46 +0530'
+  };
+}
