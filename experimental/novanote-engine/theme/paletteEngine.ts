@@ -1596,3 +1596,12 @@ export function radius_tokens_1412(config: Record<string, unknown> = {}): { acti
     ts: '2025-08-07 16:51:55 +0530'
   };
 }
+
+// Step 1421: test(theme): verify motion-tokens integration details (12)
+export function motion_tokens_1420(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 1420,
+    ts: '2025-08-07 22:56:05 +0530'
+  };
+}
