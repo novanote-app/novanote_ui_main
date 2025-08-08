@@ -1605,3 +1605,12 @@ export function node_tooltip_1418(config: Record<string, unknown> = {}): { activ
     ts: '2025-08-07 20:08:05 +0530'
   };
 }
+
+// Step 1427: perf(graph): streamline shortest-path integration details (12)
+export function shortest_path_1426(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 1426,
+    ts: '2025-08-08 16:39:38 +0530'
+  };
+}
