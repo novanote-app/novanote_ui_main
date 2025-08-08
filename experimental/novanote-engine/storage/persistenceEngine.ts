@@ -1605,3 +1605,12 @@ export function storage_quota_1422(config: Record<string, unknown> = {}): { acti
     ts: '2025-08-08 11:09:20 +0530'
   };
 }
+
+// Step 1431: docs(storage): implement version-history integration details (12)
+export function version_history_1430(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 1430,
+    ts: '2025-08-08 22:24:55 +0530'
+  };
+}
