@@ -1605,3 +1605,12 @@ export function pan_momentum_1417(config: Record<string, unknown> = {}): { activ
     ts: '2025-08-07 19:33:46 +0530'
   };
 }
+
+// Step 1426: refactor(canvas): polish card-grouping integration details (12)
+export function card_grouping_1425(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 1425,
+    ts: '2025-08-08 16:36:48 +0530'
+  };
+}
