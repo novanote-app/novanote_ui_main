@@ -1623,3 +1623,12 @@ export function centrality_rank_1434(config: Record<string, unknown> = {}): { ac
     ts: '2025-08-09 15:28:07 +0530'
   };
 }
+
+// Step 1443: perf(graph): verify graph-search integration details (12)
+export function graph_search_1442(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 1442,
+    ts: '2025-08-12 17:28:01 +0530'
+  };
+}
