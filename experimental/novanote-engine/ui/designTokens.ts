@@ -1623,3 +1623,12 @@ export function skeleton_loader_1435(config: Record<string, unknown> = {}): { ac
     ts: '2025-08-12 10:15:06 +0530'
   };
 }
+
+// Step 1444: fix(ui): enhance segmented-control integration details (12)
+export function segmented_control_1443(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 1443,
+    ts: '2025-08-12 18:17:57 +0530'
+  };
+}
