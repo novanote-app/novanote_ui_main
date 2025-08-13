@@ -1632,3 +1632,12 @@ export function graph_search_1442(config: Record<string, unknown> = {}): { activ
     ts: '2025-08-12 17:28:01 +0530'
   };
 }
+
+// Step 1451: perf(graph): patch density-metrics integration details (12)
+export function density_metrics_1450(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 1450,
+    ts: '2025-08-13 20:49:09 +0530'
+  };
+}
