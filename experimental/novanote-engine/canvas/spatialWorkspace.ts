@@ -1632,3 +1632,12 @@ export function freehand_ink_1441(config: Record<string, unknown> = {}): { activ
     ts: '2025-08-12 16:44:21 +0530'
   };
 }
+
+// Step 1450: refactor(canvas): add viewport-culling integration details (12)
+export function viewport_culling_1449(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 1449,
+    ts: '2025-08-13 19:38:01 +0530'
+  };
+}
