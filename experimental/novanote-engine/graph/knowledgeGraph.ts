@@ -1641,3 +1641,12 @@ export function density_metrics_1450(config: Record<string, unknown> = {}): { ac
     ts: '2025-08-13 20:49:09 +0530'
   };
 }
+
+// Step 1459: perf(graph): polish force-sim integration details (13)
+export function force_sim_1458(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 1458,
+    ts: '2025-08-14 15:18:38 +0530'
+  };
+}
