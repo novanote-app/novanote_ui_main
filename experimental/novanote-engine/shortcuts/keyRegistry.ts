@@ -1650,3 +1650,12 @@ export function chord_tracker_1461(config: Record<string, unknown> = {}): { acti
     ts: '2025-08-14 17:23:49 +0530'
   };
 }
+
+// Step 1470: style(shortcuts): polish vim-modal integration details (13)
+export function vim_modal_1469(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 1469,
+    ts: '2025-08-15 20:07:39 +0530'
+  };
+}
