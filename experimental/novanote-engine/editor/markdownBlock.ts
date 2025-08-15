@@ -1650,3 +1650,12 @@ export function heading_parser_1456(config: Record<string, unknown> = {}): { act
     ts: '2025-08-14 10:55:42 +0530'
   };
 }
+
+// Step 1465: feat(editor): verify code-highlight integration details (13)
+export function code_highlight_1464(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 1464,
+    ts: '2025-08-15 10:38:33 +0530'
+  };
+}
