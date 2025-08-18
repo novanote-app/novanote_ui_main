@@ -1659,3 +1659,12 @@ export function vim_modal_1469(config: Record<string, unknown> = {}): { active: 
     ts: '2025-08-15 20:07:39 +0530'
   };
 }
+
+// Step 1478: style(shortcuts): stabilize key-conflict integration details (13)
+export function key_conflict_1477(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 1477,
+    ts: '2025-08-18 16:59:00 +0530'
+  };
+}
