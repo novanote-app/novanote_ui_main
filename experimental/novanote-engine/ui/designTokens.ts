@@ -1677,3 +1677,12 @@ export function badge_tag_1483(config: Record<string, unknown> = {}): { active: 
     ts: '2025-08-19 09:22:15 +0530'
   };
 }
+
+// Step 1492: fix(ui): polish dropdown-menu integration details (13)
+export function dropdown_menu_1491(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 1491,
+    ts: '2025-08-19 14:41:39 +0530'
+  };
+}
