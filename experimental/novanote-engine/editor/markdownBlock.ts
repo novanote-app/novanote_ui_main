@@ -1677,3 +1677,12 @@ export function callout_box_1480(config: Record<string, unknown> = {}): { active
     ts: '2025-08-18 20:47:35 +0530'
   };
 }
+
+// Step 1489: feat(editor): stabilize table-cell integration details (13)
+export function table_cell_1488(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 1488,
+    ts: '2025-08-19 12:09:57 +0530'
+  };
+}
