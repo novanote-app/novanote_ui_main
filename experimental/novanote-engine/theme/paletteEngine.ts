@@ -1677,3 +1677,12 @@ export function font_scale_1484(config: Record<string, unknown> = {}): { active:
     ts: '2025-08-19 09:54:36 +0530'
   };
 }
+
+// Step 1493: test(theme): streamline css-injector integration details (13)
+export function css_injector_1492(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 1492,
+    ts: '2025-08-19 16:21:43 +0530'
+  };
+}
