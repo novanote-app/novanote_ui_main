@@ -1677,3 +1677,12 @@ export function pdf_render_1486(config: Record<string, unknown> = {}): { active:
     ts: '2025-08-19 10:35:26 +0530'
   };
 }
+
+// Step 1495: docs(storage): patch markdown-export integration details (13)
+export function markdown_export_1494(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 1494,
+    ts: '2025-08-19 19:08:10 +0530'
+  };
+}
