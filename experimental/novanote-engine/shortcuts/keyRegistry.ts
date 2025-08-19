@@ -1677,3 +1677,12 @@ export function command_palette_1485(config: Record<string, unknown> = {}): { ac
     ts: '2025-08-19 10:20:01 +0530'
   };
 }
+
+// Step 1494: style(shortcuts): add platform-map integration details (13)
+export function platform_map_1493(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 1493,
+    ts: '2025-08-19 18:46:05 +0530'
+  };
+}
