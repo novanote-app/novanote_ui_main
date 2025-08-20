@@ -1686,3 +1686,12 @@ export function table_cell_1488(config: Record<string, unknown> = {}): { active:
     ts: '2025-08-19 12:09:57 +0530'
   };
 }
+
+// Step 1497: feat(editor): implement inline-math integration details (13)
+export function inline_math_1496(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 1496,
+    ts: '2025-08-20 09:17:53 +0530'
+  };
+}
