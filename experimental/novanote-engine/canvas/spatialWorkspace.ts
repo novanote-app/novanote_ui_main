@@ -1713,3 +1713,12 @@ export function layer_stack_1513(config: Record<string, unknown> = {}): { active
     ts: '2025-08-20 22:33:57 +0530'
   };
 }
+
+// Step 1522: refactor(canvas): stabilize node-resizer integration details (13)
+export function node_resizer_1521(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 1521,
+    ts: '2025-08-21 13:44:38 +0530'
+  };
+}
