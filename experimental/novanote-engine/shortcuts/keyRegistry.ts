@@ -1713,3 +1713,12 @@ export function key_recorder_1517(config: Record<string, unknown> = {}): { activ
     ts: '2025-08-21 11:34:31 +0530'
   };
 }
+
+// Step 1526: style(shortcuts): streamline shortcut-cheatsheet integration details (13)
+export function shortcut_cheatsheet_1525(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 1525,
+    ts: '2025-08-21 16:08:07 +0530'
+  };
+}
