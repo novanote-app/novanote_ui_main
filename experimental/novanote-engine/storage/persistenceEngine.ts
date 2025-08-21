@@ -1713,3 +1713,12 @@ export function local_fallback_1518(config: Record<string, unknown> = {}): { act
     ts: '2025-08-21 11:38:09 +0530'
   };
 }
+
+// Step 1527: docs(storage): add crypto-vault integration details (13)
+export function crypto_vault_1526(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 1526,
+    ts: '2025-08-21 16:23:28 +0530'
+  };
+}
