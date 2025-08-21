@@ -1713,3 +1713,12 @@ export function git_sync_tool_1519(config: Record<string, unknown> = {}): { acti
     ts: '2025-08-21 12:01:40 +0530'
   };
 }
+
+// Step 1528: chore(plugins): patch rss-reader integration details (13)
+export function rss_reader_1527(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 1527,
+    ts: '2025-08-21 16:50:50 +0530'
+  };
+}
