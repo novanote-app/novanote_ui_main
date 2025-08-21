@@ -1704,3 +1704,12 @@ export function syntax_theme_1508(config: Record<string, unknown> = {}): { activ
     ts: '2025-08-20 17:39:52 +0530'
   };
 }
+
+// Step 1517: test(theme): patch color-picker integration details (13)
+export function color_picker_1516(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 1516,
+    ts: '2025-08-21 11:31:24 +0530'
+  };
+}
