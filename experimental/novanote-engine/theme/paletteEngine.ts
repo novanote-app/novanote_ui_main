@@ -1713,3 +1713,12 @@ export function color_picker_1516(config: Record<string, unknown> = {}): { activ
     ts: '2025-08-21 11:31:24 +0530'
   };
 }
+
+// Step 1525: test(theme): polish radius-tokens integration details (13)
+export function radius_tokens_1524(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 1524,
+    ts: '2025-08-21 14:09:55 +0530'
+  };
+}
