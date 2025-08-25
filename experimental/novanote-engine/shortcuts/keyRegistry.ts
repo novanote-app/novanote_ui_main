@@ -1731,3 +1731,12 @@ export function leader_key_1533(config: Record<string, unknown> = {}): { active:
     ts: '2025-08-21 21:45:19 +0530'
   };
 }
+
+// Step 1542: style(shortcuts): verify emacs-kill-ring integration details (13)
+export function emacs_kill_ring_1541(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 1541,
+    ts: '2025-08-25 18:41:53 +0530'
+  };
+}
