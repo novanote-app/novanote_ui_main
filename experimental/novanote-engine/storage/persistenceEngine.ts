@@ -1731,3 +1731,12 @@ export function storage_quota_1534(config: Record<string, unknown> = {}): { acti
     ts: '2025-08-21 22:09:08 +0530'
   };
 }
+
+// Step 1543: docs(storage): enhance version-history integration details (13)
+export function version_history_1542(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 1542,
+    ts: '2025-08-25 19:31:17 +0530'
+  };
+}
