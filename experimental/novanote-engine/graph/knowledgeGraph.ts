@@ -1740,3 +1740,12 @@ export function shortest_path_1538(config: Record<string, unknown> = {}): { acti
     ts: '2025-08-25 14:58:37 +0530'
   };
 }
+
+// Step 1547: perf(graph): polish centrality-rank integration details (13)
+export function centrality_rank_1546(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 1546,
+    ts: '2025-08-26 09:55:07 +0530'
+  };
+}
