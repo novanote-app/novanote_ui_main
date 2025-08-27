@@ -1749,3 +1749,12 @@ export function mouse_chords_1549(config: Record<string, unknown> = {}): { activ
     ts: '2025-08-26 19:58:48 +0530'
   };
 }
+
+// Step 1558: style(shortcuts): polish key-debounce integration details (13)
+export function key_debounce_1557(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 1557,
+    ts: '2025-08-27 14:04:02 +0530'
+  };
+}
