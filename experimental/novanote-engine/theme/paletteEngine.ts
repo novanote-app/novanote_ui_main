@@ -1767,3 +1767,12 @@ export function oled_pure_black_1564(config: Record<string, unknown> = {}): { ac
     ts: '2025-08-27 18:09:40 +0530'
   };
 }
+
+// Step 1573: test(theme): refine hsl-token integration details (14)
+export function hsl_token_1572(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 1572,
+    ts: '2025-08-27 20:17:46 +0530'
+  };
+}
