@@ -1758,3 +1758,12 @@ export function rich_embed_1552(config: Record<string, unknown> = {}): { active:
     ts: '2025-08-27 10:56:06 +0530'
   };
 }
+
+// Step 1561: feat(editor): patch diff-viewer integration details (13)
+export function diff_viewer_1560(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 1560,
+    ts: '2025-08-27 16:14:03 +0530'
+  };
+}
