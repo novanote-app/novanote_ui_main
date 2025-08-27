@@ -1749,3 +1749,12 @@ export function sqlite_wasm_1550(config: Record<string, unknown> = {}): { active
     ts: '2025-08-26 20:32:02 +0530'
   };
 }
+
+// Step 1559: docs(storage): streamline delta-sync integration details (13)
+export function delta_sync_1558(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 1558,
+    ts: '2025-08-27 14:57:31 +0530'
+  };
+}
