@@ -1767,3 +1767,12 @@ export function cache_lru_1566(config: Record<string, unknown> = {}): { active: 
     ts: '2025-08-27 18:20:43 +0530'
   };
 }
+
+// Step 1575: docs(storage): verify indexed-db integration details (14)
+export function indexed_db_1574(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 1574,
+    ts: '2025-08-27 21:41:10 +0530'
+  };
+}
