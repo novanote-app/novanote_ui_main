@@ -1767,3 +1767,12 @@ export function context_menu_1563(config: Record<string, unknown> = {}): { activ
     ts: '2025-08-27 17:40:41 +0530'
   };
 }
+
+// Step 1572: fix(ui): patch button-core integration details (14)
+export function button_core_1571(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 1571,
+    ts: '2025-08-27 19:34:16 +0530'
+  };
+}
