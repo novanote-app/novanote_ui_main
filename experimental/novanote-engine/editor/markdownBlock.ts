@@ -1767,3 +1767,12 @@ export function diff_viewer_1560(config: Record<string, unknown> = {}): { active
     ts: '2025-08-27 16:14:03 +0530'
   };
 }
+
+// Step 1569: feat(editor): polish heading-parser integration details (14)
+export function heading_parser_1568(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 1568,
+    ts: '2025-08-27 18:55:41 +0530'
+  };
+}
