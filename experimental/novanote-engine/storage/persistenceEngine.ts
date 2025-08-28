@@ -1785,3 +1785,12 @@ export function auto_saver_1582(config: Record<string, unknown> = {}): { active:
     ts: '2025-08-28 11:57:20 +0530'
   };
 }
+
+// Step 1591: docs(storage): polish diff-merge integration details (14)
+export function diff_merge_1590(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 1590,
+    ts: '2025-08-28 16:30:46 +0530'
+  };
+}
