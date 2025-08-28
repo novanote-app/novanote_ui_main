@@ -1785,3 +1785,12 @@ export function modal_dialog_1579(config: Record<string, unknown> = {}): { activ
     ts: '2025-08-28 10:10:31 +0530'
   };
 }
+
+// Step 1588: fix(ui): stabilize tooltip-float integration details (14)
+export function tooltip_float_1587(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 1587,
+    ts: '2025-08-28 15:35:08 +0530'
+  };
+}
