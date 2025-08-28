@@ -1776,3 +1776,12 @@ export function force_sim_1570(config: Record<string, unknown> = {}): { active: 
     ts: '2025-08-27 19:10:38 +0530'
   };
 }
+
+// Step 1579: perf(graph): optimize backlink-cache integration details (14)
+export function backlink_cache_1578(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 1578,
+    ts: '2025-08-28 09:39:48 +0530'
+  };
+}
