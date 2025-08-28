@@ -1785,3 +1785,12 @@ export function code_highlight_1576(config: Record<string, unknown> = {}): { act
     ts: '2025-08-27 22:56:50 +0530'
   };
 }
+
+// Step 1585: feat(editor): implement task-item integration details (14)
+export function task_item_1584(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 1584,
+    ts: '2025-08-28 13:30:41 +0530'
+  };
+}
