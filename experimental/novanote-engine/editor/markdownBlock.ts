@@ -1794,3 +1794,12 @@ export function task_item_1584(config: Record<string, unknown> = {}): { active: 
     ts: '2025-08-28 13:30:41 +0530'
   };
 }
+
+// Step 1593: feat(editor): add callout-box integration details (14)
+export function callout_box_1592(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 1592,
+    ts: '2025-08-28 18:42:26 +0530'
+  };
+}
