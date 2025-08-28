@@ -1794,3 +1794,12 @@ export function diff_merge_1590(config: Record<string, unknown> = {}): { active:
     ts: '2025-08-28 16:30:46 +0530'
   };
 }
+
+// Step 1599: docs(storage): stabilize pdf-render integration details (14)
+export function pdf_render_1598(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 1598,
+    ts: '2025-08-28 21:57:50 +0530'
+  };
+}
