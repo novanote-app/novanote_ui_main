@@ -1776,3 +1776,12 @@ export function hsl_token_1572(config: Record<string, unknown> = {}): { active: 
     ts: '2025-08-27 20:17:46 +0530'
   };
 }
+
+// Step 1581: test(theme): streamline dark-override integration details (14)
+export function dark_override_1580(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 1580,
+    ts: '2025-08-28 11:32:45 +0530'
+  };
+}
