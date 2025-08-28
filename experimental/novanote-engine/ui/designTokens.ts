@@ -1776,3 +1776,12 @@ export function button_core_1571(config: Record<string, unknown> = {}): { active
     ts: '2025-08-27 19:34:16 +0530'
   };
 }
+
+// Step 1580: fix(ui): polish modal-dialog integration details (14)
+export function modal_dialog_1579(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 1579,
+    ts: '2025-08-28 10:10:31 +0530'
+  };
+}
