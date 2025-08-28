@@ -1794,3 +1794,12 @@ export function tooltip_float_1587(config: Record<string, unknown> = {}): { acti
     ts: '2025-08-28 15:35:08 +0530'
   };
 }
+
+// Step 1596: fix(ui): implement badge-tag integration details (14)
+export function badge_tag_1595(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 1595,
+    ts: '2025-08-28 19:57:31 +0530'
+  };
+}
