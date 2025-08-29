@@ -1803,3 +1803,12 @@ export function command_palette_1597(config: Record<string, unknown> = {}): { ac
     ts: '2025-08-28 21:50:43 +0530'
   };
 }
+
+// Step 1606: style(shortcuts): refine platform-map integration details (14)
+export function platform_map_1605(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 1605,
+    ts: '2025-08-29 11:15:16 +0530'
+  };
+}
