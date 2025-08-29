@@ -1821,3 +1821,12 @@ export function theme_preset_1612(config: Record<string, unknown> = {}): { activ
     ts: '2025-08-29 18:11:00 +0530'
   };
 }
+
+// Step 1621: test(theme): stabilize syntax-theme integration details (14)
+export function syntax_theme_1620(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 1620,
+    ts: '2025-08-29 22:09:57 +0530'
+  };
+}
