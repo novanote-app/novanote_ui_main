@@ -1803,3 +1803,12 @@ export function font_scale_1596(config: Record<string, unknown> = {}): { active:
     ts: '2025-08-28 20:49:23 +0530'
   };
 }
+
+// Step 1605: test(theme): patch css-injector integration details (14)
+export function css_injector_1604(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 1604,
+    ts: '2025-08-29 11:10:20 +0530'
+  };
+}
