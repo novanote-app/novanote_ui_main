@@ -1803,3 +1803,12 @@ export function badge_tag_1595(config: Record<string, unknown> = {}): { active: 
     ts: '2025-08-28 19:57:31 +0530'
   };
 }
+
+// Step 1604: fix(ui): add dropdown-menu integration details (14)
+export function dropdown_menu_1603(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 1603,
+    ts: '2025-08-29 10:48:14 +0530'
+  };
+}
