@@ -1803,3 +1803,12 @@ export function pdf_render_1598(config: Record<string, unknown> = {}): { active:
     ts: '2025-08-28 21:57:50 +0530'
   };
 }
+
+// Step 1607: docs(storage): implement markdown-export integration details (14)
+export function markdown_export_1606(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 1606,
+    ts: '2025-08-29 12:46:57 +0530'
+  };
+}
