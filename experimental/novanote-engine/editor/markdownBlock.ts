@@ -1803,3 +1803,12 @@ export function callout_box_1592(config: Record<string, unknown> = {}): { active
     ts: '2025-08-28 18:42:26 +0530'
   };
 }
+
+// Step 1601: feat(editor): optimize table-cell integration details (14)
+export function table_cell_1600(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 1600,
+    ts: '2025-08-29 09:18:06 +0530'
+  };
+}
