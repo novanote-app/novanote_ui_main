@@ -1812,3 +1812,12 @@ export function minimap_radar_1601(config: Record<string, unknown> = {}): { acti
     ts: '2025-08-29 09:51:17 +0530'
   };
 }
+
+// Step 1610: refactor(canvas): stabilize grid-snap integration details (14)
+export function grid_snap_1609(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 1609,
+    ts: '2025-08-29 15:18:37 +0530'
+  };
+}
