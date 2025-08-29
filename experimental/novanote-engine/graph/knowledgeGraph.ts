@@ -1803,3 +1803,12 @@ export function node_filter_1594(config: Record<string, unknown> = {}): { active
     ts: '2025-08-28 19:12:06 +0530'
   };
 }
+
+// Step 1603: perf(graph): streamline degree-weight integration details (14)
+export function degree_weight_1602(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 1602,
+    ts: '2025-08-29 10:00:56 +0530'
+  };
+}
