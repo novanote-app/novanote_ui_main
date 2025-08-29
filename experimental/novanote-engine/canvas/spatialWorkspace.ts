@@ -1803,3 +1803,12 @@ export function spatial_hash_1593(config: Record<string, unknown> = {}): { activ
     ts: '2025-08-28 19:02:57 +0530'
   };
 }
+
+// Step 1602: refactor(canvas): polish minimap-radar integration details (14)
+export function minimap_radar_1601(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 1601,
+    ts: '2025-08-29 09:51:17 +0530'
+  };
+}
