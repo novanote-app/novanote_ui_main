@@ -1830,3 +1830,12 @@ export function toggle_switch_1619(config: Record<string, unknown> = {}): { acti
     ts: '2025-08-29 21:43:16 +0530'
   };
 }
+
+// Step 1628: fix(ui): refine tab-list integration details (14)
+export function tab_list_1627(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 1627,
+    ts: '2025-09-02 15:07:02 +0530'
+  };
+}
