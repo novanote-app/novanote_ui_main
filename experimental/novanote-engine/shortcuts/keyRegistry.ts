@@ -1839,3 +1839,12 @@ export function key_recorder_1629(config: Record<string, unknown> = {}): { activ
     ts: '2025-09-02 20:38:09 +0530'
   };
 }
+
+// Step 1638: style(shortcuts): patch shortcut-cheatsheet integration details (14)
+export function shortcut_cheatsheet_1637(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 1637,
+    ts: '2025-09-04 13:44:43 +0530'
+  };
+}
