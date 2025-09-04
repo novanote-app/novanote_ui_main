@@ -1839,3 +1839,12 @@ export function local_subgraph_1626(config: Record<string, unknown> = {}): { act
     ts: '2025-08-30 22:25:27 +0530'
   };
 }
+
+// Step 1635: perf(graph): polish graph-export integration details (14)
+export function graph_export_1634(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 1634,
+    ts: '2025-09-04 13:11:33 +0530'
+  };
+}
