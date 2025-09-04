@@ -1839,3 +1839,12 @@ export function layer_stack_1625(config: Record<string, unknown> = {}): { active
     ts: '2025-08-30 16:31:49 +0530'
   };
 }
+
+// Step 1634: refactor(canvas): optimize node-resizer integration details (14)
+export function node_resizer_1633(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 1633,
+    ts: '2025-09-04 11:37:31 +0530'
+  };
+}
