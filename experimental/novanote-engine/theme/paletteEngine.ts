@@ -1839,3 +1839,12 @@ export function color_picker_1628(config: Record<string, unknown> = {}): { activ
     ts: '2025-09-02 17:21:37 +0530'
   };
 }
+
+// Step 1637: test(theme): add radius-tokens integration details (14)
+export function radius_tokens_1636(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 1636,
+    ts: '2025-09-04 13:31:48 +0530'
+  };
+}
