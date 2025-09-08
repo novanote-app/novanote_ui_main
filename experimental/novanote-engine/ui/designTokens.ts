@@ -1857,3 +1857,12 @@ export function popover_card_1643(config: Record<string, unknown> = {}): { activ
     ts: '2025-09-04 22:54:36 +0530'
   };
 }
+
+// Step 1652: fix(ui): verify avatar-stack integration details (14)
+export function avatar_stack_1651(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 1651,
+    ts: '2025-09-08 20:11:49 +0530'
+  };
+}
