@@ -1848,3 +1848,12 @@ export function shortcut_cheatsheet_1637(config: Record<string, unknown> = {}): 
     ts: '2025-09-04 13:44:43 +0530'
   };
 }
+
+// Step 1646: style(shortcuts): polish leader-key integration details (14)
+export function leader_key_1645(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 1645,
+    ts: '2025-09-08 12:08:08 +0530'
+  };
+}
