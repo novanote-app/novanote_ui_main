@@ -1848,3 +1848,12 @@ export function crypto_vault_1638(config: Record<string, unknown> = {}): { activ
     ts: '2025-09-04 16:14:42 +0530'
   };
 }
+
+// Step 1647: docs(storage): streamline storage-quota integration details (14)
+export function storage_quota_1646(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 1646,
+    ts: '2025-09-08 16:55:10 +0530'
+  };
+}
