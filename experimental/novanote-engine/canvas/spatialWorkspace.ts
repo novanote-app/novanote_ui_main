@@ -1866,3 +1866,12 @@ export function card_grouping_1649(config: Record<string, unknown> = {}): { acti
     ts: '2025-09-08 19:18:38 +0530'
   };
 }
+
+// Step 1658: refactor(canvas): streamline alignment-guides integration details (14)
+export function alignment_guides_1657(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 1657,
+    ts: '2025-09-09 12:53:44 +0530'
+  };
+}
