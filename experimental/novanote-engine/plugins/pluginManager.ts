@@ -1875,3 +1875,12 @@ export function audio_dictate_1663(config: Record<string, unknown> = {}): { acti
     ts: '2025-09-10 12:36:03 +0530'
   };
 }
+
+// Step 1672: chore(plugins): refine latex-snippets integration details (14)
+export function latex_snippets_1671(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 1671,
+    ts: '2025-09-12 21:06:05 +0530'
+  };
+}
