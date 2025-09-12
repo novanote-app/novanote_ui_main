@@ -1875,3 +1875,12 @@ export function mouse_chords_1661(config: Record<string, unknown> = {}): { activ
     ts: '2025-09-09 19:05:48 +0530'
   };
 }
+
+// Step 1670: style(shortcuts): add key-debounce integration details (14)
+export function key_debounce_1669(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 1669,
+    ts: '2025-09-12 13:48:09 +0530'
+  };
+}
