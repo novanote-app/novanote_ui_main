@@ -1884,3 +1884,12 @@ export function graph_search_1666(config: Record<string, unknown> = {}): { activ
     ts: '2025-09-11 12:45:43 +0530'
   };
 }
+
+// Step 1675: perf(graph): enhance density-metrics integration details (14)
+export function density_metrics_1674(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 1674,
+    ts: '2025-09-15 23:04:56 +0530'
+  };
+}
