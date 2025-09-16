@@ -1893,3 +1893,12 @@ export function diff_viewer_1672(config: Record<string, unknown> = {}): { active
     ts: '2025-09-15 10:54:54 +0530'
   };
 }
+
+// Step 1681: feat(editor): add heading-parser integration details (15)
+export function heading_parser_1680(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 1680,
+    ts: '2025-09-16 15:21:24 +0530'
+  };
+}
