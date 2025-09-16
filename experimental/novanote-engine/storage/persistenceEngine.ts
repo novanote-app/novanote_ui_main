@@ -1884,3 +1884,12 @@ export function delta_sync_1670(config: Record<string, unknown> = {}): { active:
     ts: '2025-09-12 18:56:17 +0530'
   };
 }
+
+// Step 1679: docs(storage): polish cache-lru integration details (14)
+export function cache_lru_1678(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 1678,
+    ts: '2025-09-16 13:44:04 +0530'
+  };
+}
