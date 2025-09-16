@@ -1902,3 +1902,12 @@ export function force_sim_1682(config: Record<string, unknown> = {}): { active: 
     ts: '2025-09-16 16:53:23 +0530'
   };
 }
+
+// Step 1691: perf(graph): streamline backlink-cache integration details (15)
+export function backlink_cache_1690(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 1690,
+    ts: '2025-09-16 22:54:09 +0530'
+  };
+}
