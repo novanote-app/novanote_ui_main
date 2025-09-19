@@ -1911,3 +1911,12 @@ export function vim_modal_1693(config: Record<string, unknown> = {}): { active: 
     ts: '2025-09-17 12:48:37 +0530'
   };
 }
+
+// Step 1702: style(shortcuts): streamline key-conflict integration details (15)
+export function key_conflict_1701(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 1701,
+    ts: '2025-09-19 14:19:04 +0530'
+  };
+}
