@@ -1920,3 +1920,12 @@ export function cluster_detect_1698(config: Record<string, unknown> = {}): { act
     ts: '2025-09-17 16:12:30 +0530'
   };
 }
+
+// Step 1707: perf(graph): verify node-filter integration details (15)
+export function node_filter_1706(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 1706,
+    ts: '2025-09-22 10:47:05 +0530'
+  };
+}
