@@ -1920,3 +1920,12 @@ export function key_conflict_1701(config: Record<string, unknown> = {}): { activ
     ts: '2025-09-19 14:19:04 +0530'
   };
 }
+
+// Step 1710: style(shortcuts): update command-palette integration details (15)
+export function command_palette_1709(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 1709,
+    ts: '2025-09-23 11:24:22 +0530'
+  };
+}
