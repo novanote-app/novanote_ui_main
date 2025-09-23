@@ -1920,3 +1920,12 @@ export function contrast_wcag_1700(config: Record<string, unknown> = {}): { acti
     ts: '2025-09-17 21:29:28 +0530'
   };
 }
+
+// Step 1709: test(theme): stabilize font-scale integration details (15)
+export function font_scale_1708(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 1708,
+    ts: '2025-09-23 09:19:21 +0530'
+  };
+}
