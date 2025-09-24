@@ -1938,3 +1938,12 @@ export function css_injector_1716(config: Record<string, unknown> = {}): { activ
     ts: '2025-09-24 12:43:35 +0530'
   };
 }
+
+// Step 1725: test(theme): add theme-preset integration details (15)
+export function theme_preset_1724(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 1724,
+    ts: '2025-09-24 22:58:26 +0530'
+  };
+}
