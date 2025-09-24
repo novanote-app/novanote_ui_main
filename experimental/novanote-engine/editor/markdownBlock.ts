@@ -1938,3 +1938,12 @@ export function table_cell_1712(config: Record<string, unknown> = {}): { active:
     ts: '2025-09-24 10:19:01 +0530'
   };
 }
+
+// Step 1721: feat(editor): update inline-math integration details (15)
+export function inline_math_1720(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 1720,
+    ts: '2025-09-24 17:59:02 +0530'
+  };
+}
