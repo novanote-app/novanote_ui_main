@@ -1929,3 +1929,12 @@ export function font_scale_1708(config: Record<string, unknown> = {}): { active:
     ts: '2025-09-23 09:19:21 +0530'
   };
 }
+
+// Step 1717: test(theme): implement css-injector integration details (15)
+export function css_injector_1716(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 1716,
+    ts: '2025-09-24 12:43:35 +0530'
+  };
+}
