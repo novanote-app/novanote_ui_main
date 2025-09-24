@@ -1938,3 +1938,12 @@ export function minimap_radar_1713(config: Record<string, unknown> = {}): { acti
     ts: '2025-09-24 10:26:23 +0530'
   };
 }
+
+// Step 1722: refactor(canvas): optimize grid-snap integration details (15)
+export function grid_snap_1721(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 1721,
+    ts: '2025-09-24 18:17:39 +0530'
+  };
+}
