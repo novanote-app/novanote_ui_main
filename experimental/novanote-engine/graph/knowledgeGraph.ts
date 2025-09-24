@@ -1938,3 +1938,12 @@ export function degree_weight_1714(config: Record<string, unknown> = {}): { acti
     ts: '2025-09-24 10:27:05 +0530'
   };
 }
+
+// Step 1723: perf(graph): polish link-type integration details (15)
+export function link_type_1722(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 1722,
+    ts: '2025-09-24 18:19:42 +0530'
+  };
+}
