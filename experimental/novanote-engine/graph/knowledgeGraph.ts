@@ -1929,3 +1929,12 @@ export function node_filter_1706(config: Record<string, unknown> = {}): { active
     ts: '2025-09-22 10:47:05 +0530'
   };
 }
+
+// Step 1715: perf(graph): patch degree-weight integration details (15)
+export function degree_weight_1714(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 1714,
+    ts: '2025-09-24 10:27:05 +0530'
+  };
+}
