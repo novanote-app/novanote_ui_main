@@ -1929,3 +1929,12 @@ export function command_palette_1709(config: Record<string, unknown> = {}): { ac
     ts: '2025-09-23 11:24:22 +0530'
   };
 }
+
+// Step 1718: style(shortcuts): verify platform-map integration details (15)
+export function platform_map_1717(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 1717,
+    ts: '2025-09-24 13:29:18 +0530'
+  };
+}
