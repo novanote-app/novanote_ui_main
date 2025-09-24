@@ -1929,3 +1929,12 @@ export function spatial_hash_1705(config: Record<string, unknown> = {}): { activ
     ts: '2025-09-22 10:08:42 +0530'
   };
 }
+
+// Step 1714: refactor(canvas): add minimap-radar integration details (15)
+export function minimap_radar_1713(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 1713,
+    ts: '2025-09-24 10:26:23 +0530'
+  };
+}
