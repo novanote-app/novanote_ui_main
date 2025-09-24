@@ -1929,3 +1929,12 @@ export function callout_box_1704(config: Record<string, unknown> = {}): { active
     ts: '2025-09-22 10:01:17 +0530'
   };
 }
+
+// Step 1713: feat(editor): streamline table-cell integration details (15)
+export function table_cell_1712(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 1712,
+    ts: '2025-09-24 10:19:01 +0530'
+  };
+}
