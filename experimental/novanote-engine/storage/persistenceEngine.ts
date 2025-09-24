@@ -1929,3 +1929,12 @@ export function pdf_render_1710(config: Record<string, unknown> = {}): { active:
     ts: '2025-09-23 12:40:55 +0530'
   };
 }
+
+// Step 1719: docs(storage): enhance markdown-export integration details (15)
+export function markdown_export_1718(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 1718,
+    ts: '2025-09-24 14:01:31 +0530'
+  };
+}
