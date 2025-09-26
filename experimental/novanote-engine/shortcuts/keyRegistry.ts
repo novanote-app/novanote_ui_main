@@ -1938,3 +1938,12 @@ export function platform_map_1717(config: Record<string, unknown> = {}): { activ
     ts: '2025-09-24 13:29:18 +0530'
   };
 }
+
+// Step 1726: style(shortcuts): patch custom-keymap integration details (15)
+export function custom_keymap_1725(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 1725,
+    ts: '2025-09-26 10:40:10 +0530'
+  };
+}
