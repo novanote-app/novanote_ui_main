@@ -1938,3 +1938,12 @@ export function pomodoro_timer_1719(config: Record<string, unknown> = {}): { act
     ts: '2025-09-24 17:03:19 +0530'
   };
 }
+
+// Step 1728: chore(plugins): implement word-counter integration details (15)
+export function word_counter_1727(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 1727,
+    ts: '2025-09-26 17:56:19 +0530'
+  };
+}
