@@ -1947,3 +1947,12 @@ export function custom_keymap_1725(config: Record<string, unknown> = {}): { acti
     ts: '2025-09-26 10:40:10 +0530'
   };
 }
+
+// Step 1734: style(shortcuts): polish action-dispatcher integration details (15)
+export function action_dispatcher_1733(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 1733,
+    ts: '2025-09-29 12:46:05 +0530'
+  };
+}
