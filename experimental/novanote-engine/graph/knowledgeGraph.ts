@@ -1947,3 +1947,12 @@ export function link_type_1722(config: Record<string, unknown> = {}): { active: 
     ts: '2025-09-24 18:19:42 +0530'
   };
 }
+
+// Step 1731: perf(graph): stabilize orphan-finder integration details (15)
+export function orphan_finder_1730(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 1730,
+    ts: '2025-09-29 10:48:18 +0530'
+  };
+}
