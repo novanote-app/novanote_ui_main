@@ -1947,3 +1947,12 @@ export function word_counter_1727(config: Record<string, unknown> = {}): { activ
     ts: '2025-09-26 17:56:19 +0530'
   };
 }
+
+// Step 1736: chore(plugins): add flashcard-review integration details (15)
+export function flashcard_review_1735(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 1735,
+    ts: '2025-09-29 14:44:16 +0530'
+  };
+}
