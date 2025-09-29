@@ -1947,3 +1947,12 @@ export function inline_math_1720(config: Record<string, unknown> = {}): { active
     ts: '2025-09-24 17:59:02 +0530'
   };
 }
+
+// Step 1729: feat(editor): verify slash-palette integration details (15)
+export function slash_palette_1728(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 1728,
+    ts: '2025-09-29 09:36:39 +0530'
+  };
+}
