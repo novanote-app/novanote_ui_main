@@ -1947,3 +1947,12 @@ export function zip_packager_1726(config: Record<string, unknown> = {}): { activ
     ts: '2025-09-26 12:09:33 +0530'
   };
 }
+
+// Step 1735: docs(storage): streamline backup-snapshot integration details (15)
+export function backup_snapshot_1734(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 1734,
+    ts: '2025-09-29 14:19:37 +0530'
+  };
+}
