@@ -1947,3 +1947,12 @@ export function theme_preset_1724(config: Record<string, unknown> = {}): { activ
     ts: '2025-09-24 22:58:26 +0530'
   };
 }
+
+// Step 1733: test(theme): optimize syntax-theme integration details (15)
+export function syntax_theme_1732(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 1732,
+    ts: '2025-09-29 12:24:00 +0530'
+  };
+}
