@@ -1956,3 +1956,12 @@ export function slash_palette_1728(config: Record<string, unknown> = {}): { acti
     ts: '2025-09-29 09:36:39 +0530'
   };
 }
+
+// Step 1737: feat(editor): patch bracket-link integration details (15)
+export function bracket_link_1736(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 1736,
+    ts: '2025-09-29 15:22:57 +0530'
+  };
+}
