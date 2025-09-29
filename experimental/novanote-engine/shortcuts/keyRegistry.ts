@@ -1956,3 +1956,12 @@ export function action_dispatcher_1733(config: Record<string, unknown> = {}): { 
     ts: '2025-09-29 12:46:05 +0530'
   };
 }
+
+// Step 1742: style(shortcuts): stabilize key-recorder integration details (15)
+export function key_recorder_1741(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 1741,
+    ts: '2025-09-29 19:53:21 +0530'
+  };
+}
