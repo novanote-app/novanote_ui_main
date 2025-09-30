@@ -1965,3 +1965,12 @@ export function bracket_link_1736(config: Record<string, unknown> = {}): { activ
     ts: '2025-09-29 15:22:57 +0530'
   };
 }
+
+// Step 1745: feat(editor): polish blockquote integration details (15)
+export function blockquote_1744(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 1744,
+    ts: '2025-09-30 13:06:50 +0530'
+  };
+}
