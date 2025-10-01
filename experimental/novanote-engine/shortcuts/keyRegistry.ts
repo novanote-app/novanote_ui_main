@@ -1965,3 +1965,12 @@ export function key_recorder_1741(config: Record<string, unknown> = {}): { activ
     ts: '2025-09-29 19:53:21 +0530'
   };
 }
+
+// Step 1750: style(shortcuts): implement shortcut-cheatsheet integration details (15)
+export function shortcut_cheatsheet_1749(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 1749,
+    ts: '2025-10-01 14:03:06 +0530'
+  };
+}
