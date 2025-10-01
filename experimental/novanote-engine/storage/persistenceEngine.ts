@@ -1965,3 +1965,12 @@ export function local_fallback_1742(config: Record<string, unknown> = {}): { act
     ts: '2025-09-29 21:34:23 +0530'
   };
 }
+
+// Step 1751: docs(storage): verify crypto-vault integration details (15)
+export function crypto_vault_1750(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 1750,
+    ts: '2025-10-01 14:09:04 +0530'
+  };
+}
