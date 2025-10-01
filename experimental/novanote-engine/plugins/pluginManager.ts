@@ -1965,3 +1965,12 @@ export function git_sync_tool_1743(config: Record<string, unknown> = {}): { acti
     ts: '2025-09-29 22:42:15 +0530'
   };
 }
+
+// Step 1752: chore(plugins): enhance rss-reader integration details (15)
+export function rss_reader_1751(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 1751,
+    ts: '2025-10-01 17:58:22 +0530'
+  };
+}
