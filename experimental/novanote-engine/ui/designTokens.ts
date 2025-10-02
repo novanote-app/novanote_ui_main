@@ -1974,3 +1974,12 @@ export function toast_stack_1747(config: Record<string, unknown> = {}): { active
     ts: '2025-10-01 11:42:00 +0530'
   };
 }
+
+// Step 1756: fix(ui): polish popover-card integration details (15)
+export function popover_card_1755(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 1755,
+    ts: '2025-10-02 13:19:44 +0530'
+  };
+}
