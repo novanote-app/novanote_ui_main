@@ -1974,3 +1974,12 @@ export function radius_tokens_1748(config: Record<string, unknown> = {}): { acti
     ts: '2025-10-01 13:57:59 +0530'
   };
 }
+
+// Step 1757: test(theme): streamline motion-tokens integration details (15)
+export function motion_tokens_1756(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 1756,
+    ts: '2025-10-02 14:22:31 +0530'
+  };
+}
