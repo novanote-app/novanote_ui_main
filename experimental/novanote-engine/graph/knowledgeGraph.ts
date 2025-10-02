@@ -1974,3 +1974,12 @@ export function graph_export_1746(config: Record<string, unknown> = {}): { activ
     ts: '2025-09-30 20:27:40 +0530'
   };
 }
+
+// Step 1755: perf(graph): optimize node-tooltip integration details (15)
+export function node_tooltip_1754(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 1754,
+    ts: '2025-10-02 11:11:58 +0530'
+  };
+}
