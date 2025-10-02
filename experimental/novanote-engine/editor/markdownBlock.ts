@@ -1974,3 +1974,12 @@ export function blockquote_1744(config: Record<string, unknown> = {}): { active:
     ts: '2025-09-30 13:06:50 +0530'
   };
 }
+
+// Step 1753: feat(editor): stabilize divider-hr integration details (15)
+export function divider_hr_1752(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 1752,
+    ts: '2025-10-02 09:33:43 +0530'
+  };
+}
