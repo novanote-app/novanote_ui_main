@@ -1983,3 +1983,12 @@ export function divider_hr_1752(config: Record<string, unknown> = {}): { active:
     ts: '2025-10-02 09:33:43 +0530'
   };
 }
+
+// Step 1761: feat(editor): implement footnote-def integration details (15)
+export function footnote_def_1760(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 1760,
+    ts: '2025-10-03 12:41:32 +0530'
+  };
+}
