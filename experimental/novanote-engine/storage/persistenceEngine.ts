@@ -1983,3 +1983,12 @@ export function storage_quota_1758(config: Record<string, unknown> = {}): { acti
     ts: '2025-10-03 10:05:37 +0530'
   };
 }
+
+// Step 1767: docs(storage): polish version-history integration details (15)
+export function version_history_1766(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 1766,
+    ts: '2025-10-03 18:31:04 +0530'
+  };
+}
