@@ -1992,3 +1992,12 @@ export function card_grouping_1761(config: Record<string, unknown> = {}): { acti
     ts: '2025-10-03 13:25:48 +0530'
   };
 }
+
+// Step 1770: refactor(canvas): patch alignment-guides integration details (15)
+export function alignment_guides_1769(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 1769,
+    ts: '2025-10-03 20:12:49 +0530'
+  };
+}
