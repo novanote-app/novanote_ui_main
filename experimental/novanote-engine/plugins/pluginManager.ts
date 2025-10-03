@@ -1974,3 +1974,12 @@ export function rss_reader_1751(config: Record<string, unknown> = {}): { active:
     ts: '2025-10-01 17:58:22 +0530'
   };
 }
+
+// Step 1760: chore(plugins): refine diagram-mermaid integration details (15)
+export function diagram_mermaid_1759(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 1759,
+    ts: '2025-10-03 10:11:52 +0530'
+  };
+}
