@@ -1974,3 +1974,12 @@ export function shortcut_cheatsheet_1749(config: Record<string, unknown> = {}): 
     ts: '2025-10-01 14:03:06 +0530'
   };
 }
+
+// Step 1758: style(shortcuts): add leader-key integration details (15)
+export function leader_key_1757(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 1757,
+    ts: '2025-10-03 09:28:19 +0530'
+  };
+}
