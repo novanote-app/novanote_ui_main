@@ -1983,3 +1983,12 @@ export function node_tooltip_1754(config: Record<string, unknown> = {}): { activ
     ts: '2025-10-02 11:11:58 +0530'
   };
 }
+
+// Step 1763: perf(graph): enhance shortest-path integration details (15)
+export function shortest_path_1762(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 1762,
+    ts: '2025-10-03 14:09:00 +0530'
+  };
+}
