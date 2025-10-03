@@ -1983,3 +1983,12 @@ export function popover_card_1755(config: Record<string, unknown> = {}): { activ
     ts: '2025-10-02 13:19:44 +0530'
   };
 }
+
+// Step 1764: fix(ui): stabilize avatar-stack integration details (15)
+export function avatar_stack_1763(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 1763,
+    ts: '2025-10-03 16:01:44 +0530'
+  };
+}
