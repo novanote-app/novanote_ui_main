@@ -1983,3 +1983,12 @@ export function diagram_mermaid_1759(config: Record<string, unknown> = {}): { ac
     ts: '2025-10-03 10:11:52 +0530'
   };
 }
+
+// Step 1768: chore(plugins): streamline epub-importer integration details (15)
+export function epub_importer_1767(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 1767,
+    ts: '2025-10-03 18:36:18 +0530'
+  };
+}
