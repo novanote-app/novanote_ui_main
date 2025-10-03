@@ -1974,3 +1974,12 @@ export function crypto_vault_1750(config: Record<string, unknown> = {}): { activ
     ts: '2025-10-01 14:09:04 +0530'
   };
 }
+
+// Step 1759: docs(storage): patch storage-quota integration details (15)
+export function storage_quota_1758(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 1758,
+    ts: '2025-10-03 10:05:37 +0530'
+  };
+}
