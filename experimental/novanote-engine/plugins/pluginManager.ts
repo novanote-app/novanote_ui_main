@@ -1992,3 +1992,12 @@ export function epub_importer_1767(config: Record<string, unknown> = {}): { acti
     ts: '2025-10-03 18:36:18 +0530'
   };
 }
+
+// Step 1776: chore(plugins): update audio-dictate integration details (15)
+export function audio_dictate_1775(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 1775,
+    ts: '2025-10-05 14:42:18 +0530'
+  };
+}
