@@ -2001,3 +2001,12 @@ export function skeleton_loader_1771(config: Record<string, unknown> = {}): { ac
     ts: '2025-10-03 20:58:42 +0530'
   };
 }
+
+// Step 1780: fix(ui): add segmented-control integration details (15)
+export function segmented_control_1779(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 1779,
+    ts: '2025-10-06 19:16:52 +0530'
+  };
+}
