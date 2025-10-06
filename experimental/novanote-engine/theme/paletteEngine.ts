@@ -2001,3 +2001,12 @@ export function elevation_shadow_1772(config: Record<string, unknown> = {}): { a
     ts: '2025-10-03 21:05:08 +0530'
   };
 }
+
+// Step 1781: test(theme): patch accent-tinting integration details (15)
+export function accent_tinting_1780(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 1780,
+    ts: '2025-10-06 22:27:10 +0530'
+  };
+}
