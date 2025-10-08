@@ -2001,3 +2001,12 @@ export function mouse_chords_1773(config: Record<string, unknown> = {}): { activ
     ts: '2025-10-03 21:10:48 +0530'
   };
 }
+
+// Step 1782: style(shortcuts): refine key-debounce integration details (15)
+export function key_debounce_1781(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 1781,
+    ts: '2025-10-08 10:28:49 +0530'
+  };
+}
