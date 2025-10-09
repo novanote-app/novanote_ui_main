@@ -2010,3 +2010,12 @@ export function segmented_control_1779(config: Record<string, unknown> = {}): { 
     ts: '2025-10-06 19:16:52 +0530'
   };
 }
+
+// Step 1788: fix(ui): optimize context-menu integration details (15)
+export function context_menu_1787(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 1787,
+    ts: '2025-10-09 20:20:43 +0530'
+  };
+}
