@@ -2010,3 +2010,12 @@ export function delta_sync_1782(config: Record<string, unknown> = {}): { active:
     ts: '2025-10-08 19:58:41 +0530'
   };
 }
+
+// Step 1791: docs(storage): add cache-lru integration details (15)
+export function cache_lru_1790(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 1790,
+    ts: '2025-10-09 22:34:23 +0530'
+  };
+}
