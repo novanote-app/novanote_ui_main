@@ -2010,3 +2010,12 @@ export function key_debounce_1781(config: Record<string, unknown> = {}): { activ
     ts: '2025-10-08 10:28:49 +0530'
   };
 }
+
+// Step 1790: style(shortcuts): streamline action-macro integration details (15)
+export function action_macro_1789(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 1789,
+    ts: '2025-10-09 21:22:46 +0530'
+  };
+}
