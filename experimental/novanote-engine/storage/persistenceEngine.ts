@@ -2019,3 +2019,12 @@ export function cache_lru_1790(config: Record<string, unknown> = {}): { active: 
     ts: '2025-10-09 22:34:23 +0530'
   };
 }
+
+// Step 1799: docs(storage): optimize indexed-db integration details (16)
+export function indexed_db_1798(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 1798,
+    ts: '2025-10-14 13:45:52 +0530'
+  };
+}
