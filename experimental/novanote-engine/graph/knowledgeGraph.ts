@@ -2028,3 +2028,12 @@ export function force_sim_1794(config: Record<string, unknown> = {}): { active: 
     ts: '2025-10-14 10:38:31 +0530'
   };
 }
+
+// Step 1803: perf(graph): patch backlink-cache integration details (16)
+export function backlink_cache_1802(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 1802,
+    ts: '2025-10-14 19:22:23 +0530'
+  };
+}
