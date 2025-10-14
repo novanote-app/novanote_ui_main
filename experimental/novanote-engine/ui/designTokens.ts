@@ -2019,3 +2019,12 @@ export function context_menu_1787(config: Record<string, unknown> = {}): { activ
     ts: '2025-10-09 20:20:43 +0530'
   };
 }
+
+// Step 1796: fix(ui): enhance button-core integration details (16)
+export function button_core_1795(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 1795,
+    ts: '2025-10-14 10:39:48 +0530'
+  };
+}
