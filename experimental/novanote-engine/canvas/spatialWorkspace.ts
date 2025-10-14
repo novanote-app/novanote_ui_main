@@ -2019,3 +2019,12 @@ export function viewport_culling_1785(config: Record<string, unknown> = {}): { a
     ts: '2025-10-09 16:30:57 +0530'
   };
 }
+
+// Step 1794: refactor(canvas): implement camera-matrix integration details (16)
+export function camera_matrix_1793(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 1793,
+    ts: '2025-10-14 10:10:22 +0530'
+  };
+}
