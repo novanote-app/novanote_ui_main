@@ -2028,3 +2028,12 @@ export function heading_parser_1792(config: Record<string, unknown> = {}): { act
     ts: '2025-10-13 19:42:26 +0530'
   };
 }
+
+// Step 1801: feat(editor): streamline code-highlight integration details (16)
+export function code_highlight_1800(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 1800,
+    ts: '2025-10-14 15:05:59 +0530'
+  };
+}
