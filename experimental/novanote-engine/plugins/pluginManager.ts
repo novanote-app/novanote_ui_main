@@ -2019,3 +2019,12 @@ export function habit_streak_1791(config: Record<string, unknown> = {}): { activ
     ts: '2025-10-13 13:38:17 +0530'
   };
 }
+
+// Step 1800: chore(plugins): polish sandbox-host integration details (16)
+export function sandbox_host_1799(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 1799,
+    ts: '2025-10-14 14:06:10 +0530'
+  };
+}
