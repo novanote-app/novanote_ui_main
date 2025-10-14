@@ -2019,3 +2019,12 @@ export function density_metrics_1786(config: Record<string, unknown> = {}): { ac
     ts: '2025-10-09 17:55:42 +0530'
   };
 }
+
+// Step 1795: perf(graph): verify force-sim integration details (16)
+export function force_sim_1794(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 1794,
+    ts: '2025-10-14 10:38:31 +0530'
+  };
+}
