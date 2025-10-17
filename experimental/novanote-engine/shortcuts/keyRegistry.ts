@@ -2037,3 +2037,12 @@ export function vim_modal_1805(config: Record<string, unknown> = {}): { active: 
     ts: '2025-10-14 22:53:21 +0530'
   };
 }
+
+// Step 1814: style(shortcuts): patch key-conflict integration details (16)
+export function key_conflict_1813(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 1813,
+    ts: '2025-10-17 18:19:38 +0530'
+  };
+}
