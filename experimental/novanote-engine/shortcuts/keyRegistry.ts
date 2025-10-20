@@ -2046,3 +2046,12 @@ export function key_conflict_1813(config: Record<string, unknown> = {}): { activ
     ts: '2025-10-17 18:19:38 +0530'
   };
 }
+
+// Step 1822: style(shortcuts): polish command-palette integration details (16)
+export function command_palette_1821(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 1821,
+    ts: '2025-10-20 18:07:42 +0530'
+  };
+}
