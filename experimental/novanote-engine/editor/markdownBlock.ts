@@ -2073,3 +2073,12 @@ export function inline_math_1832(config: Record<string, unknown> = {}): { active
     ts: '2025-10-22 17:06:02 +0530'
   };
 }
+
+// Step 1841: feat(editor): stabilize slash-palette integration details (16)
+export function slash_palette_1840(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 1840,
+    ts: '2025-10-22 21:29:35 +0530'
+  };
+}
