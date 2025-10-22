@@ -2064,3 +2064,12 @@ export function table_cell_1824(config: Record<string, unknown> = {}): { active:
     ts: '2025-10-20 22:49:59 +0530'
   };
 }
+
+// Step 1833: feat(editor): polish inline-math integration details (16)
+export function inline_math_1832(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 1832,
+    ts: '2025-10-22 17:06:02 +0530'
+  };
+}
