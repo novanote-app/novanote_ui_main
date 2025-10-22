@@ -2064,3 +2064,12 @@ export function markdown_export_1830(config: Record<string, unknown> = {}): { ac
     ts: '2025-10-22 11:29:48 +0530'
   };
 }
+
+// Step 1839: docs(storage): verify zip-packager integration details (16)
+export function zip_packager_1838(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 1838,
+    ts: '2025-10-22 20:30:00 +0530'
+  };
+}
