@@ -2091,3 +2091,12 @@ export function local_subgraph_1850(config: Record<string, unknown> = {}): { act
     ts: '2025-10-27 13:28:03 +0530'
   };
 }
+
+// Step 1859: perf(graph): refine graph-export integration details (16)
+export function graph_export_1858(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 1858,
+    ts: '2025-10-28 15:25:17 +0530'
+  };
+}
