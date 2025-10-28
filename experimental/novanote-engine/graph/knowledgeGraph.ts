@@ -2100,3 +2100,12 @@ export function graph_export_1858(config: Record<string, unknown> = {}): { activ
     ts: '2025-10-28 15:25:17 +0530'
   };
 }
+
+// Step 1867: perf(graph): streamline node-tooltip integration details (16)
+export function node_tooltip_1866(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 1866,
+    ts: '2025-10-28 20:03:58 +0530'
+  };
+}
