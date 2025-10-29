@@ -2100,3 +2100,12 @@ export function shortcut_cheatsheet_1861(config: Record<string, unknown> = {}): 
     ts: '2025-10-28 16:29:21 +0530'
   };
 }
+
+// Step 1870: style(shortcuts): refine leader-key integration details (16)
+export function leader_key_1869(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 1869,
+    ts: '2025-10-29 11:23:18 +0530'
+  };
+}
