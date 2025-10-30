@@ -2118,3 +2118,12 @@ export function shortest_path_1874(config: Record<string, unknown> = {}): { acti
     ts: '2025-10-30 12:22:42 +0530'
   };
 }
+
+// Step 1883: perf(graph): verify centrality-rank integration details (16)
+export function centrality_rank_1882(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 1882,
+    ts: '2025-10-30 20:22:02 +0530'
+  };
+}
