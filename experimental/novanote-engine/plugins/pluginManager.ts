@@ -2118,3 +2118,12 @@ export function epub_importer_1879(config: Record<string, unknown> = {}): { acti
     ts: '2025-10-30 16:36:06 +0530'
   };
 }
+
+// Step 1888: chore(plugins): polish audio-dictate integration details (16)
+export function audio_dictate_1887(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 1887,
+    ts: '2025-10-31 16:15:12 +0530'
+  };
+}
