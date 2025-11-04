@@ -2136,3 +2136,12 @@ export function rich_embed_1888(config: Record<string, unknown> = {}): { active:
     ts: '2025-11-02 10:34:36 +0530'
   };
 }
+
+// Step 1897: feat(editor): update diff-viewer integration details (16)
+export function diff_viewer_1896(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 1896,
+    ts: '2025-11-04 20:12:52 +0530'
+  };
+}
