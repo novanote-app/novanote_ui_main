@@ -2154,3 +2154,12 @@ export function heading_parser_1904(config: Record<string, unknown> = {}): { act
     ts: '2025-11-06 20:41:48 +0530'
   };
 }
+
+// Step 1913: feat(editor): patch code-highlight integration details (17)
+export function code_highlight_1912(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 1912,
+    ts: '2025-11-07 18:59:00 +0530'
+  };
+}
