@@ -2154,3 +2154,12 @@ export function force_sim_1906(config: Record<string, unknown> = {}): { active: 
     ts: '2025-11-07 13:18:04 +0530'
   };
 }
+
+// Step 1915: perf(graph): implement backlink-cache integration details (17)
+export function backlink_cache_1914(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 1914,
+    ts: '2025-11-07 19:32:51 +0530'
+  };
+}
