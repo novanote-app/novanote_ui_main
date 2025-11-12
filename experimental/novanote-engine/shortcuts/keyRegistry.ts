@@ -2172,3 +2172,12 @@ export function key_conflict_1925(config: Record<string, unknown> = {}): { activ
     ts: '2025-11-12 14:14:27 +0530'
   };
 }
+
+// Step 1934: style(shortcuts): add command-palette integration details (17)
+export function command_palette_1933(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 1933,
+    ts: '2025-11-12 21:46:30 +0530'
+  };
+}
