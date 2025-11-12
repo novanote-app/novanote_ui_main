@@ -2172,3 +2172,12 @@ export function tooltip_float_1923(config: Record<string, unknown> = {}): { acti
     ts: '2025-11-12 12:53:37 +0530'
   };
 }
+
+// Step 1932: fix(ui): polish badge-tag integration details (17)
+export function badge_tag_1931(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 1931,
+    ts: '2025-11-12 21:30:06 +0530'
+  };
+}
