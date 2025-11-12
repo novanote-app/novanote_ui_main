@@ -2163,3 +2163,12 @@ export function auto_saver_1918(config: Record<string, unknown> = {}): { active:
     ts: '2025-11-07 22:49:15 +0530'
   };
 }
+
+// Step 1927: docs(storage): verify diff-merge integration details (17)
+export function diff_merge_1926(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 1926,
+    ts: '2025-11-12 15:44:20 +0530'
+  };
+}
