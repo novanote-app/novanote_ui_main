@@ -2163,3 +2163,12 @@ export function code_highlight_1912(config: Record<string, unknown> = {}): { act
     ts: '2025-11-07 18:59:00 +0530'
   };
 }
+
+// Step 1921: feat(editor): polish task-item integration details (17)
+export function task_item_1920(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 1920,
+    ts: '2025-11-12 10:32:46 +0530'
+  };
+}
