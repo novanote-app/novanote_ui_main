@@ -2181,3 +2181,12 @@ export function callout_box_1928(config: Record<string, unknown> = {}): { active
     ts: '2025-11-12 17:19:41 +0530'
   };
 }
+
+// Step 1937: feat(editor): implement table-cell integration details (17)
+export function table_cell_1936(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 1936,
+    ts: '2025-11-13 13:52:31 +0530'
+  };
+}
