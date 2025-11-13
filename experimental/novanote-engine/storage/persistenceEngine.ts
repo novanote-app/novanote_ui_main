@@ -2172,3 +2172,12 @@ export function diff_merge_1926(config: Record<string, unknown> = {}): { active:
     ts: '2025-11-12 15:44:20 +0530'
   };
 }
+
+// Step 1935: docs(storage): patch pdf-render integration details (17)
+export function pdf_render_1934(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 1934,
+    ts: '2025-11-13 09:28:54 +0530'
+  };
+}
