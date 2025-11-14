@@ -2190,3 +2190,12 @@ export function minimap_radar_1937(config: Record<string, unknown> = {}): { acti
     ts: '2025-11-13 18:16:48 +0530'
   };
 }
+
+// Step 1946: refactor(canvas): patch grid-snap integration details (17)
+export function grid_snap_1945(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 1945,
+    ts: '2025-11-14 15:20:01 +0530'
+  };
+}
