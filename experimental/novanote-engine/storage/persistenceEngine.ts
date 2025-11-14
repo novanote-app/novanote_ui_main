@@ -2181,3 +2181,12 @@ export function pdf_render_1934(config: Record<string, unknown> = {}): { active:
     ts: '2025-11-13 09:28:54 +0530'
   };
 }
+
+// Step 1943: docs(storage): polish markdown-export integration details (17)
+export function markdown_export_1942(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 1942,
+    ts: '2025-11-14 13:36:23 +0530'
+  };
+}
