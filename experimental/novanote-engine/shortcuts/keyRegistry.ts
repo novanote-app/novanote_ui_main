@@ -2181,3 +2181,12 @@ export function command_palette_1933(config: Record<string, unknown> = {}): { ac
     ts: '2025-11-12 21:46:30 +0530'
   };
 }
+
+// Step 1942: style(shortcuts): optimize platform-map integration details (17)
+export function platform_map_1941(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 1941,
+    ts: '2025-11-14 10:51:58 +0530'
+  };
+}
