@@ -2181,3 +2181,12 @@ export function font_scale_1932(config: Record<string, unknown> = {}): { active:
     ts: '2025-11-12 21:45:38 +0530'
   };
 }
+
+// Step 1941: test(theme): update css-injector integration details (17)
+export function css_injector_1940(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 1940,
+    ts: '2025-11-14 09:56:56 +0530'
+  };
+}
