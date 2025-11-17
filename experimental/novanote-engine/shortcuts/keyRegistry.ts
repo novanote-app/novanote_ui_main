@@ -2190,3 +2190,12 @@ export function platform_map_1941(config: Record<string, unknown> = {}): { activ
     ts: '2025-11-14 10:51:58 +0530'
   };
 }
+
+// Step 1950: style(shortcuts): enhance custom-keymap integration details (17)
+export function custom_keymap_1949(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 1949,
+    ts: '2025-11-17 16:03:22 +0530'
+  };
+}
