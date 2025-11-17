@@ -2190,3 +2190,12 @@ export function markdown_export_1942(config: Record<string, unknown> = {}): { ac
     ts: '2025-11-14 13:36:23 +0530'
   };
 }
+
+// Step 1951: docs(storage): stabilize zip-packager integration details (17)
+export function zip_packager_1950(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 1950,
+    ts: '2025-11-17 16:09:00 +0530'
+  };
+}
