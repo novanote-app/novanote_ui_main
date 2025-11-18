@@ -2199,3 +2199,12 @@ export function grid_snap_1945(config: Record<string, unknown> = {}): { active: 
     ts: '2025-11-14 15:20:01 +0530'
   };
 }
+
+// Step 1954: refactor(canvas): polish lasso-select integration details (17)
+export function lasso_select_1953(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 1953,
+    ts: '2025-11-18 09:52:45 +0530'
+  };
+}
