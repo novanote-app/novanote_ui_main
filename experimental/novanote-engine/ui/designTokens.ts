@@ -2208,3 +2208,12 @@ export function toggle_switch_1955(config: Record<string, unknown> = {}): { acti
     ts: '2025-11-18 11:11:03 +0530'
   };
 }
+
+// Step 1964: fix(ui): optimize tab-list integration details (17)
+export function tab_list_1963(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 1963,
+    ts: '2025-11-18 22:56:47 +0530'
+  };
+}
