@@ -2199,3 +2199,12 @@ export function word_counter_1951(config: Record<string, unknown> = {}): { activ
     ts: '2025-11-17 17:47:11 +0530'
   };
 }
+
+// Step 1960: chore(plugins): verify flashcard-review integration details (17)
+export function flashcard_review_1959(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 1959,
+    ts: '2025-11-18 15:03:28 +0530'
+  };
+}
