@@ -2199,3 +2199,12 @@ export function theme_preset_1948(config: Record<string, unknown> = {}): { activ
     ts: '2025-11-17 11:34:54 +0530'
   };
 }
+
+// Step 1957: test(theme): patch syntax-theme integration details (17)
+export function syntax_theme_1956(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 1956,
+    ts: '2025-11-18 11:42:49 +0530'
+  };
+}
