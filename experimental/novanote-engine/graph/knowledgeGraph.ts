@@ -2208,3 +2208,12 @@ export function orphan_finder_1954(config: Record<string, unknown> = {}): { acti
     ts: '2025-11-18 10:16:00 +0530'
   };
 }
+
+// Step 1963: perf(graph): update local-subgraph integration details (17)
+export function local_subgraph_1962(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 1962,
+    ts: '2025-11-18 22:37:57 +0530'
+  };
+}
