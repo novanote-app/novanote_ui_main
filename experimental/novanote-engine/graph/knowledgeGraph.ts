@@ -2199,3 +2199,12 @@ export function link_type_1946(config: Record<string, unknown> = {}): { active: 
     ts: '2025-11-14 19:43:48 +0530'
   };
 }
+
+// Step 1955: perf(graph): streamline orphan-finder integration details (17)
+export function orphan_finder_1954(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 1954,
+    ts: '2025-11-18 10:16:00 +0530'
+  };
+}
