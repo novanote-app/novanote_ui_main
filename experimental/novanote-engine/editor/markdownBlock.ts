@@ -2208,3 +2208,12 @@ export function slash_palette_1952(config: Record<string, unknown> = {}): { acti
     ts: '2025-11-18 09:40:32 +0530'
   };
 }
+
+// Step 1961: feat(editor): enhance bracket-link integration details (17)
+export function bracket_link_1960(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 1960,
+    ts: '2025-11-18 17:31:40 +0530'
+  };
+}
