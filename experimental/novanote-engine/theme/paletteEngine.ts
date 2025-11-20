@@ -2208,3 +2208,12 @@ export function syntax_theme_1956(config: Record<string, unknown> = {}): { activ
     ts: '2025-11-18 11:42:49 +0530'
   };
 }
+
+// Step 1965: test(theme): polish color-picker integration details (17)
+export function color_picker_1964(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 1964,
+    ts: '2025-11-20 16:14:22 +0530'
+  };
+}
