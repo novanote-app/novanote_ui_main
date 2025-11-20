@@ -2208,3 +2208,12 @@ export function action_dispatcher_1957(config: Record<string, unknown> = {}): { 
     ts: '2025-11-18 12:49:41 +0530'
   };
 }
+
+// Step 1966: style(shortcuts): streamline key-recorder integration details (17)
+export function key_recorder_1965(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 1965,
+    ts: '2025-11-20 18:08:17 +0530'
+  };
+}
