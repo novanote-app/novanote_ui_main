@@ -2217,3 +2217,12 @@ export function bracket_link_1960(config: Record<string, unknown> = {}): { activ
     ts: '2025-11-18 17:31:40 +0530'
   };
 }
+
+// Step 1969: feat(editor): refine blockquote integration details (17)
+export function blockquote_1968(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 1968,
+    ts: '2025-11-21 16:28:05 +0530'
+  };
+}
