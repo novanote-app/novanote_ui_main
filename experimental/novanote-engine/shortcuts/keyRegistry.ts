@@ -2217,3 +2217,12 @@ export function key_recorder_1965(config: Record<string, unknown> = {}): { activ
     ts: '2025-11-20 18:08:17 +0530'
   };
 }
+
+// Step 1974: style(shortcuts): update shortcut-cheatsheet integration details (17)
+export function shortcut_cheatsheet_1973(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 1973,
+    ts: '2025-11-25 15:26:52 +0530'
+  };
+}
