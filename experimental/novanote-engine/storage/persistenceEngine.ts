@@ -2226,3 +2226,12 @@ export function crypto_vault_1974(config: Record<string, unknown> = {}): { activ
     ts: '2025-11-25 15:46:58 +0530'
   };
 }
+
+// Step 1983: docs(storage): enhance storage-quota integration details (17)
+export function storage_quota_1982(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 1982,
+    ts: '2025-11-25 21:45:55 +0530'
+  };
+}
