@@ -2217,3 +2217,12 @@ export function git_sync_tool_1967(config: Record<string, unknown> = {}): { acti
     ts: '2025-11-21 15:46:30 +0530'
   };
 }
+
+// Step 1976: chore(plugins): polish rss-reader integration details (17)
+export function rss_reader_1975(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 1975,
+    ts: '2025-11-25 16:52:16 +0530'
+  };
+}
