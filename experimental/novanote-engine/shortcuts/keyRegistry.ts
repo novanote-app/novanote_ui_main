@@ -2226,3 +2226,12 @@ export function shortcut_cheatsheet_1973(config: Record<string, unknown> = {}): 
     ts: '2025-11-25 15:26:52 +0530'
   };
 }
+
+// Step 1982: style(shortcuts): verify leader-key integration details (17)
+export function leader_key_1981(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 1981,
+    ts: '2025-11-25 20:19:15 +0530'
+  };
+}
