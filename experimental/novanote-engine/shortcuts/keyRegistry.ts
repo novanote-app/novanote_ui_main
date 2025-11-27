@@ -2235,3 +2235,12 @@ export function leader_key_1981(config: Record<string, unknown> = {}): { active:
     ts: '2025-11-25 20:19:15 +0530'
   };
 }
+
+// Step 1990: style(shortcuts): patch emacs-kill-ring integration details (17)
+export function emacs_kill_ring_1989(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 1989,
+    ts: '2025-11-27 16:17:32 +0530'
+  };
+}
