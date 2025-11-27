@@ -2235,3 +2235,12 @@ export function diagram_mermaid_1983(config: Record<string, unknown> = {}): { ac
     ts: '2025-11-25 22:51:39 +0530'
   };
 }
+
+// Step 1992: chore(plugins): implement epub-importer integration details (17)
+export function epub_importer_1991(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 1991,
+    ts: '2025-11-27 21:01:20 +0530'
+  };
+}
