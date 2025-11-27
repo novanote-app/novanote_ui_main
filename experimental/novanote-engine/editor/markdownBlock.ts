@@ -2235,3 +2235,12 @@ export function divider_hr_1976(config: Record<string, unknown> = {}): { active:
     ts: '2025-11-25 17:57:02 +0530'
   };
 }
+
+// Step 1985: feat(editor): update footnote-def integration details (17)
+export function footnote_def_1984(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 1984,
+    ts: '2025-11-27 10:29:24 +0530'
+  };
+}
