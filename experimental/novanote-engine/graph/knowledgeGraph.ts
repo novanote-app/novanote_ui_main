@@ -2235,3 +2235,12 @@ export function node_tooltip_1978(config: Record<string, unknown> = {}): { activ
     ts: '2025-11-25 19:31:27 +0530'
   };
 }
+
+// Step 1987: perf(graph): polish shortest-path integration details (17)
+export function shortest_path_1986(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 1986,
+    ts: '2025-11-27 13:39:55 +0530'
+  };
+}
