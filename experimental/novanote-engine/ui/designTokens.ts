@@ -2235,3 +2235,12 @@ export function popover_card_1979(config: Record<string, unknown> = {}): { activ
     ts: '2025-11-25 19:57:14 +0530'
   };
 }
+
+// Step 1988: fix(ui): streamline avatar-stack integration details (17)
+export function avatar_stack_1987(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 1987,
+    ts: '2025-11-27 14:41:27 +0530'
+  };
+}
