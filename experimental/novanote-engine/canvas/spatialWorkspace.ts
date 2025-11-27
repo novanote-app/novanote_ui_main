@@ -2244,3 +2244,12 @@ export function card_grouping_1985(config: Record<string, unknown> = {}): { acti
     ts: '2025-11-27 12:26:27 +0530'
   };
 }
+
+// Step 1994: refactor(canvas): enhance alignment-guides integration details (17)
+export function alignment_guides_1993(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 1993,
+    ts: '2025-11-27 21:40:48 +0530'
+  };
+}
