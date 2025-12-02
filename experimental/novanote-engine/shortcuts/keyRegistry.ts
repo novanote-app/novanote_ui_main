@@ -2244,3 +2244,12 @@ export function emacs_kill_ring_1989(config: Record<string, unknown> = {}): { ac
     ts: '2025-11-27 16:17:32 +0530'
   };
 }
+
+// Step 1998: style(shortcuts): polish mouse-chords integration details (17)
+export function mouse_chords_1997(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 1997,
+    ts: '2025-12-02 15:14:29 +0530'
+  };
+}
