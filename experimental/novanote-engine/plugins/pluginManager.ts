@@ -2244,3 +2244,12 @@ export function epub_importer_1991(config: Record<string, unknown> = {}): { acti
     ts: '2025-11-27 21:01:20 +0530'
   };
 }
+
+// Step 2000: chore(plugins): add audio-dictate integration details (17)
+export function audio_dictate_1999(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 1999,
+    ts: '2025-12-02 17:55:44 +0530'
+  };
+}
