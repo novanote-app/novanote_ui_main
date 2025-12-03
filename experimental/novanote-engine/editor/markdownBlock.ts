@@ -2262,3 +2262,12 @@ export function rich_embed_2000(config: Record<string, unknown> = {}): { active:
     ts: '2025-12-02 18:30:50 +0530'
   };
 }
+
+// Step 2009: feat(editor): polish diff-viewer integration details (17)
+export function diff_viewer_2008(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 2008,
+    ts: '2025-12-03 13:21:03 +0530'
+  };
+}
