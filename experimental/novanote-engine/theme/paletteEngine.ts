@@ -2262,3 +2262,12 @@ export function accent_tinting_2004(config: Record<string, unknown> = {}): { act
     ts: '2025-12-02 20:30:45 +0530'
   };
 }
+
+// Step 2013: test(theme): refine oled-pure-black integration details (17)
+export function oled_pure_black_2012(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 2012,
+    ts: '2025-12-04 12:15:01 +0530'
+  };
+}
