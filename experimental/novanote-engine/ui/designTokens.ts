@@ -2271,3 +2271,12 @@ export function context_menu_2011(config: Record<string, unknown> = {}): { activ
     ts: '2025-12-04 10:56:38 +0530'
   };
 }
+
+// Step 2020: fix(ui): polish button-core integration details (18)
+export function button_core_2019(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 2019,
+    ts: '2025-12-10 17:55:43 +0530'
+  };
+}
