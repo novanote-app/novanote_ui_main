@@ -2271,3 +2271,12 @@ export function cache_lru_2014(config: Record<string, unknown> = {}): { active: 
     ts: '2025-12-09 10:46:27 +0530'
   };
 }
+
+// Step 2023: docs(storage): patch indexed-db integration details (18)
+export function indexed_db_2022(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 2022,
+    ts: '2025-12-11 12:25:26 +0530'
+  };
+}
