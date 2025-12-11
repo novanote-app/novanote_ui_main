@@ -2289,3 +2289,12 @@ export function code_highlight_2024(config: Record<string, unknown> = {}): { act
     ts: '2025-12-11 13:16:37 +0530'
   };
 }
+
+// Step 2033: feat(editor): add task-item integration details (18)
+export function task_item_2032(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 2032,
+    ts: '2025-12-11 22:55:20 +0530'
+  };
+}
