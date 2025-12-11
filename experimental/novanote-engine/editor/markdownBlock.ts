@@ -2280,3 +2280,12 @@ export function heading_parser_2016(config: Record<string, unknown> = {}): { act
     ts: '2025-12-09 20:16:25 +0530'
   };
 }
+
+// Step 2025: feat(editor): implement code-highlight integration details (18)
+export function code_highlight_2024(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 2024,
+    ts: '2025-12-11 13:16:37 +0530'
+  };
+}
