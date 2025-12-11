@@ -2280,3 +2280,12 @@ export function hsl_token_2020(config: Record<string, unknown> = {}): { active: 
     ts: '2025-12-11 09:57:33 +0530'
   };
 }
+
+// Step 2029: test(theme): update dark-override integration details (18)
+export function dark_override_2028(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 2028,
+    ts: '2025-12-11 17:47:52 +0530'
+  };
+}
