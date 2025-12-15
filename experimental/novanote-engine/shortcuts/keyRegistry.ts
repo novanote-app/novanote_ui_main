@@ -2298,3 +2298,12 @@ export function key_conflict_2037(config: Record<string, unknown> = {}): { activ
     ts: '2025-12-12 17:32:29 +0530'
   };
 }
+
+// Step 2046: style(shortcuts): refine command-palette integration details (18)
+export function command_palette_2045(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 2045,
+    ts: '2025-12-15 11:31:56 +0530'
+  };
+}
