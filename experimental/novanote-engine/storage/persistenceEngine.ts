@@ -2298,3 +2298,12 @@ export function diff_merge_2038(config: Record<string, unknown> = {}): { active:
     ts: '2025-12-12 18:36:19 +0530'
   };
 }
+
+// Step 2047: docs(storage): implement pdf-render integration details (18)
+export function pdf_render_2046(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 2046,
+    ts: '2025-12-15 12:35:52 +0530'
+  };
+}
