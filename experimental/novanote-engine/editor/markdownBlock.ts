@@ -2316,3 +2316,12 @@ export function table_cell_2048(config: Record<string, unknown> = {}): { active:
     ts: '2025-12-15 18:14:02 +0530'
   };
 }
+
+// Step 2057: feat(editor): refine inline-math integration details (18)
+export function inline_math_2056(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 2056,
+    ts: '2025-12-16 21:29:25 +0530'
+  };
+}
