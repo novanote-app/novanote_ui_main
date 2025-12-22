@@ -2325,3 +2325,12 @@ export function inline_math_2056(config: Record<string, unknown> = {}): { active
     ts: '2025-12-16 21:29:25 +0530'
   };
 }
+
+// Step 2065: feat(editor): streamline slash-palette integration details (18)
+export function slash_palette_2064(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 2064,
+    ts: '2025-12-22 14:31:37 +0530'
+  };
+}
