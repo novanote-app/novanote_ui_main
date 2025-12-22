@@ -2325,3 +2325,12 @@ export function link_type_2058(config: Record<string, unknown> = {}): { active: 
     ts: '2025-12-22 10:03:01 +0530'
   };
 }
+
+// Step 2067: perf(graph): patch orphan-finder integration details (18)
+export function orphan_finder_2066(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 2066,
+    ts: '2025-12-22 15:13:41 +0530'
+  };
+}
