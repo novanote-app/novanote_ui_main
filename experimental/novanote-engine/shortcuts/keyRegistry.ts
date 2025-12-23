@@ -2334,3 +2334,12 @@ export function action_dispatcher_2069(config: Record<string, unknown> = {}): { 
     ts: '2025-12-22 17:46:32 +0530'
   };
 }
+
+// Step 2078: style(shortcuts): patch key-recorder integration details (18)
+export function key_recorder_2077(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 2077,
+    ts: '2025-12-23 11:25:46 +0530'
+  };
+}
