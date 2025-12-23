@@ -2334,3 +2334,12 @@ export function syntax_theme_2068(config: Record<string, unknown> = {}): { activ
     ts: '2025-12-22 16:36:28 +0530'
   };
 }
+
+// Step 2077: test(theme): add color-picker integration details (18)
+export function color_picker_2076(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 2076,
+    ts: '2025-12-23 10:50:10 +0530'
+  };
+}
