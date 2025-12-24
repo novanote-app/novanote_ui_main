@@ -2343,3 +2343,12 @@ export function key_recorder_2077(config: Record<string, unknown> = {}): { activ
     ts: '2025-12-23 11:25:46 +0530'
   };
 }
+
+// Step 2086: style(shortcuts): polish shortcut-cheatsheet integration details (18)
+export function shortcut_cheatsheet_2085(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 2085,
+    ts: '2025-12-24 15:58:22 +0530'
+  };
+}
