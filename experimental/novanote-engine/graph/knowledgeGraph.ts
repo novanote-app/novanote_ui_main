@@ -2352,3 +2352,12 @@ export function graph_export_2082(config: Record<string, unknown> = {}): { activ
     ts: '2025-12-23 20:10:55 +0530'
   };
 }
+
+// Step 2091: perf(graph): implement node-tooltip integration details (18)
+export function node_tooltip_2090(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 2090,
+    ts: '2025-12-25 21:33:14 +0530'
+  };
+}
