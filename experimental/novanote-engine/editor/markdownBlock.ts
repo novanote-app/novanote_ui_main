@@ -2352,3 +2352,12 @@ export function blockquote_2080(config: Record<string, unknown> = {}): { active:
     ts: '2025-12-23 15:06:45 +0530'
   };
 }
+
+// Step 2089: feat(editor): patch divider-hr integration details (18)
+export function divider_hr_2088(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 2088,
+    ts: '2025-12-25 13:36:37 +0530'
+  };
+}
