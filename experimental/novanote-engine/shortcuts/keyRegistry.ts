@@ -2352,3 +2352,12 @@ export function shortcut_cheatsheet_2085(config: Record<string, unknown> = {}): 
     ts: '2025-12-24 15:58:22 +0530'
   };
 }
+
+// Step 2094: style(shortcuts): stabilize leader-key integration details (18)
+export function leader_key_2093(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 2093,
+    ts: '2025-12-26 10:49:05 +0530'
+  };
+}
