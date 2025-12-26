@@ -2361,3 +2361,12 @@ export function divider_hr_2088(config: Record<string, unknown> = {}): { active:
     ts: '2025-12-25 13:36:37 +0530'
   };
 }
+
+// Step 2097: feat(editor): polish footnote-def integration details (18)
+export function footnote_def_2096(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 2096,
+    ts: '2025-12-26 15:20:12 +0530'
+  };
+}
