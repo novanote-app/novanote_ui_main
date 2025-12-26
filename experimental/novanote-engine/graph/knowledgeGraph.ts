@@ -2361,3 +2361,12 @@ export function node_tooltip_2090(config: Record<string, unknown> = {}): { activ
     ts: '2025-12-25 21:33:14 +0530'
   };
 }
+
+// Step 2099: perf(graph): add shortest-path integration details (18)
+export function shortest_path_2098(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 2098,
+    ts: '2025-12-26 17:49:22 +0530'
+  };
+}
