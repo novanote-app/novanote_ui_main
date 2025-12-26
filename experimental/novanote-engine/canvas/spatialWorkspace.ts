@@ -2370,3 +2370,12 @@ export function card_grouping_2097(config: Record<string, unknown> = {}): { acti
     ts: '2025-12-26 17:39:45 +0530'
   };
 }
+
+// Step 2106: refactor(canvas): update alignment-guides integration details (18)
+export function alignment_guides_2105(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 2105,
+    ts: '2025-12-26 21:37:07 +0530'
+  };
+}
