@@ -2388,3 +2388,12 @@ export function graph_search_2114(config: Record<string, unknown> = {}): { activ
     ts: '2025-12-31 18:39:54 +0530'
   };
 }
+
+// Step 2123: perf(graph): refine density-metrics integration details (18)
+export function density_metrics_2122(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 2122,
+    ts: '2026-01-05 12:09:39 +0530'
+  };
+}
