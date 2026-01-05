@@ -2388,3 +2388,12 @@ export function freehand_ink_2113(config: Record<string, unknown> = {}): { activ
     ts: '2025-12-31 16:21:39 +0530'
   };
 }
+
+// Step 2122: refactor(canvas): patch viewport-culling integration details (18)
+export function viewport_culling_2121(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 2121,
+    ts: '2026-01-05 10:18:25 +0530'
+  };
+}
