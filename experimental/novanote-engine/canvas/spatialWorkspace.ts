@@ -2397,3 +2397,12 @@ export function viewport_culling_2121(config: Record<string, unknown> = {}): { a
     ts: '2026-01-05 10:18:25 +0530'
   };
 }
+
+// Step 2130: refactor(canvas): polish camera-matrix integration details (19)
+export function camera_matrix_2129(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 2129,
+    ts: '2026-01-07 15:13:13 +0530'
+  };
+}
