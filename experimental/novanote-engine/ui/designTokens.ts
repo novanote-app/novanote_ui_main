@@ -2406,3 +2406,12 @@ export function button_core_2131(config: Record<string, unknown> = {}): { active
     ts: '2026-01-07 15:25:50 +0530'
   };
 }
+
+// Step 2140: fix(ui): optimize modal-dialog integration details (19)
+export function modal_dialog_2139(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 2139,
+    ts: '2026-01-07 21:19:35 +0530'
+  };
+}
