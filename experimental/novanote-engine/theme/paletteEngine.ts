@@ -2388,3 +2388,12 @@ export function accent_tinting_2116(config: Record<string, unknown> = {}): { act
     ts: '2026-01-01 15:09:24 +0530'
   };
 }
+
+// Step 2125: test(theme): verify oled-pure-black integration details (18)
+export function oled_pure_black_2124(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 2124,
+    ts: '2026-01-07 10:07:09 +0530'
+  };
+}
