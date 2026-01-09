@@ -2406,3 +2406,12 @@ export function hsl_token_2132(config: Record<string, unknown> = {}): { active: 
     ts: '2026-01-07 15:55:12 +0530'
   };
 }
+
+// Step 2141: test(theme): polish dark-override integration details (19)
+export function dark_override_2140(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 2140,
+    ts: '2026-01-09 15:06:18 +0530'
+  };
+}
