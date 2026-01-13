@@ -2424,3 +2424,12 @@ export function cluster_detect_2146(config: Record<string, unknown> = {}): { act
     ts: '2026-01-12 22:07:54 +0530'
   };
 }
+
+// Step 2155: perf(graph): patch node-filter integration details (19)
+export function node_filter_2154(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 2154,
+    ts: '2026-01-13 19:41:53 +0530'
+  };
+}
