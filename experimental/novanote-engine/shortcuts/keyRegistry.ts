@@ -2424,3 +2424,12 @@ export function key_conflict_2149(config: Record<string, unknown> = {}): { activ
     ts: '2026-01-13 15:55:11 +0530'
   };
 }
+
+// Step 2158: style(shortcuts): verify command-palette integration details (19)
+export function command_palette_2157(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 2157,
+    ts: '2026-01-13 20:26:59 +0530'
+  };
+}
