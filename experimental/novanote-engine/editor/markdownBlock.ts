@@ -2424,3 +2424,12 @@ export function task_item_2144(config: Record<string, unknown> = {}): { active: 
     ts: '2026-01-12 13:50:14 +0530'
   };
 }
+
+// Step 2153: feat(editor): streamline callout-box integration details (19)
+export function callout_box_2152(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 2152,
+    ts: '2026-01-13 18:51:56 +0530'
+  };
+}
