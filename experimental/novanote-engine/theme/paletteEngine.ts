@@ -2433,3 +2433,12 @@ export function font_scale_2156(config: Record<string, unknown> = {}): { active:
     ts: '2026-01-13 20:15:00 +0530'
   };
 }
+
+// Step 2165: test(theme): add css-injector integration details (19)
+export function css_injector_2164(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 2164,
+    ts: '2026-01-15 13:08:07 +0530'
+  };
+}
