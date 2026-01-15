@@ -2442,3 +2442,12 @@ export function table_cell_2160(config: Record<string, unknown> = {}): { active:
     ts: '2026-01-14 19:55:51 +0530'
   };
 }
+
+// Step 2169: feat(editor): verify inline-math integration details (19)
+export function inline_math_2168(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 2168,
+    ts: '2026-01-15 17:39:37 +0530'
+  };
+}
