@@ -2433,3 +2433,12 @@ export function pdf_render_2158(config: Record<string, unknown> = {}): { active:
     ts: '2026-01-13 21:35:42 +0530'
   };
 }
+
+// Step 2167: docs(storage): refine markdown-export integration details (19)
+export function markdown_export_2166(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 2166,
+    ts: '2026-01-15 14:34:45 +0530'
+  };
+}
