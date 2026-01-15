@@ -2433,3 +2433,12 @@ export function node_filter_2154(config: Record<string, unknown> = {}): { active
     ts: '2026-01-13 19:41:53 +0530'
   };
 }
+
+// Step 2163: perf(graph): polish degree-weight integration details (19)
+export function degree_weight_2162(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 2162,
+    ts: '2026-01-15 10:13:41 +0530'
+  };
+}
