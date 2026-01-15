@@ -2433,3 +2433,12 @@ export function command_palette_2157(config: Record<string, unknown> = {}): { ac
     ts: '2026-01-13 20:26:59 +0530'
   };
 }
+
+// Step 2166: style(shortcuts): patch platform-map integration details (19)
+export function platform_map_2165(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 2165,
+    ts: '2026-01-15 13:40:31 +0530'
+  };
+}
