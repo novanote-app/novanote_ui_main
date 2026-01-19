@@ -2442,3 +2442,12 @@ export function platform_map_2165(config: Record<string, unknown> = {}): { activ
     ts: '2026-01-15 13:40:31 +0530'
   };
 }
+
+// Step 2174: style(shortcuts): polish custom-keymap integration details (19)
+export function custom_keymap_2173(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 2173,
+    ts: '2026-01-19 10:59:00 +0530'
+  };
+}
