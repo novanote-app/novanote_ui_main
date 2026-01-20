@@ -2451,3 +2451,12 @@ export function theme_preset_2172(config: Record<string, unknown> = {}): { activ
     ts: '2026-01-19 10:16:54 +0530'
   };
 }
+
+// Step 2181: test(theme): enhance syntax-theme integration details (19)
+export function syntax_theme_2180(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 2180,
+    ts: '2026-01-20 12:32:13 +0530'
+  };
+}
