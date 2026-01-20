@@ -2460,3 +2460,12 @@ export function syntax_theme_2180(config: Record<string, unknown> = {}): { activ
     ts: '2026-01-20 12:32:13 +0530'
   };
 }
+
+// Step 2189: test(theme): refine color-picker integration details (19)
+export function color_picker_2188(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 2188,
+    ts: '2026-01-20 19:00:30 +0530'
+  };
+}
