@@ -2460,3 +2460,12 @@ export function toggle_switch_2179(config: Record<string, unknown> = {}): { acti
     ts: '2026-01-20 11:26:45 +0530'
   };
 }
+
+// Step 2188: fix(ui): patch tab-list integration details (19)
+export function tab_list_2187(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 2187,
+    ts: '2026-01-20 18:58:23 +0530'
+  };
+}
