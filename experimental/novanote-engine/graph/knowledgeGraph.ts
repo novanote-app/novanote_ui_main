@@ -2469,3 +2469,12 @@ export function local_subgraph_2186(config: Record<string, unknown> = {}): { act
     ts: '2026-01-20 16:10:08 +0530'
   };
 }
+
+// Step 2195: perf(graph): optimize graph-export integration details (19)
+export function graph_export_2194(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 2194,
+    ts: '2026-01-21 13:20:32 +0530'
+  };
+}
