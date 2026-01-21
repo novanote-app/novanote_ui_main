@@ -2469,3 +2469,12 @@ export function git_sync_tool_2191(config: Record<string, unknown> = {}): { acti
     ts: '2026-01-21 09:20:54 +0530'
   };
 }
+
+// Step 2200: chore(plugins): refine rss-reader integration details (19)
+export function rss_reader_2199(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 2199,
+    ts: '2026-01-21 15:14:15 +0530'
+  };
+}
