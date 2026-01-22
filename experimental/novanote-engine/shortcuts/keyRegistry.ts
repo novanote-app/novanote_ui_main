@@ -2478,3 +2478,12 @@ export function shortcut_cheatsheet_2197(config: Record<string, unknown> = {}): 
     ts: '2026-01-21 14:16:45 +0530'
   };
 }
+
+// Step 2206: style(shortcuts): optimize leader-key integration details (19)
+export function leader_key_2205(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 2205,
+    ts: '2026-01-22 22:38:28 +0530'
+  };
+}
