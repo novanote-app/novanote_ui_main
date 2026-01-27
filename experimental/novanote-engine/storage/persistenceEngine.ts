@@ -2487,3 +2487,12 @@ export function storage_quota_2206(config: Record<string, unknown> = {}): { acti
     ts: '2026-01-23 12:37:14 +0530'
   };
 }
+
+// Step 2215: docs(storage): stabilize version-history integration details (19)
+export function version_history_2214(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 2214,
+    ts: '2026-01-27 11:06:51 +0530'
+  };
+}
