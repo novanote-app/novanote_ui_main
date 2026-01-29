@@ -2505,3 +2505,12 @@ export function audio_dictate_2223(config: Record<string, unknown> = {}): { acti
     ts: '2026-01-29 10:42:03 +0530'
   };
 }
+
+// Step 2232: chore(plugins): patch latex-snippets integration details (19)
+export function latex_snippets_2231(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 2231,
+    ts: '2026-01-29 22:41:34 +0530'
+  };
+}
