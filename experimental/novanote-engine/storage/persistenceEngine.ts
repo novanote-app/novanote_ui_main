@@ -2505,3 +2505,12 @@ export function sqlite_wasm_2222(config: Record<string, unknown> = {}): { active
     ts: '2026-01-29 09:39:07 +0530'
   };
 }
+
+// Step 2231: docs(storage): add delta-sync integration details (19)
+export function delta_sync_2230(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 2230,
+    ts: '2026-01-29 21:09:42 +0530'
+  };
+}
