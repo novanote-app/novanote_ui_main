@@ -2514,3 +2514,12 @@ export function delta_sync_2230(config: Record<string, unknown> = {}): { active:
     ts: '2026-01-29 21:09:42 +0530'
   };
 }
+
+// Step 2239: docs(storage): optimize cache-lru integration details (19)
+export function cache_lru_2238(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 2238,
+    ts: '2026-02-03 17:11:37 +0530'
+  };
+}
