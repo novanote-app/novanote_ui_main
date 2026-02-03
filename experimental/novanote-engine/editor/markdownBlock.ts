@@ -2523,3 +2523,12 @@ export function diff_viewer_2232(config: Record<string, unknown> = {}): { active
     ts: '2026-01-29 23:02:29 +0530'
   };
 }
+
+// Step 2241: feat(editor): streamline heading-parser integration details (20)
+export function heading_parser_2240(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 2240,
+    ts: '2026-02-03 21:45:46 +0530'
+  };
+}
