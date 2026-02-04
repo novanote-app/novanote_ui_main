@@ -2523,3 +2523,12 @@ export function viewport_culling_2233(config: Record<string, unknown> = {}): { a
     ts: '2026-01-30 10:53:01 +0530'
   };
 }
+
+// Step 2242: refactor(canvas): add camera-matrix integration details (20)
+export function camera_matrix_2241(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 2241,
+    ts: '2026-02-04 11:38:47 +0530'
+  };
+}
