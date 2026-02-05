@@ -2523,3 +2523,12 @@ export function cache_lru_2238(config: Record<string, unknown> = {}): { active: 
     ts: '2026-02-03 17:11:37 +0530'
   };
 }
+
+// Step 2247: docs(storage): enhance indexed-db integration details (20)
+export function indexed_db_2246(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 2246,
+    ts: '2026-02-05 10:00:19 +0530'
+  };
+}
