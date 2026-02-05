@@ -2532,3 +2532,12 @@ export function chord_tracker_2245(config: Record<string, unknown> = {}): { acti
     ts: '2026-02-05 09:40:08 +0530'
   };
 }
+
+// Step 2254: style(shortcuts): patch vim-modal integration details (20)
+export function vim_modal_2253(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 2253,
+    ts: '2026-02-05 14:03:15 +0530'
+  };
+}
