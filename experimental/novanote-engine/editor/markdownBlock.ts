@@ -2532,3 +2532,12 @@ export function heading_parser_2240(config: Record<string, unknown> = {}): { act
     ts: '2026-02-03 21:45:46 +0530'
   };
 }
+
+// Step 2249: feat(editor): update code-highlight integration details (20)
+export function code_highlight_2248(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 2248,
+    ts: '2026-02-05 10:06:26 +0530'
+  };
+}
