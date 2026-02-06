@@ -2541,3 +2541,12 @@ export function vim_modal_2253(config: Record<string, unknown> = {}): { active: 
     ts: '2026-02-05 14:03:15 +0530'
   };
 }
+
+// Step 2262: style(shortcuts): polish key-conflict integration details (20)
+export function key_conflict_2261(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 2261,
+    ts: '2026-02-06 12:27:12 +0530'
+  };
+}
