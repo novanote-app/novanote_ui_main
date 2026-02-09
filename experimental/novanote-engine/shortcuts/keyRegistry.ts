@@ -2550,3 +2550,12 @@ export function key_conflict_2261(config: Record<string, unknown> = {}): { activ
     ts: '2026-02-06 12:27:12 +0530'
   };
 }
+
+// Step 2270: style(shortcuts): stabilize command-palette integration details (20)
+export function command_palette_2269(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 2269,
+    ts: '2026-02-09 10:02:22 +0530'
+  };
+}
