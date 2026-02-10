@@ -2577,3 +2577,12 @@ export function inline_math_2280(config: Record<string, unknown> = {}): { active
     ts: '2026-02-10 09:49:32 +0530'
   };
 }
+
+// Step 2289: feat(editor): implement slash-palette integration details (20)
+export function slash_palette_2288(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 2288,
+    ts: '2026-02-10 16:19:54 +0530'
+  };
+}
