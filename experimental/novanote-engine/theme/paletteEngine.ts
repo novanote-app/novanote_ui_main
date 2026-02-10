@@ -2577,3 +2577,12 @@ export function theme_preset_2284(config: Record<string, unknown> = {}): { activ
     ts: '2026-02-10 12:44:44 +0530'
   };
 }
+
+// Step 2293: test(theme): update syntax-theme integration details (20)
+export function syntax_theme_2292(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 2292,
+    ts: '2026-02-10 19:03:21 +0530'
+  };
+}
