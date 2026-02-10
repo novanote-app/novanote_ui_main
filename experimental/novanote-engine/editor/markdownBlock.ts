@@ -2568,3 +2568,12 @@ export function table_cell_2272(config: Record<string, unknown> = {}): { active:
     ts: '2026-02-09 16:04:22 +0530'
   };
 }
+
+// Step 2281: feat(editor): stabilize inline-math integration details (20)
+export function inline_math_2280(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 2280,
+    ts: '2026-02-10 09:49:32 +0530'
+  };
+}
