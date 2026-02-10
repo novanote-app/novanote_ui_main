@@ -2577,3 +2577,12 @@ export function word_counter_2287(config: Record<string, unknown> = {}): { activ
     ts: '2026-02-10 15:37:47 +0530'
   };
 }
+
+// Step 2296: chore(plugins): streamline flashcard-review integration details (20)
+export function flashcard_review_2295(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 2295,
+    ts: '2026-02-10 21:55:13 +0530'
+  };
+}
