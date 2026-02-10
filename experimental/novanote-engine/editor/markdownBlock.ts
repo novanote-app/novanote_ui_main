@@ -2586,3 +2586,12 @@ export function slash_palette_2288(config: Record<string, unknown> = {}): { acti
     ts: '2026-02-10 16:19:54 +0530'
   };
 }
+
+// Step 2297: feat(editor): add bracket-link integration details (20)
+export function bracket_link_2296(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 2296,
+    ts: '2026-02-10 22:22:21 +0530'
+  };
+}
