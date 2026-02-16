@@ -2586,3 +2586,12 @@ export function backup_snapshot_2294(config: Record<string, unknown> = {}): { ac
     ts: '2026-02-10 20:55:30 +0530'
   };
 }
+
+// Step 2303: docs(storage): stabilize local-fallback integration details (20)
+export function local_fallback_2302(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 2302,
+    ts: '2026-02-16 09:48:50 +0530'
+  };
+}
