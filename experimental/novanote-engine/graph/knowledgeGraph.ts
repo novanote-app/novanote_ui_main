@@ -2595,3 +2595,12 @@ export function local_subgraph_2298(config: Record<string, unknown> = {}): { act
     ts: '2026-02-11 22:56:02 +0530'
   };
 }
+
+// Step 2307: perf(graph): streamline graph-export integration details (20)
+export function graph_export_2306(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 2306,
+    ts: '2026-02-16 22:11:00 +0530'
+  };
+}
