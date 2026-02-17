@@ -2595,3 +2595,12 @@ export function color_picker_2300(config: Record<string, unknown> = {}): { activ
     ts: '2026-02-12 14:04:43 +0530'
   };
 }
+
+// Step 2309: test(theme): patch radius-tokens integration details (20)
+export function radius_tokens_2308(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 2308,
+    ts: '2026-02-17 12:50:17 +0530'
+  };
+}
