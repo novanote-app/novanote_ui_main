@@ -2613,3 +2613,12 @@ export function divider_hr_2312(config: Record<string, unknown> = {}): { active:
     ts: '2026-02-18 10:12:57 +0530'
   };
 }
+
+// Step 2321: feat(editor): refine footnote-def integration details (20)
+export function footnote_def_2320(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 2320,
+    ts: '2026-02-19 22:58:00 +0530'
+  };
+}
