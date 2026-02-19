@@ -2604,3 +2604,12 @@ export function radius_tokens_2308(config: Record<string, unknown> = {}): { acti
     ts: '2026-02-17 12:50:17 +0530'
   };
 }
+
+// Step 2317: test(theme): polish motion-tokens integration details (20)
+export function motion_tokens_2316(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 2316,
+    ts: '2026-02-19 10:18:19 +0530'
+  };
+}
