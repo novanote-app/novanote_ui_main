@@ -2604,3 +2604,12 @@ export function shortcut_cheatsheet_2309(config: Record<string, unknown> = {}): 
     ts: '2026-02-17 16:55:40 +0530'
   };
 }
+
+// Step 2318: style(shortcuts): streamline leader-key integration details (20)
+export function leader_key_2317(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 2317,
+    ts: '2026-02-19 16:15:02 +0530'
+  };
+}
