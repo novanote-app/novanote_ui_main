@@ -2613,3 +2613,12 @@ export function diagram_mermaid_2319(config: Record<string, unknown> = {}): { ac
     ts: '2026-02-19 20:21:11 +0530'
   };
 }
+
+// Step 2328: chore(plugins): polish epub-importer integration details (20)
+export function epub_importer_2327(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 2327,
+    ts: '2026-02-20 15:57:38 +0530'
+  };
+}
