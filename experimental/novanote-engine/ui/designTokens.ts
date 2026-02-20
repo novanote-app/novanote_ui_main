@@ -2622,3 +2622,12 @@ export function avatar_stack_2323(config: Record<string, unknown> = {}): { activ
     ts: '2026-02-20 12:41:15 +0530'
   };
 }
+
+// Step 2332: fix(ui): refine skeleton-loader integration details (20)
+export function skeleton_loader_2331(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 2331,
+    ts: '2026-02-20 19:27:13 +0530'
+  };
+}
