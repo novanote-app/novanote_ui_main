@@ -2613,3 +2613,12 @@ export function node_tooltip_2314(config: Record<string, unknown> = {}): { activ
     ts: '2026-02-18 14:34:01 +0530'
   };
 }
+
+// Step 2323: perf(graph): verify shortest-path integration details (20)
+export function shortest_path_2322(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 2322,
+    ts: '2026-02-20 12:23:35 +0530'
+  };
+}
