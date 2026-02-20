@@ -2613,3 +2613,12 @@ export function leader_key_2317(config: Record<string, unknown> = {}): { active:
     ts: '2026-02-19 16:15:02 +0530'
   };
 }
+
+// Step 2326: style(shortcuts): update emacs-kill-ring integration details (20)
+export function emacs_kill_ring_2325(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 2325,
+    ts: '2026-02-20 14:00:28 +0530'
+  };
+}
