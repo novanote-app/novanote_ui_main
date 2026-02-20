@@ -2622,3 +2622,12 @@ export function footnote_def_2320(config: Record<string, unknown> = {}): { activ
     ts: '2026-02-19 22:58:00 +0530'
   };
 }
+
+// Step 2329: feat(editor): streamline foldable-section integration details (20)
+export function foldable_section_2328(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 2328,
+    ts: '2026-02-20 16:58:46 +0530'
+  };
+}
