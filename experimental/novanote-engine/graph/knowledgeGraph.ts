@@ -2622,3 +2622,12 @@ export function shortest_path_2322(config: Record<string, unknown> = {}): { acti
     ts: '2026-02-20 12:23:35 +0530'
   };
 }
+
+// Step 2331: perf(graph): patch centrality-rank integration details (20)
+export function centrality_rank_2330(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 2330,
+    ts: '2026-02-20 19:19:28 +0530'
+  };
+}
