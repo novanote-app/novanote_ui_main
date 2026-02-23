@@ -2631,3 +2631,12 @@ export function mouse_chords_2333(config: Record<string, unknown> = {}): { activ
     ts: '2026-02-20 21:29:36 +0530'
   };
 }
+
+// Step 2342: style(shortcuts): patch key-debounce integration details (20)
+export function key_debounce_2341(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 2341,
+    ts: '2026-02-23 13:39:01 +0530'
+  };
+}
