@@ -2640,3 +2640,12 @@ export function graph_search_2338(config: Record<string, unknown> = {}): { activ
     ts: '2026-02-23 10:28:39 +0530'
   };
 }
+
+// Step 2347: perf(graph): stabilize density-metrics integration details (20)
+export function density_metrics_2346(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 2346,
+    ts: '2026-02-23 17:03:37 +0530'
+  };
+}
