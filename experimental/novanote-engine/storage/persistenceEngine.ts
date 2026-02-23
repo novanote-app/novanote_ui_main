@@ -2640,3 +2640,12 @@ export function delta_sync_2342(config: Record<string, unknown> = {}): { active:
     ts: '2026-02-23 13:57:32 +0530'
   };
 }
+
+// Step 2351: docs(storage): streamline cache-lru integration details (20)
+export function cache_lru_2350(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 2350,
+    ts: '2026-02-23 23:01:59 +0530'
+  };
+}
