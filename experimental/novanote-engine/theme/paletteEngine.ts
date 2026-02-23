@@ -2631,3 +2631,12 @@ export function elevation_shadow_2332(config: Record<string, unknown> = {}): { a
     ts: '2026-02-20 21:02:41 +0530'
   };
 }
+
+// Step 2341: test(theme): add accent-tinting integration details (20)
+export function accent_tinting_2340(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 2340,
+    ts: '2026-02-23 13:19:48 +0530'
+  };
+}
