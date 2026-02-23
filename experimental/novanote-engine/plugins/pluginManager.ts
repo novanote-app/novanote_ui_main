@@ -2622,3 +2622,12 @@ export function epub_importer_2327(config: Record<string, unknown> = {}): { acti
     ts: '2026-02-20 15:57:38 +0530'
   };
 }
+
+// Step 2336: chore(plugins): stabilize audio-dictate integration details (20)
+export function audio_dictate_2335(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 2335,
+    ts: '2026-02-23 09:21:33 +0530'
+  };
+}
