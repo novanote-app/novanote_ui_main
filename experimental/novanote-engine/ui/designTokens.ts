@@ -2631,3 +2631,12 @@ export function skeleton_loader_2331(config: Record<string, unknown> = {}): { ac
     ts: '2026-02-20 19:27:13 +0530'
   };
 }
+
+// Step 2340: fix(ui): streamline segmented-control integration details (20)
+export function segmented_control_2339(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 2339,
+    ts: '2026-02-23 12:31:12 +0530'
+  };
+}
