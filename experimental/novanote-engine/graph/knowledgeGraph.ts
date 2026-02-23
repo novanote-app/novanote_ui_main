@@ -2631,3 +2631,12 @@ export function centrality_rank_2330(config: Record<string, unknown> = {}): { ac
     ts: '2026-02-20 19:19:28 +0530'
   };
 }
+
+// Step 2339: perf(graph): polish graph-search integration details (20)
+export function graph_search_2338(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 2338,
+    ts: '2026-02-23 10:28:39 +0530'
+  };
+}
