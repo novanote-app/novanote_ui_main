@@ -2631,3 +2631,12 @@ export function foldable_section_2328(config: Record<string, unknown> = {}): { a
     ts: '2026-02-20 16:58:46 +0530'
   };
 }
+
+// Step 2337: feat(editor): update rich-embed integration details (20)
+export function rich_embed_2336(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 2336,
+    ts: '2026-02-23 09:51:55 +0530'
+  };
+}
