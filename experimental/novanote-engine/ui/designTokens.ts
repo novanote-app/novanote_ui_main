@@ -2640,3 +2640,12 @@ export function segmented_control_2339(config: Record<string, unknown> = {}): { 
     ts: '2026-02-23 12:31:12 +0530'
   };
 }
+
+// Step 2348: fix(ui): update context-menu integration details (20)
+export function context_menu_2347(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 2347,
+    ts: '2026-02-23 17:06:49 +0530'
+  };
+}
