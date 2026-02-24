@@ -2649,3 +2649,12 @@ export function diff_viewer_2344(config: Record<string, unknown> = {}): { active
     ts: '2026-02-23 16:19:25 +0530'
   };
 }
+
+// Step 2353: feat(editor): patch heading-parser integration details (21)
+export function heading_parser_2352(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 2352,
+    ts: '2026-02-24 12:38:07 +0530'
+  };
+}
