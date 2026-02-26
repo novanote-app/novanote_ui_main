@@ -2658,3 +2658,12 @@ export function heading_parser_2352(config: Record<string, unknown> = {}): { act
     ts: '2026-02-24 12:38:07 +0530'
   };
 }
+
+// Step 2361: feat(editor): polish code-highlight integration details (21)
+export function code_highlight_2360(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 2360,
+    ts: '2026-02-26 15:11:07 +0530'
+  };
+}
