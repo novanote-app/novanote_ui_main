@@ -2667,3 +2667,12 @@ export function code_highlight_2360(config: Record<string, unknown> = {}): { act
     ts: '2026-02-26 15:11:07 +0530'
   };
 }
+
+// Step 2369: feat(editor): stabilize task-item integration details (21)
+export function task_item_2368(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 2368,
+    ts: '2026-02-26 23:03:24 +0530'
+  };
+}
