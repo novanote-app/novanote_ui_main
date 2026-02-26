@@ -2658,3 +2658,12 @@ export function force_sim_2354(config: Record<string, unknown> = {}): { active: 
     ts: '2026-02-26 09:36:05 +0530'
   };
 }
+
+// Step 2363: perf(graph): add backlink-cache integration details (21)
+export function backlink_cache_2362(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 2362,
+    ts: '2026-02-26 17:02:50 +0530'
+  };
+}
