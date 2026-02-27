@@ -2667,3 +2667,12 @@ export function sticky_note_2361(config: Record<string, unknown> = {}): { active
     ts: '2026-02-26 16:03:38 +0530'
   };
 }
+
+// Step 2370: refactor(canvas): update bezier-arrow integration details (21)
+export function bezier_arrow_2369(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 2369,
+    ts: '2026-02-27 14:17:38 +0530'
+  };
+}
