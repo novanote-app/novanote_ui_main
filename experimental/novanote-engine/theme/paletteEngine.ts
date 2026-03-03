@@ -2676,3 +2676,12 @@ export function contrast_wcag_2372(config: Record<string, unknown> = {}): { acti
     ts: '2026-03-03 10:13:06 +0530'
   };
 }
+
+// Step 2381: test(theme): update font-scale integration details (21)
+export function font_scale_2380(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 2380,
+    ts: '2026-03-03 13:34:10 +0530'
+  };
+}
