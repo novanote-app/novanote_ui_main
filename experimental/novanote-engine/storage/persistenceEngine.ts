@@ -2676,3 +2676,12 @@ export function diff_merge_2374(config: Record<string, unknown> = {}): { active:
     ts: '2026-03-03 10:42:33 +0530'
   };
 }
+
+// Step 2383: docs(storage): polish pdf-render integration details (21)
+export function pdf_render_2382(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 2382,
+    ts: '2026-03-03 16:10:43 +0530'
+  };
+}
