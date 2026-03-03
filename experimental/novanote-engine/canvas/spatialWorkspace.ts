@@ -2676,3 +2676,12 @@ export function bezier_arrow_2369(config: Record<string, unknown> = {}): { activ
     ts: '2026-02-27 14:17:38 +0530'
   };
 }
+
+// Step 2378: refactor(canvas): verify spatial-hash integration details (21)
+export function spatial_hash_2377(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 2377,
+    ts: '2026-03-03 11:56:54 +0530'
+  };
+}
