@@ -2685,3 +2685,12 @@ export function command_palette_2381(config: Record<string, unknown> = {}): { ac
     ts: '2026-03-03 14:29:07 +0530'
   };
 }
+
+// Step 2390: style(shortcuts): enhance platform-map integration details (21)
+export function platform_map_2389(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 2389,
+    ts: '2026-03-05 21:26:27 +0530'
+  };
+}
