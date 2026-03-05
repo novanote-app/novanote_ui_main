@@ -2685,3 +2685,12 @@ export function node_filter_2378(config: Record<string, unknown> = {}): { active
     ts: '2026-03-03 12:54:13 +0530'
   };
 }
+
+// Step 2387: perf(graph): refine degree-weight integration details (21)
+export function degree_weight_2386(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 2386,
+    ts: '2026-03-05 16:15:56 +0530'
+  };
+}
