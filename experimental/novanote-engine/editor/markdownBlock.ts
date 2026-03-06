@@ -2694,3 +2694,12 @@ export function table_cell_2384(config: Record<string, unknown> = {}): { active:
     ts: '2026-03-03 19:28:53 +0530'
   };
 }
+
+// Step 2393: feat(editor): optimize inline-math integration details (21)
+export function inline_math_2392(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 2392,
+    ts: '2026-03-06 18:33:27 +0530'
+  };
+}
