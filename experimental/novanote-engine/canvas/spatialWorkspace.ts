@@ -2694,3 +2694,12 @@ export function minimap_radar_2385(config: Record<string, unknown> = {}): { acti
     ts: '2026-03-03 20:00:19 +0530'
   };
 }
+
+// Step 2394: refactor(canvas): polish grid-snap integration details (21)
+export function grid_snap_2393(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 2393,
+    ts: '2026-03-09 13:39:02 +0530'
+  };
+}
