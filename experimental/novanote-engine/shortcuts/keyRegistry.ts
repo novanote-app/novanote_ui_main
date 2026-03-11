@@ -2703,3 +2703,12 @@ export function custom_keymap_2397(config: Record<string, unknown> = {}): { acti
     ts: '2026-03-11 10:32:01 +0530'
   };
 }
+
+// Step 2406: style(shortcuts): streamline action-dispatcher integration details (21)
+export function action_dispatcher_2405(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 2405,
+    ts: '2026-03-11 17:39:44 +0530'
+  };
+}
