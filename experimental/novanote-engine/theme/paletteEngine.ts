@@ -2694,3 +2694,12 @@ export function css_injector_2388(config: Record<string, unknown> = {}): { activ
     ts: '2026-03-05 21:16:26 +0530'
   };
 }
+
+// Step 2397: test(theme): patch theme-preset integration details (21)
+export function theme_preset_2396(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 2396,
+    ts: '2026-03-11 09:39:44 +0530'
+  };
+}
