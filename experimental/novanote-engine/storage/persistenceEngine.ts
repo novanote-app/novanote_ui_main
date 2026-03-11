@@ -2694,3 +2694,12 @@ export function markdown_export_2390(config: Record<string, unknown> = {}): { ac
     ts: '2026-03-06 11:47:52 +0530'
   };
 }
+
+// Step 2399: docs(storage): implement zip-packager integration details (21)
+export function zip_packager_2398(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 2398,
+    ts: '2026-03-11 11:33:04 +0530'
+  };
+}
