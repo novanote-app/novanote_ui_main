@@ -2703,3 +2703,12 @@ export function theme_preset_2396(config: Record<string, unknown> = {}): { activ
     ts: '2026-03-11 09:39:44 +0530'
   };
 }
+
+// Step 2405: test(theme): polish syntax-theme integration details (21)
+export function syntax_theme_2404(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 2404,
+    ts: '2026-03-11 17:16:56 +0530'
+  };
+}
