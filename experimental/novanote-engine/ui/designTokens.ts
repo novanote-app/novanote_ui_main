@@ -2694,3 +2694,12 @@ export function dropdown_menu_2387(config: Record<string, unknown> = {}): { acti
     ts: '2026-03-05 19:11:52 +0530'
   };
 }
+
+// Step 2396: fix(ui): add slider-bar integration details (21)
+export function slider_bar_2395(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 2395,
+    ts: '2026-03-11 09:15:24 +0530'
+  };
+}
