@@ -2721,3 +2721,12 @@ export function key_recorder_2413(config: Record<string, unknown> = {}): { activ
     ts: '2026-03-12 15:07:23 +0530'
   };
 }
+
+// Step 2422: style(shortcuts): verify shortcut-cheatsheet integration details (21)
+export function shortcut_cheatsheet_2421(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 2421,
+    ts: '2026-03-12 22:58:49 +0530'
+  };
+}
