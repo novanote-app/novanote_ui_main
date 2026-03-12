@@ -2712,3 +2712,12 @@ export function action_dispatcher_2405(config: Record<string, unknown> = {}): { 
     ts: '2026-03-11 17:39:44 +0530'
   };
 }
+
+// Step 2414: style(shortcuts): update key-recorder integration details (21)
+export function key_recorder_2413(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 2413,
+    ts: '2026-03-12 15:07:23 +0530'
+  };
+}
