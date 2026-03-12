@@ -2721,3 +2721,12 @@ export function color_picker_2412(config: Record<string, unknown> = {}): { activ
     ts: '2026-03-12 13:10:48 +0530'
   };
 }
+
+// Step 2421: test(theme): implement radius-tokens integration details (21)
+export function radius_tokens_2420(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 2420,
+    ts: '2026-03-12 21:12:41 +0530'
+  };
+}
