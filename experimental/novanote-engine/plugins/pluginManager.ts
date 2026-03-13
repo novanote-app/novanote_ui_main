@@ -2721,3 +2721,12 @@ export function git_sync_tool_2415(config: Record<string, unknown> = {}): { acti
     ts: '2026-03-12 17:55:12 +0530'
   };
 }
+
+// Step 2424: chore(plugins): stabilize rss-reader integration details (21)
+export function rss_reader_2423(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 2423,
+    ts: '2026-03-13 13:46:38 +0530'
+  };
+}
