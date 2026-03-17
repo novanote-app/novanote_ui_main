@@ -2730,3 +2730,12 @@ export function graph_export_2418(config: Record<string, unknown> = {}): { activ
     ts: '2026-03-12 19:55:44 +0530'
   };
 }
+
+// Step 2427: perf(graph): polish node-tooltip integration details (21)
+export function node_tooltip_2426(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 2426,
+    ts: '2026-03-17 13:51:05 +0530'
+  };
+}
