@@ -2730,3 +2730,12 @@ export function radius_tokens_2420(config: Record<string, unknown> = {}): { acti
     ts: '2026-03-12 21:12:41 +0530'
   };
 }
+
+// Step 2429: test(theme): add motion-tokens integration details (21)
+export function motion_tokens_2428(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 2428,
+    ts: '2026-03-17 17:08:22 +0530'
+  };
+}
