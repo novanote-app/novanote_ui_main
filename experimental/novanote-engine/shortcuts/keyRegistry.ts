@@ -2739,3 +2739,12 @@ export function leader_key_2429(config: Record<string, unknown> = {}): { active:
     ts: '2026-03-18 10:51:35 +0530'
   };
 }
+
+// Step 2438: style(shortcuts): polish emacs-kill-ring integration details (21)
+export function emacs_kill_ring_2437(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 2437,
+    ts: '2026-03-18 21:20:14 +0530'
+  };
+}
