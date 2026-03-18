@@ -2730,3 +2730,12 @@ export function crypto_vault_2422(config: Record<string, unknown> = {}): { activ
     ts: '2026-03-13 11:47:50 +0530'
   };
 }
+
+// Step 2431: docs(storage): refine storage-quota integration details (21)
+export function storage_quota_2430(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 2430,
+    ts: '2026-03-18 12:13:56 +0530'
+  };
+}
