@@ -2730,3 +2730,12 @@ export function shortcut_cheatsheet_2421(config: Record<string, unknown> = {}): 
     ts: '2026-03-12 22:58:49 +0530'
   };
 }
+
+// Step 2430: style(shortcuts): patch leader-key integration details (21)
+export function leader_key_2429(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 2429,
+    ts: '2026-03-18 10:51:35 +0530'
+  };
+}
