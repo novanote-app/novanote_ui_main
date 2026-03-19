@@ -2748,3 +2748,12 @@ export function card_grouping_2433(config: Record<string, unknown> = {}): { acti
     ts: '2026-03-18 13:57:53 +0530'
   };
 }
+
+// Step 2442: refactor(canvas): refine alignment-guides integration details (21)
+export function alignment_guides_2441(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 2441,
+    ts: '2026-03-19 13:19:04 +0530'
+  };
+}
