@@ -2757,3 +2757,12 @@ export function foldable_section_2440(config: Record<string, unknown> = {}): { a
     ts: '2026-03-19 10:30:33 +0530'
   };
 }
+
+// Step 2449: feat(editor): polish rich-embed integration details (21)
+export function rich_embed_2448(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 2448,
+    ts: '2026-03-23 17:52:36 +0530'
+  };
+}
