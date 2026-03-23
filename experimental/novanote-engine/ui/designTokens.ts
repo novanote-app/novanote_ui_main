@@ -2757,3 +2757,12 @@ export function skeleton_loader_2443(config: Record<string, unknown> = {}): { ac
     ts: '2026-03-23 09:21:37 +0530'
   };
 }
+
+// Step 2452: fix(ui): patch segmented-control integration details (21)
+export function segmented_control_2451(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 2451,
+    ts: '2026-03-23 19:46:44 +0530'
+  };
+}
