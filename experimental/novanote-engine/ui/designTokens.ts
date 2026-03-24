@@ -2766,3 +2766,12 @@ export function segmented_control_2451(config: Record<string, unknown> = {}): { 
     ts: '2026-03-23 19:46:44 +0530'
   };
 }
+
+// Step 2460: fix(ui): polish context-menu integration details (21)
+export function context_menu_2459(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 2459,
+    ts: '2026-03-24 13:24:25 +0530'
+  };
+}
