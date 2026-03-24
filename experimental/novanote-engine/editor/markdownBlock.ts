@@ -2775,3 +2775,12 @@ export function diff_viewer_2456(config: Record<string, unknown> = {}): { active
     ts: '2026-03-24 10:41:27 +0530'
   };
 }
+
+// Step 2465: feat(editor): implement heading-parser integration details (22)
+export function heading_parser_2464(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 2464,
+    ts: '2026-03-24 16:31:09 +0530'
+  };
+}
