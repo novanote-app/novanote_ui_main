@@ -2766,3 +2766,12 @@ export function accent_tinting_2452(config: Record<string, unknown> = {}): { act
     ts: '2026-03-23 19:58:07 +0530'
   };
 }
+
+// Step 2461: test(theme): streamline oled-pure-black integration details (21)
+export function oled_pure_black_2460(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 2460,
+    ts: '2026-03-24 13:55:34 +0530'
+  };
+}
