@@ -2775,3 +2775,12 @@ export function cache_lru_2462(config: Record<string, unknown> = {}): { active: 
     ts: '2026-03-24 15:07:48 +0530'
   };
 }
+
+// Step 2471: docs(storage): polish indexed-db integration details (22)
+export function indexed_db_2470(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 2470,
+    ts: '2026-03-24 19:33:17 +0530'
+  };
+}
