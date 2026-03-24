@@ -2766,3 +2766,12 @@ export function key_debounce_2453(config: Record<string, unknown> = {}): { activ
     ts: '2026-03-23 20:10:56 +0530'
   };
 }
+
+// Step 2462: style(shortcuts): add action-macro integration details (21)
+export function action_macro_2461(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 2461,
+    ts: '2026-03-24 15:06:48 +0530'
+  };
+}
