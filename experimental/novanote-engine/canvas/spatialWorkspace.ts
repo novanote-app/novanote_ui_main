@@ -2784,3 +2784,12 @@ export function camera_matrix_2465(config: Record<string, unknown> = {}): { acti
     ts: '2026-03-24 17:13:00 +0530'
   };
 }
+
+// Step 2474: refactor(canvas): patch sticky-note integration details (22)
+export function sticky_note_2473(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 2473,
+    ts: '2026-03-26 10:11:10 +0530'
+  };
+}
