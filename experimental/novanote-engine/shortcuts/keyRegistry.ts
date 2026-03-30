@@ -2793,3 +2793,12 @@ export function vim_modal_2477(config: Record<string, unknown> = {}): { active: 
     ts: '2026-03-26 15:22:38 +0530'
   };
 }
+
+// Step 2486: style(shortcuts): refine key-conflict integration details (22)
+export function key_conflict_2485(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 2485,
+    ts: '2026-03-30 20:38:22 +0530'
+  };
+}
