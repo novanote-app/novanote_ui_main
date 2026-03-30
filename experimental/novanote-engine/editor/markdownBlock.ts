@@ -2793,3 +2793,12 @@ export function code_highlight_2472(config: Record<string, unknown> = {}): { act
     ts: '2026-03-24 21:48:01 +0530'
   };
 }
+
+// Step 2481: feat(editor): optimize task-item integration details (22)
+export function task_item_2480(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 2480,
+    ts: '2026-03-30 10:40:50 +0530'
+  };
+}
