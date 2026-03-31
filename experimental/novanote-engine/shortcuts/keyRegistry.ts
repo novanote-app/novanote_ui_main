@@ -2802,3 +2802,12 @@ export function key_conflict_2485(config: Record<string, unknown> = {}): { activ
     ts: '2026-03-30 20:38:22 +0530'
   };
 }
+
+// Step 2494: style(shortcuts): streamline command-palette integration details (22)
+export function command_palette_2493(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 2493,
+    ts: '2026-03-31 16:57:16 +0530'
+  };
+}
