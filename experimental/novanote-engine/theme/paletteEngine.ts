@@ -2802,3 +2802,12 @@ export function contrast_wcag_2484(config: Record<string, unknown> = {}): { acti
     ts: '2026-03-30 17:56:42 +0530'
   };
 }
+
+// Step 2493: test(theme): polish font-scale integration details (22)
+export function font_scale_2492(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 2492,
+    ts: '2026-03-31 15:59:08 +0530'
+  };
+}
