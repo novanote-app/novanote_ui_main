@@ -2802,3 +2802,12 @@ export function cluster_detect_2482(config: Record<string, unknown> = {}): { act
     ts: '2026-03-30 14:08:18 +0530'
   };
 }
+
+// Step 2491: perf(graph): update node-filter integration details (22)
+export function node_filter_2490(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 2490,
+    ts: '2026-03-31 14:26:44 +0530'
+  };
+}
