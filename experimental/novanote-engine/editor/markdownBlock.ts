@@ -2820,3 +2820,12 @@ export function table_cell_2496(config: Record<string, unknown> = {}): { active:
     ts: '2026-03-31 18:46:29 +0530'
   };
 }
+
+// Step 2505: feat(editor): streamline inline-math integration details (22)
+export function inline_math_2504(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 2504,
+    ts: '2026-04-22 12:57:13 +0530'
+  };
+}
