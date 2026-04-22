@@ -2820,3 +2820,12 @@ export function minimap_radar_2497(config: Record<string, unknown> = {}): { acti
     ts: '2026-03-31 19:57:48 +0530'
   };
 }
+
+// Step 2506: refactor(canvas): add grid-snap integration details (22)
+export function grid_snap_2505(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 2505,
+    ts: '2026-04-22 16:14:08 +0530'
+  };
+}
