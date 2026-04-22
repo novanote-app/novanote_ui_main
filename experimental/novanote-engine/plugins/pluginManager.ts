@@ -2820,3 +2820,12 @@ export function pomodoro_timer_2503(config: Record<string, unknown> = {}): { act
     ts: '2026-04-22 12:35:51 +0530'
   };
 }
+
+// Step 2512: chore(plugins): stabilize word-counter integration details (22)
+export function word_counter_2511(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 2511,
+    ts: '2026-04-22 20:07:35 +0530'
+  };
+}
