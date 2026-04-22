@@ -2829,3 +2829,12 @@ export function grid_snap_2505(config: Record<string, unknown> = {}): { active: 
     ts: '2026-04-22 16:14:08 +0530'
   };
 }
+
+// Step 2514: refactor(canvas): optimize lasso-select integration details (22)
+export function lasso_select_2513(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 2513,
+    ts: '2026-04-22 20:54:54 +0530'
+  };
+}
