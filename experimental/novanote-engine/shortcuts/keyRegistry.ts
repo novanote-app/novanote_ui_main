@@ -2820,3 +2820,12 @@ export function platform_map_2501(config: Record<string, unknown> = {}): { activ
     ts: '2026-04-22 11:44:50 +0530'
   };
 }
+
+// Step 2510: style(shortcuts): verify custom-keymap integration details (22)
+export function custom_keymap_2509(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 2509,
+    ts: '2026-04-22 19:41:53 +0530'
+  };
+}
