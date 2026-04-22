@@ -2811,3 +2811,12 @@ export function font_scale_2492(config: Record<string, unknown> = {}): { active:
     ts: '2026-03-31 15:59:08 +0530'
   };
 }
+
+// Step 2501: test(theme): stabilize css-injector integration details (22)
+export function css_injector_2500(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 2500,
+    ts: '2026-04-22 11:27:19 +0530'
+  };
+}
