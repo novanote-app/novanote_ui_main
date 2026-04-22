@@ -2811,3 +2811,12 @@ export function pdf_render_2494(config: Record<string, unknown> = {}): { active:
     ts: '2026-03-31 17:14:15 +0530'
   };
 }
+
+// Step 2503: docs(storage): optimize markdown-export integration details (22)
+export function markdown_export_2502(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 2502,
+    ts: '2026-04-22 11:51:57 +0530'
+  };
+}
