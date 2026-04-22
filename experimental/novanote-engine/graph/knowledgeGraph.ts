@@ -2829,3 +2829,12 @@ export function link_type_2506(config: Record<string, unknown> = {}): { active: 
     ts: '2026-04-22 17:18:32 +0530'
   };
 }
+
+// Step 2515: perf(graph): polish orphan-finder integration details (22)
+export function orphan_finder_2514(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 2514,
+    ts: '2026-04-22 23:04:13 +0530'
+  };
+}
