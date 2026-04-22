@@ -2820,3 +2820,12 @@ export function degree_weight_2498(config: Record<string, unknown> = {}): { acti
     ts: '2026-03-31 20:03:49 +0530'
   };
 }
+
+// Step 2507: perf(graph): patch link-type integration details (22)
+export function link_type_2506(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 2506,
+    ts: '2026-04-22 17:18:32 +0530'
+  };
+}
