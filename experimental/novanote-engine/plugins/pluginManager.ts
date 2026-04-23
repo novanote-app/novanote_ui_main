@@ -2838,3 +2838,12 @@ export function flashcard_review_2519(config: Record<string, unknown> = {}): { a
     ts: '2026-04-23 11:36:53 +0530'
   };
 }
+
+// Step 2528: chore(plugins): add git-sync-tool integration details (22)
+export function git_sync_tool_2527(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 2527,
+    ts: '2026-04-23 15:06:30 +0530'
+  };
+}
