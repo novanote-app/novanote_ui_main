@@ -2829,3 +2829,12 @@ export function theme_preset_2508(config: Record<string, unknown> = {}): { activ
     ts: '2026-04-22 19:21:21 +0530'
   };
 }
+
+// Step 2517: test(theme): add syntax-theme integration details (22)
+export function syntax_theme_2516(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 2516,
+    ts: '2026-04-23 09:57:07 +0530'
+  };
+}
