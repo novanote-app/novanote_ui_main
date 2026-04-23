@@ -2856,3 +2856,12 @@ export function blockquote_2528(config: Record<string, unknown> = {}): { active:
     ts: '2026-04-23 16:17:09 +0530'
   };
 }
+
+// Step 2537: feat(editor): polish divider-hr integration details (22)
+export function divider_hr_2536(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 2536,
+    ts: '2026-04-23 20:05:07 +0530'
+  };
+}
