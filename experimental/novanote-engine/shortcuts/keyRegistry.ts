@@ -2856,3 +2856,12 @@ export function shortcut_cheatsheet_2533(config: Record<string, unknown> = {}): 
     ts: '2026-04-23 19:17:57 +0530'
   };
 }
+
+// Step 2542: style(shortcuts): implement leader-key integration details (22)
+export function leader_key_2541(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 2541,
+    ts: '2026-04-23 22:58:33 +0530'
+  };
+}
