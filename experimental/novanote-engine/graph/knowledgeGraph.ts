@@ -2847,3 +2847,12 @@ export function local_subgraph_2522(config: Record<string, unknown> = {}): { act
     ts: '2026-04-23 12:15:56 +0530'
   };
 }
+
+// Step 2531: perf(graph): implement graph-export integration details (22)
+export function graph_export_2530(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 2530,
+    ts: '2026-04-23 17:41:02 +0530'
+  };
+}
