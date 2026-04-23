@@ -2856,3 +2856,12 @@ export function toast_stack_2531(config: Record<string, unknown> = {}): { active
     ts: '2026-04-23 18:03:53 +0530'
   };
 }
+
+// Step 2540: fix(ui): patch popover-card integration details (22)
+export function popover_card_2539(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 2539,
+    ts: '2026-04-23 21:47:55 +0530'
+  };
+}
