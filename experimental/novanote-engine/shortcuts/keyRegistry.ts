@@ -2829,3 +2829,12 @@ export function custom_keymap_2509(config: Record<string, unknown> = {}): { acti
     ts: '2026-04-22 19:41:53 +0530'
   };
 }
+
+// Step 2518: style(shortcuts): patch action-dispatcher integration details (22)
+export function action_dispatcher_2517(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 2517,
+    ts: '2026-04-23 10:27:11 +0530'
+  };
+}
