@@ -2838,3 +2838,12 @@ export function lasso_select_2513(config: Record<string, unknown> = {}): { activ
     ts: '2026-04-22 20:54:54 +0530'
   };
 }
+
+// Step 2522: refactor(canvas): enhance layer-stack integration details (22)
+export function layer_stack_2521(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 2521,
+    ts: '2026-04-23 12:11:33 +0530'
+  };
+}
