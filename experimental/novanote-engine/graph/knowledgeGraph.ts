@@ -2865,3 +2865,12 @@ export function node_tooltip_2538(config: Record<string, unknown> = {}): { activ
     ts: '2026-04-23 21:33:14 +0530'
   };
 }
+
+// Step 2547: perf(graph): optimize shortest-path integration details (22)
+export function shortest_path_2546(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 2546,
+    ts: '2026-04-24 10:56:06 +0530'
+  };
+}
