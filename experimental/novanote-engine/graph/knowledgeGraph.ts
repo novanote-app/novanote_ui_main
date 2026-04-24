@@ -2883,3 +2883,12 @@ export function centrality_rank_2554(config: Record<string, unknown> = {}): { ac
     ts: '2026-04-24 14:59:00 +0530'
   };
 }
+
+// Step 2563: perf(graph): refine graph-search integration details (22)
+export function graph_search_2562(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 2562,
+    ts: '2026-04-24 18:58:17 +0530'
+  };
+}
