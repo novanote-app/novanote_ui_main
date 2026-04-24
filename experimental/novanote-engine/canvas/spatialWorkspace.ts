@@ -2874,3 +2874,12 @@ export function card_grouping_2545(config: Record<string, unknown> = {}): { acti
     ts: '2026-04-24 10:33:21 +0530'
   };
 }
+
+// Step 2554: refactor(canvas): verify alignment-guides integration details (22)
+export function alignment_guides_2553(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 2553,
+    ts: '2026-04-24 14:39:35 +0530'
+  };
+}
