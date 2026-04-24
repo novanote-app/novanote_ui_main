@@ -2883,3 +2883,12 @@ export function mouse_chords_2557(config: Record<string, unknown> = {}): { activ
     ts: '2026-04-24 16:06:08 +0530'
   };
 }
+
+// Step 2566: style(shortcuts): enhance key-debounce integration details (22)
+export function key_debounce_2565(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 2565,
+    ts: '2026-04-24 21:41:44 +0530'
+  };
+}
