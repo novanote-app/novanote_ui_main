@@ -2883,3 +2883,12 @@ export function alignment_guides_2553(config: Record<string, unknown> = {}): { a
     ts: '2026-04-24 14:39:35 +0530'
   };
 }
+
+// Step 2562: refactor(canvas): patch freehand-ink integration details (22)
+export function freehand_ink_2561(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 2561,
+    ts: '2026-04-24 17:56:45 +0530'
+  };
+}
