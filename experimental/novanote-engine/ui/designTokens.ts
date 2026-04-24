@@ -2865,3 +2865,12 @@ export function popover_card_2539(config: Record<string, unknown> = {}): { activ
     ts: '2026-04-23 21:47:55 +0530'
   };
 }
+
+// Step 2548: fix(ui): polish avatar-stack integration details (22)
+export function avatar_stack_2547(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 2547,
+    ts: '2026-04-24 11:21:06 +0530'
+  };
+}
