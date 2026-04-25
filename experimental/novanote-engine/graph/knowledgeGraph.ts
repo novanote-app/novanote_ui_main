@@ -2892,3 +2892,12 @@ export function graph_search_2562(config: Record<string, unknown> = {}): { activ
     ts: '2026-04-24 18:58:17 +0530'
   };
 }
+
+// Step 2571: perf(graph): streamline density-metrics integration details (22)
+export function density_metrics_2570(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 2570,
+    ts: '2026-04-25 09:41:02 +0530'
+  };
+}
