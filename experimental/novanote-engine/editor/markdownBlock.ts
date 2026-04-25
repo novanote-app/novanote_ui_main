@@ -2910,3 +2910,12 @@ export function heading_parser_2576(config: Record<string, unknown> = {}): { act
     ts: '2026-04-25 12:27:59 +0530'
   };
 }
+
+// Step 2585: feat(editor): refine code-highlight integration details (23)
+export function code_highlight_2584(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 2584,
+    ts: '2026-04-25 17:45:22 +0530'
+  };
+}
