@@ -2919,3 +2919,12 @@ export function code_highlight_2584(config: Record<string, unknown> = {}): { act
     ts: '2026-04-25 17:45:22 +0530'
   };
 }
+
+// Step 2593: feat(editor): streamline task-item integration details (23)
+export function task_item_2592(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 2592,
+    ts: '2026-04-25 21:41:56 +0530'
+  };
+}
