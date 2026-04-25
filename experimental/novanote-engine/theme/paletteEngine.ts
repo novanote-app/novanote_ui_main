@@ -2901,3 +2901,12 @@ export function oled_pure_black_2572(config: Record<string, unknown> = {}): { ac
     ts: '2026-04-25 10:00:50 +0530'
   };
 }
+
+// Step 2581: test(theme): polish hsl-token integration details (23)
+export function hsl_token_2580(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 2580,
+    ts: '2026-04-25 14:05:09 +0530'
+  };
+}
