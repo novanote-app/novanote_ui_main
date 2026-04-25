@@ -2919,3 +2919,12 @@ export function backlink_cache_2586(config: Record<string, unknown> = {}): { act
     ts: '2026-04-25 18:40:45 +0530'
   };
 }
+
+// Step 2595: perf(graph): patch cluster-detect integration details (23)
+export function cluster_detect_2594(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 2594,
+    ts: '2026-04-25 22:36:19 +0530'
+  };
+}
