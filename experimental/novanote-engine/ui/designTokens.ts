@@ -2901,3 +2901,12 @@ export function context_menu_2571(config: Record<string, unknown> = {}): { activ
     ts: '2026-04-25 09:43:56 +0530'
   };
 }
+
+// Step 2580: fix(ui): optimize button-core integration details (23)
+export function button_core_2579(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 2579,
+    ts: '2026-04-25 13:50:30 +0530'
+  };
+}
