@@ -2919,3 +2919,12 @@ export function auto_saver_2590(config: Record<string, unknown> = {}): { active:
     ts: '2026-04-25 20:36:36 +0530'
   };
 }
+
+// Step 2599: docs(storage): enhance diff-merge integration details (23)
+export function diff_merge_2598(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 2598,
+    ts: '2026-04-26 10:02:31 +0530'
+  };
+}
