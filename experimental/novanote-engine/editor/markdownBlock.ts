@@ -2937,3 +2937,12 @@ export function callout_box_2600(config: Record<string, unknown> = {}): { active
     ts: '2026-04-26 11:17:59 +0530'
   };
 }
+
+// Step 2609: feat(editor): verify table-cell integration details (23)
+export function table_cell_2608(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 2608,
+    ts: '2026-04-26 17:56:24 +0530'
+  };
+}
