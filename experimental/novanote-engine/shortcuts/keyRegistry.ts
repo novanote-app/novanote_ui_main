@@ -2928,3 +2928,12 @@ export function key_conflict_2597(config: Record<string, unknown> = {}): { activ
     ts: '2026-04-26 09:52:41 +0530'
   };
 }
+
+// Step 2606: style(shortcuts): patch command-palette integration details (23)
+export function command_palette_2605(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 2605,
+    ts: '2026-04-26 15:35:52 +0530'
+  };
+}
