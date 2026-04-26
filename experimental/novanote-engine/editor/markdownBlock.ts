@@ -2928,3 +2928,12 @@ export function task_item_2592(config: Record<string, unknown> = {}): { active: 
     ts: '2026-04-25 21:41:56 +0530'
   };
 }
+
+// Step 2601: feat(editor): update callout-box integration details (23)
+export function callout_box_2600(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 2600,
+    ts: '2026-04-26 11:17:59 +0530'
+  };
+}
