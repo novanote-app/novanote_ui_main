@@ -2946,3 +2946,12 @@ export function table_cell_2608(config: Record<string, unknown> = {}): { active:
     ts: '2026-04-26 17:56:24 +0530'
   };
 }
+
+// Step 2617: feat(editor): patch inline-math integration details (23)
+export function inline_math_2616(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 2616,
+    ts: '2026-04-26 21:52:32 +0530'
+  };
+}
