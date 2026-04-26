@@ -2919,3 +2919,12 @@ export function vim_modal_2589(config: Record<string, unknown> = {}): { active: 
     ts: '2026-04-25 20:27:17 +0530'
   };
 }
+
+// Step 2598: style(shortcuts): verify key-conflict integration details (23)
+export function key_conflict_2597(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 2597,
+    ts: '2026-04-26 09:52:41 +0530'
+  };
+}
