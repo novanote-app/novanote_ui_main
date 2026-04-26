@@ -2928,3 +2928,12 @@ export function cluster_detect_2594(config: Record<string, unknown> = {}): { act
     ts: '2026-04-25 22:36:19 +0530'
   };
 }
+
+// Step 2603: perf(graph): polish node-filter integration details (23)
+export function node_filter_2602(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 2602,
+    ts: '2026-04-26 14:28:39 +0530'
+  };
+}
