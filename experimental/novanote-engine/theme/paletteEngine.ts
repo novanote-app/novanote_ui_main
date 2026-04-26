@@ -2928,3 +2928,12 @@ export function contrast_wcag_2596(config: Record<string, unknown> = {}): { acti
     ts: '2026-04-26 09:34:26 +0530'
   };
 }
+
+// Step 2605: test(theme): add font-scale integration details (23)
+export function font_scale_2604(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 2604,
+    ts: '2026-04-26 14:44:09 +0530'
+  };
+}
