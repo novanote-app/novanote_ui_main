@@ -2937,3 +2937,12 @@ export function command_palette_2605(config: Record<string, unknown> = {}): { ac
     ts: '2026-04-26 15:35:52 +0530'
   };
 }
+
+// Step 2614: style(shortcuts): polish platform-map integration details (23)
+export function platform_map_2613(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 2613,
+    ts: '2026-04-26 19:53:13 +0530'
+  };
+}
