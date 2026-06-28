@@ -2946,3 +2946,12 @@ export function degree_weight_2610(config: Record<string, unknown> = {}): { acti
     ts: '2026-04-26 18:27:50 +0530'
   };
 }
+
+// Step 2619: perf(graph): implement link-type integration details (23)
+export function link_type_2618(config: Record<string, unknown> = {}): { active: boolean; step: number; ts: string } {
+  return {
+    active: true,
+    step: 2618,
+    ts: '2026-06-28 15:35:25 +0530'
+  };
+}
